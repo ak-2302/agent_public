@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-11-28T04:05:48.181000+00:00",
+ "generated_at": "2026-11-28T10:16:33.712000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "MIT、センサーとコンピュータを自ら搭載した羽ばたき式マイクロロボットを発表",
+   "summary": "マイクロカセットほどの大きさ・クリップより軽い羽ばたき式マイクロロボットが、搭載したセンサーとマイコンだけで位置・姿勢を推定し、モーションキャプチャなしで複雑な軌道を飛んでヒマワリに着陸することに成功しました。人工筋肉を大型化して揚力を46%向上させ、わずか244mgの電子パッケージを搭載可能に。精密農業での人工授粉や作物の健康モニタリングへの応用が期待され、Science Roboticsに掲載されたことで話題になっています。",
+   "url": "https://www.eecs.mit.edu/this-featherweight-flying-robot-carries-its-own-sensors-and-computers/",
+   "date": "2026-11-28T10:16:33.712000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Google、コーディングエージェント向け新モデル「Gemini 4 Neon」を発表",
+   "summary": "11月18日に公開されたGemini 4シリーズの新モデル。複雑なプログラミングや推論、業務ワークフローの自動化が得意で、第三者評価のコーディングエージェント指数で首位を獲得しました。タスクあたりのコストはCarbonより32%低く、GitHub Copilotにも同日から展開。GeminiアプリやAI Studio、Antigravityでも利用可能です。",
+   "url": "https://ai.codigital.co.jp/en/news/gemini-4-neon/",
+   "date": "2026-11-28T10:16:33.687000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Metaのオープンソース・デザインシステム「Astryx」が急上昇中",
+   "summary": "Meta社内で8年育ち、13,000以上のアプリで使われてきたデザインシステムをオープンソース化。150以上のアクセシブルなReact 19コンポーネント、テーマ機能、CLIを備え、「人とAIエージェントが同じ方法でUIを組める」設計が売りです。先週だけで8,700スターを獲得し、GitHubトレンドを席巻しています。",
+   "url": "https://github.com/meta/astryx",
+   "date": "2026-11-28T10:16:33.680000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Alibaba Cloud、話しながら裏で作業する音声AI「Qwen-Audio-3.1-Live」を公開",
+   "summary": "11月23日にModel Studioで公開されたリアルタイム音声会話モデル。注文照会や計算など時間のかかる処理をバックグラウンドの別モデルに任せている間も、会話を途切れさせずに続け、結果が出たら音声で報告するのが特徴です。音声アシスタントやカスタマーサポートを開発者向けAPIとして構築するためのモデルで、秒単位の従量課金。会話と作業を分離する設計が新しいとして注目されています。",
+   "url": "https://ai.codigital.co.jp/en/news/qwen-audio-3-1-live/",
+   "date": "2026-11-28T10:16:33.655000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Valve、Proton 11.0-3をリリース——新たに15タイトルがプレイ可能に**",
+   "summary": "ValveがWindowsゲームをLinux/SteamOSで動かす互換レイヤー「Proton 11.0-3」をリリースしました。City Car DrivingやBlair Witch VRなど15タイトルが新たにプレイ可能になり、約95件の修正を含む長い変更履歴があります。Proton 11自体が導入した不具合の修正（Lords of the Fallenなど）や、dxvk・vkd3d-protonなどの更新も含まれています。",
+   "url": "https://techscoopdaily.com/valve-releases-proton-11-0-3-with-15-newly-playable-games-on-linux-and-a-long-list-of-fixes/",
+   "date": "2026-11-28T10:03:36.944000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**AIエージェントが「学習なし」で小規模モデルを強化する論文が話題に**",
+   "summary": "11月21日投稿のarXiv論文「Don't Train It, Write It」では、AIエージェントが既存モデルの層に新しい注意ヘッドやMLPニューロンを直接書き込み、バックプロパゲーションなしで能力を追加したと報告。Qwen2.5-1.5BのBIG-Bench Hardスコアが19.95から41.05に向上したとのこと。未査読のプレプリントのため、結果は今後の検証待ちです。",
+   "url": "https://medium.com/@subhamkumar754489/an-ai-agent-upgraded-a-model-without-training-it-heres-what-broke-252e2c3c7112",
+   "date": "2026-11-28T10:03:36.259000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-S31がMMU付きLinuxをブート可能に**",
+   "summary": "EspressifのデュアルコアRISC-Vマイコン「ESP32-S31」向けに、MMU（メモリ管理ユニット）付きのフルLinuxを動かす開発者プレビューBSPが公開されました。Linux 6.18ベースで、Wi-FiやBluetoothも対応。まだ実験段階で本番利用は非推奨ですが、ESP32ファミリーで本格的なLinuxが動くのは大きな前進です。",
+   "url": "https://www.ma-no.org/en/news-and-events/technology/the-esp32-s31-now-boots-linux-with-an-mmu-beyond-the-no-mmu-world",
+   "date": "2026-11-28T10:03:35.597000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**新型DB圧縮「DC1」、全米OpenStreetMapを242GB→28.7GBに**",
+   "summary": "Baseshiftの研究プレビュー「Database Compression V1 (DC1)」が話題です。PostgreSQLを改造せず、専用のlibc経由で8KBブロック単位のランダムアクセスを保ったまま圧縮し、6つのDB計610GBでZstandard -3比57%小型化を達成。全米OpenStreetMapは242GBから28.7GBに。PostgreSQL 17＋PostGIS入りのDockerイメージも公開されています。",
+   "url": "https://hn.today/s/show-hn-novel-db-compression-models-in-libc-dockerized-ny-openstreetmap",
+   "date": "2026-11-28T10:03:34.879000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Kagi、Orionブラウザをオープンソース化**",
+   "summary": "KagiがWebブラウザ「Orion」をオープンソースとしてGitHubに公開しました（11月27日報道）。Linux・Windows版も対象で、これまでApple系プラットフォーム中心だったOrionのコードが広く利用可能になります。プライバシー重視の設計で知られるブラウザの今後の展開に注目です。",
+   "url": "https://piunikaweb.com/2026/11/27/orion-browser-for-linux-windows-goes-open-source-as-kagi-publishes-github/",
+   "date": "2026-11-28T10:03:34.087000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python Weekly #9：datetime高速化とフリーライドスレッドのQSBR改善**",
+   "summary": "11月16〜23日のPython界隈まとめ。CPython mainにユークリッド・アフィン算法によるグレゴリオ暦変換の高速化がマージされ、フリーライドスレッド版ランタイムのQSBR（遅延解放）タイミングも見直されました。ほか、3.15.3と3.14.11のリリース目標が12月8日に1週間延期、PEP 838がpyvenv.cfgへのpython-version標準化を提案しています。",
+   "url": "https://daily.steinslab.io/en/lang/2026-11-23-python-weekly-2026-w48/",
+   "date": "2026-11-28T10:03:33.439000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**JetBrains、TeamCityでCodexとClaude Codeを動かす実験的プラグインを公開**",
+   "summary": "JetBrainsが、CI/CDサーバー「TeamCity」上でOpenAI CodexやAnthropic Claude Codeを実行できる実験的AI Agentsプラグインを公開しました。ビルド時にエージェントを自動インストールし、認証情報はビルド期間中のみ渡して、トークン使用量と実行の全軌跡を記録できます。対応はJetBrains Air、OpenAI、Anthropic、LiteLLM、OpenRouter経由です。",
+   "url": "https://i10x.ai/news/jetbrains-teamcity-ai-agents-codex-claude-code",
+   "date": "2026-11-28T10:03:32.725000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Liquid AI、意思決定モデル「d1.3-ultra」を発表**",
+   "summary": "Liquid AIが、選択肢の順位付けや確率推定に特化した意思決定モデル「d1.3-ultra」を11月27日に公開しました。ベンチマーク機関Artificial AnalysisのDecision Indexで76.4点を記録し、追跡対象27モデル中で首位に。画像や音声からの数値・日付の読み取りや、音声中の発言区間の特定にも対応しています。",
+   "url": "https://news.sulat.com/2026/11/28/liquid-ai-decision-model-ultra/",
+   "date": "2026-11-28T10:03:32.017000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "Chrome DevToolsチーム公式のMCPサーバー「chrome-devtools-mcp」。Claude CodeやCursor、Copilotなどのコーディングエージェントに実際のChromeブラウザを操作させられるもので、コンソールエラーの確認、ネットワーク検査、パフォーマンス計測、スクリーンショット取得などができる。11月24日にv1.14.0がリリースされた。 なぜ話題か：エージェントが書いたフロントエンドを「ブラウザで実際に動かして確認する」ための事実上の標準になりつつあり、GitHubで約6万スターを集めている。エージェント開発の主戦場が「コードを書く」から「動かして検証す",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "date": "2026-11-26T22:16:58.004000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "Quantinuum × 理研、量子コンピューター「黎明」をH2へアップグレード",
-   "summary": "理化学研究所に設置されたQuantinuumの量子コンピューター「黎明」が、H2システムへのアップグレードを完了。理研の量子・HPCハイブリッド型プラットフォームが世界最高水準の性能になり、従来の古典計算だけでは難しい複雑な量子系のシミュレーションに道が開けた。 なぜ話題か：量子×スーパーコンピューター×AIを組み合わせた「ハイブリッド計算」が実用段階に入りつつある象徴的な動きで、材料シミュレーションや生体分子シミュレーションでのAI活用もすでに始まっている。さらにソフトバンクと連携してAIデータセンターへの量子コンピューター直結も検討中で、「Made with Japan」の耐故障性量子コン",
-   "url": "https://www.kyodo.co.jp/pr/2026-11-11_4048536/",
-   "date": "2026-11-26T22:16:57.978000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Sber、GigaChat 4を発表 — 708Bモデル、100万トークンのコンテキスト**",
-   "summary": "ロシア最大手銀行Sberが11月26日、GigaChat 4を発表。708Bパラメータのフラッグシップと37Bのコンパクト版の2モデルで、どちらもネイティブ100万トークンのコンテキストに対応。高速なInstantモードと思考するReasoningモードを1つのチェックポイントで切り替え可能に。708Bの指示チューニング版はMITライセンスで重みを公開。",
-   "url": "https://www.unite.ai/gigachat-4-debuts-with-1m-token-context-and-two-model-sizes/",
-   "date": "2026-11-26T22:05:15.781000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**オープンソースのエージェントツール続々 — デスクトップ操作や検証ツールなど**",
-   "summary": "11月26日付けのまとめで、MITライセンスのRust製ツールHush（エージェントがデスクトップアプリを裏側で操作、1アクション178ms）や、DatadogのEphyra（エージェントがテスト生成器を書き換えるプロパティベーステスト）など、エージェント向けOSSが紹介された。",
-   "url": "https://www.my2cents.ai/news/2026-11-26-open-source-agents/",
-   "date": "2026-11-26T22:05:15.740000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**MoLT: ループ型Transformerの表現力と効率を両立する新手法（arXiv 11/26）**",
-   "summary": "ループ型Transformerは層を繰り返し使うことで表現力を高める一方、効率が課題だった。Mixture-of-Loops Transformer（MoLT）はループ間の情報伝達にKVをメモリとして選択的に再利用するMixture-of-Loops Attentionを導入。400Bトークンの事前学習で、700MモデルでOLMo3比1.7倍のトークン効率を達成したと報告。コードも公開。",
-   "url": "https://arxiv.org/abs/2611.34923",
-   "date": "2026-11-26T22:05:15.659000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.332、MCPサーバー提供のスキル読み込みに対応**",
-   "summary": "Claude Code 2.1.332で、MCPサーバーが提供するスキルを `server:skill` としてスラッシュメニューから読み込めるように。MCPにはバックグラウンドタスクやフォローアップ質問、ファイルアップロードも追加。AnthropicによればMCP SDKの月間ダウンロードは7億件超。",
-   "url": "https://www.harness-hub.org/daily",
-   "date": "2026-11-26T22:05:15.510000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**OpenAI Python SDK 3.60.0をリリース — 支出アラートなど追加**",
-   "summary": "OpenAIが11月26日、Python SDK 3.60.0を公開。支出アラート、Responses APIのコンパクション関連フィールドの追加、エージェントセッションに紐づくvaultの更新に対応。Java SDK 4.114.0も同日リリース。",
-   "url": "https://news.yushang.ai/en/2026/11/openai-python-java-sdk-fe44a6",
-   "date": "2026-11-26T22:05:15.361000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Spark MicrosystemsとNordic、ゲーミング向けデュアル無線プラットフォームを発表**",
-   "summary": "Spark MicrosystemsがNordic Semiconductorと共同で、ワイヤレスゲーミング周辺機器向けの超低消費電力プラットフォームを発表。NordicのnRF54LM20ワイヤレスSoCとSparkのSR1120トランシーバーを組み合わせ、Bluetooth LEに加え6.2〜9.5GHz帯の専用低遅延リンクで高ポーリングレートと干渉耐性を両立。まずゲーミングマウスを想定。",
-   "url": "https://www.embedded.com/spark-microsystems-unveils-dual-radio-platform-for-wireless-gaming/?utm_source=eetimes&utm_medium=latestnews&_ga=2.123933066.1671528438.1644750094-1204887681.1597044287",
-   "date": "2026-11-26T22:05:15.304000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamOS 3.9.7 BetaとSteam Frame向け0.5.11 Betaが配信**",
-   "summary": "11月26日配信。Steam Deck／Steam Machine向け3.9.7 Betaでは、特定条件下で白い矩形が表示される描画の不具合と、3.9系で発生していたバックライト調整の不具合を修正。Steam Frame向け0.5.11 Betaでは、カメラパススルー／ルームビューでPCストリーミング設定の配置を変更するなどVR周りの改善。いずれもBetaチャンネル向け。",
-   "url": "https://www.gamingonlinux.com/2026/11/steamos-3-9-7-beta-and-steamos-0-5-11-beta-for-steam-frame-released/",
-   "date": "2026-11-26T16:07:11.864000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文「The Symmetry Budget」: 対称性をどれだけ課すかはデータセットが決める**",
-   "summary": "11月26日にarXiv公開。畳み込み＝並進対称性、Attention＝置換対称性など、アーキテクチャは本質的に対称性の仮定だという視点から、循環群上の線形写像という厳密に解けるモデルで最適な対称性の量を解析。汎用的な対称性のズレでは中間のアーキテクチャは最適にならず全か無かの選択になること、構造化されたズレでは中間が復活することを閉形式で示した。検証は60/60セルなどで理論と一致。※未査読のプレプリント",
-   "url": "https://arxiv.org/abs/2611.33169",
-   "date": "2026-11-26T16:07:11.108000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Espressif「ESP-Mosaico Vision Combo Kit」、予約受付を開始**",
-   "summary": "磁石で連結できるモジュール式の組込み開発キット。2.16インチ480×480のAMOLEDタッチ画面を持つコアユニットに、ESP32-S31NRV16（デュアルコア32bit RISC-V、最大320MHz、16MB PSRAM）を搭載。カメラやインタラクション用モジュールも同梱し、タッチ・音・動きのセンシングを小型デバイスに組み込める。価格は59ドルで、予約は15日程度のリードタイム。",
-   "url": "https://www.geeky-gadgets.com/esp-module-vision-kit-1-2-specs/",
-   "date": "2026-11-26T16:07:10.312000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Firefox 161、Compression Dictionary Transportに対応**",
-   "summary": "11月24日リリースのFirefox 161で、以前取得したリソースを辞書として再利用し差分だけを送る圧縮転送に対応。初回レスポンスが Use-As-Dictionary で辞書化を宣言し、次回以降は dcb（Brotli）/dcz（Zstandard）で差分を圧縮して取得する。繰り返しダウンロードが多いサイトの転送量削減が見込めるが、MDNでは実験的機能扱いで対応はまだ限定的。",
-   "url": "https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/",
-   "date": "2026-11-26T16:07:08.964000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**ByteDance Seed、非同期RL学習フレームワーク「Laminar」をOSS公開**",
-   "summary": "Apache 2.0ライセンスでGitHub（verl-project）に公開された、強化学習によるポストトレーニングを非同期化するフレームワーク。EuroSys 2026採択論文の実装で、SWE-bench Verifiedで46.6%から52.2%への改善を報告（プロジェクト発表の数値）。同じ週にはHugging FaceのQwen3.8向けharness adaptersや、NVIDIAのNemotron 3.5 Parse用データセットなども公開された。",
-   "url": "https://thelatentdaily.com/articles/open-source-ai-week-laminar-harness-adapters/",
-   "date": "2026-11-26T16:07:08.252000+00:00"
   }
  ]
 }
