@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-11-28T10:16:33.712000+00:00",
+ "generated_at": "2026-11-28T16:04:52.235000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Sber、次世代「GigaChat 4」を発表",
+   "summary": "ロシアSberが11月26日、モスクワのAI Journeyで次世代モデル「GigaChat 4」を発表しました。複数ステップのタスクを自律的に計画・実行・検証できるエージェント型モデルで、100万トークンのコンテキストに対応。コンパクト版「GigaChat 4 37B」はGPU 1〜2枚やノートPCでも動作し、フラッグシップモデルはMITライセンスで公開されました。",
+   "url": "https://www.business-standard.com/content/press-releases-ani/sber-unveils-next-generation-of-gigachat-4-models-capable-of-operating-autonomously-and-solving-complex-tasks-126112800256_1.html",
+   "date": "2026-11-28T16:04:52.235000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Steam、「割引とイベント」ページを刷新 — パーソナライズ表示が常設に",
+   "summary": "Valveが11月26日、Steamの「割引とイベント」ページを刷新しました。表示されるカテゴリやゲームが、ユーザーごとのパーソナライズと人気・トレンドの組み合わせで選ばれるように。ブラックフライデーの装飾は11月30日に外れますが、新レイアウトはその後も残ります。なおValveは公式のブラックフライデーセールを実施しておらず、割引は各開発者が設定しています。",
+   "url": "https://gpdsgameshop.com/blog/steam-discounts-and-events-page-redesign-personalized-picks",
+   "date": "2026-11-28T16:04:52.108000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "Waveshare、ESP32-S31搭載の4.3インチタッチLCD開発ボードを発売",
+   "summary": "WaveshareがESP32-S31搭載の4.3インチタッチLCD開発ボードを発表しました（11月28日）。デュアルコアRISC-V（最大320MHz）、フラッシュ/PSRAM各16MB、800×480のIPSタッチ画面に加え、RS485とCAN FDを搭載。ESP-IDF v6.1のサンプル16種が用意され、Arduinoは現時点で未対応です。",
+   "url": "https://www.geeky-gadgets.com/waveshare-esp32-s31-touch-lcd/",
+   "date": "2026-11-28T16:04:52.043000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "skeeto氏、軽量なC++製コーディングハーネス「Prospero」を公開",
+   "summary": "プログラマーのChristopher Wellons氏（skeeto）が、Dear ImGuiベースのネイティブC++製LLMコーディングハーネス「Prospero」を公開し、11月27日にHacker Newsのフロントページに到達。Windows/macOS/Linux向けの単一バイナリで、OpenAI・Anthropic APIやllama.cpp/vLLM経由のローカル推論に対応。Unlicense（パブリックドメイン）で公開されています。",
+   "url": "https://aiweekly.co/alerts/skeeto-releases-prospero-a-native-c-coding-harness-for-llms",
+   "date": "2026-11-28T16:04:52.032000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Solana PlaygroundにAIコーディングエージェント搭載",
+   "summary": "Solana Developersがブラウザ版IDE「Solana Playground」にAIコーディングエージェントを追加しました（11月25日）。RustやAnchorをローカルに導入せず、ブラウザ上でスマートコントラクトの説明やコード編集が可能に。チャットパネルからコードの質問や書き換えができます。",
+   "url": "https://www.crypto-news-flash.com/solana-playground-ai-agent/",
+   "date": "2026-11-28T16:04:52.002000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "Bitmovin、Encoder Version 3を発表 — AV1は同画質で66%高速化",
+   "summary": "Bitmovinが11月27日、エンコーダーの新版「Encoder Version 3」を発表。新しいHEVCコーデックは同画質で約15%低いビットレート、AV1はエンコード時間を66%短縮しつつ同画質でHEVC比23%少ないビット数に。低遅延ライブ向けにMedia over QUICにも対応し、ClaudeやChatGPTなどからエンコード状況を問い合わせられるMCPサーバーも追加されました。",
+   "url": "https://www.digitalmediaworld.tv/awards/bitmovin-encoder-version-3",
+   "date": "2026-11-28T16:04:52.002000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "今週のパッケージ管理: uv 0.13.10がセキュリティ修正",
+   "summary": "Andrew Nesbitt氏の週刊まとめ（11月28日）より。uv 0.13.10はZIPアーカイブ解析の差異による脆弱性（GHSA-vjvj-3m3f-fgmm）を修正し、uv.lockの依存関係検証も強化。packaging 26.4はPython 3.9を切り捨て、pnpmやmiseなど各ツールの新版も紹介されています。",
+   "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
+   "date": "2026-11-28T16:04:51.995000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新技術",
@@ -424,62 +480,6 @@
    "summary": "従来JPEGの算術符号化にレート歪み最適化量子化（RDOQ）を組み合わせ、再開マーカーで並列処理する手法の論文が11月26日に公開。Huffmanベースの標準エンコーダ比で約20〜30%のビットレート削減を達成しつつ、ビットストリーム互換性を維持するとしている。",
    "url": "https://www.mdpi.com/2076-3417/16/23/11769",
    "date": "2026-11-27T04:05:57.064000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Node.js 27アルファ公開、HTTP接続再利用の脆弱性対策など",
-   "summary": "Node.jsプロジェクトが11月26日、27.0.0-alpha.0.2.0を公開。HTTPクライアントの接続再利用に関する脆弱性CVE-2026-105481の修正を引き継ぎ、TLS 1.2再ネゴシエーションを無効化できる設定も追加（既定は有効のまま、非推奨化）。あわせて22/24/26系のセキュリティ修正版も公開済み。",
-   "url": "https://cybersecuritynews.com/node-js-27-alpha/",
-   "date": "2026-11-27T04:05:55.974000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "Apple、Keynoteファイルを読み書きできるPythonライブラリを公開",
-   "summary": "AppleがKeynoteのファイル（.keyx）を読み書き・検証できるPythonライブラリ「creator-studio-doc-format」をGitHubで公開（11月16日）。スライドやテキスト、画像、表、チャート、スタイルをPythonから扱え、ライセンスはApache 2.0。Python 3.13以降が必要。",
-   "url": "https://reveneau.com/ainews/apple-keynote-python-library-keyx-agent-skill-237-stars",
-   "date": "2026-11-27T04:05:55.428000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Claude Code 2.1.332、MCPサーバー提供のスキル読み込みに対応（ベータ）",
-   "summary": "11月24日公開のClaude Code 2.1.332で、MCPサーバーが提供する「スキル」を読み込めるように（ベータ）。フォルダへのファイル配置なしにワークフローを共有できる。あわせてPrismMLの27Bコーディングモデル「Ternary Bonsai 2.5」（約6GB）や、Claudeアーティファクトのデスクトップアプリ化（ベータ）も同日に登場。",
-   "url": "https://tech.grahammiranda.com/mcp-skills-claude-code-local-llm-desktop-apps/",
-   "date": "2026-11-27T04:05:54.776000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "SenseTime、ロボット操作モデル「SenseNova-RoboRSI-27B」正式版を公開",
-   "summary": "SenseTimeが11月25日、ロボット操作向け視覚言語モデルSenseNova-RoboRSI-27Bの正式版を公開。VLAの軌道評価とコードによるアーム制御の切り替えを同じモデルでこなし、RoboDojoシミュレーションの平均進捗スコアは34.7（プレビュー版は10.0）。重みはApache 2.0で公開済み。",
-   "url": "https://aiyxl.com/en/news/1795744455092207",
-   "date": "2026-11-27T04:05:54.096000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Gemini 4 Carbon、一般提供開始",
-   "summary": "Googleの最上位モデル「Gemini 4 Carbon」が11月10日から一般提供に。10月28日の発表当初はサイバーセキュリティ専門家向けの限定プログラムのみだったが、有料開発者・企業向けにGemini APIで、Google AI Ultra加入者向けにGeminiアプリやAntigravity、AI Mode in Searchで使えるようになった。 なぜ話題か：GoogleいわくGemini史上最強のモデルで、長時間のエージェント型ワークフローやサイバーセキュリティ、複雑なソフトウェア開発・科学推論に強いとされる。AnthropicのClaude新機能発表の翌日にGAしたタイミング",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/?ref=refetch.io",
-   "date": "2026-11-26T22:16:58.095000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "IBM × Microsoft、業界特化型AIエージェント基盤「Imagine Enterprise」を発表",
-   "summary": "IBMとMicrosoftが11月10日、業界固有の業務プロセスを支援するAIエージェントの構築・運用・ガバナンスを可能にするプラットフォーム「Imagine Enterprise」を発表した。IBM Consultingの6,000超の事前構築済みAIエージェント／アセットと、MicrosoftのAI・クラウド・セキュリティ基盤を組み合わせる。 なぜ話題か：「汎用エージェント」から「業界特化エージェント」への流れが大手ベンダー同士の提携という形で具体化したもので、規制産業向けの統制・可観測性・コンプライアンス機能を前面に出している点が特徴。まず金融・保険・小売向けに提供され、製造・エネルギー",
-   "url": "https://prtimes.jp/main/html/rd/p/000000740.000046783.html",
-   "date": "2026-11-26T22:16:58.027000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Chrome DevTools MCP v1.14.0",
-   "summary": "Chrome DevToolsチーム公式のMCPサーバー「chrome-devtools-mcp」。Claude CodeやCursor、Copilotなどのコーディングエージェントに実際のChromeブラウザを操作させられるもので、コンソールエラーの確認、ネットワーク検査、パフォーマンス計測、スクリーンショット取得などができる。11月24日にv1.14.0がリリースされた。 なぜ話題か：エージェントが書いたフロントエンドを「ブラウザで実際に動かして確認する」ための事実上の標準になりつつあり、GitHubで約6万スターを集めている。エージェント開発の主戦場が「コードを書く」から「動かして検証す",
-   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "date": "2026-11-26T22:16:58.004000+00:00"
   }
  ]
 }
