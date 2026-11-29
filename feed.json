@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-11-28T16:04:52.235000+00:00",
+ "generated_at": "2026-11-28T22:16:57.824000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Claude Ship — プルリクを「承認」までするAIエージェント",
+   "summary": "Anthropicが11月23日に発表したClaude Ship。従来のコードレビュー（バグ指摘）に加え、2つの新しいベータエージェントを束ねた製品です。PR StewardはCI失敗やマージ競合、レビュー指摘への対応を自動で修正し、Claude Approvalsはチームが書いたポリシーファイルを読み、定型的な変更は自分で承認し、リスクの高いものは人間に回します。 なぜ話題か：「レビューするAI」から「マージ可否を判断するAI」へ、エージェントの権限が一段上がった点が議論を呼んでいます。判断の根拠はオープンにされ、取り消し方法も示される設計で、Claude Team/Enterprise向け",
+   "url": "https://www.pondero.ai/news/2026-11-24-claude-ship-launch/",
+   "date": "2026-11-28T22:16:57.824000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "エージェントの「スキル」が専門分野へ — Stitch SkillsとLoopForge",
+   "summary": "GitHub Trendingで今話題なのが、AIコーディングエージェント向けの「スキル」リポジトリ群です。GoogleのStitch Skillsは、エージェントにデザイン生成やコード→デザインシステム変換、Reactコンポーネントの本番品質での生成を可能にします。TencentのLoopForgeはCodexやClaude Codeなど10種のコーディングエージェントCLIを、Dockerサンドボックス＋人間の承認ゲート＋チェックポイント付きで統括するオーケストレーターです。 なぜ話題か：エージェント開発の主戦場が「賢いモデル」から「信頼できる運用」へ移っている証拠として注目されています。",
+   "url": "https://www.coddykit.com/blog/github-trending-november-2026-from-google-s-design-to-code-skills-to-nvidia-s-ag-5130027",
+   "date": "2026-11-28T22:16:48.436000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "NOVA — AIで作って、そのまま公開・運用まで",
+   "summary": "AIに一文で頼むとWebサイトやアプリ、ダッシュボードを作ってくれるサービス。作るだけなら他にもありますが、NOVAはその先まで面倒を見ます：ワンクリックで公開（無料アドレス付き、独自ドメイン＋HTTPSも可）、検索・AI検索への対応、バージョン履歴、チーム編集、そして「nova pull」でプロジェクト一式を開発者のターミナルに引き渡せるのが特徴です。 なぜ話題か：11月27日にProduct Huntにローンチされたばかりで、160以上のAIモデルに対応し、1日40クレジット無料から始められます。「AIが作る」から「AIで作って公開して運用する」へ、バイブコーディングの次の段階を狙うサービ",
+   "url": "https://www.producthunt.com/products/nova-26",
+   "date": "2026-11-28T22:16:39.172000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "XPENGのヒューマノイド「IRON」— 物理AIがデモから量産へ",
+   "summary": "中国のEVメーカーXPENGがAI Day 2026で発表した人型ロボット「IRON」。独自の「Turing Physical AI Architecture」を搭載し、自由度76の全身で店舗アシスタントとしての訓練を2027年第1四半期に開始、2027年1月から量産に入る計画です。 なぜ話題か：人型ロボットが「動くデモ」から「商用展開」へ移る転換点として注目されています。同じ週にはNuro×Lucid×Uberの完全無人ロボタクシーの公道テスト開始や、Boston DynamicsとGlobalFoundriesの協業拡大もあり、物理AI（フィジカルAI）が一気に実用フェーズに入りつつある流",
+   "url": "https://www.thecodew.com/2026/11/autonomous-robotics-watch-november-26.html",
+   "date": "2026-11-28T22:16:28.041000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Steam Deckの実測FPSデータをValveがストアで公開開始",
+   "summary": "Valveが、オプトインしたプレイヤーから集めた実測フレームレートデータをSteamストアページで公開し始めた。Steam Deck / OLED別の平均FPSとヒストグラムを表示。例えば「サイバーパンク2077」は30〜40FPS、「スカイリムSE」は50〜60FPS程度。購入前の性能判断に役立つ。",
+   "url": "https://dailyfoxnews.com/news/54401/steam-deck-performance-gets-a-reality-check-with-valve-s-new-fps-data",
+   "date": "2026-11-28T22:06:02.763000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "AI生成画像の検出で91.2% — 学習パラメータはわずか3,074個",
+   "summary": "新しいプリプリント「ReMoT」は、学習させるパラメータを3,074個だけに抑えながら、8つのAI画像検出ベンチマーク群で平均91.2%の精度を報告。事前学習済みビジョンモデルを凍結したまま、RGBとウェーブレットの両視点から読み取る手法で、未知の生成器への汎化を狙う。",
+   "url": "https://aiweekly.co/alerts/remot-hits-912-ai-image-detection-on-3074-trainable-params",
+   "date": "2026-11-28T22:06:02.721000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "Zstandard 1.6がリリース — AArch64とRISC-Vの高速化とセキュリティ修正",
+   "summary": "1年半ぶりのメジャーアップデートとなるzstd 1.6.0が公開。AArch64での展開高速化、SVE2対応CPUでの圧縮高速化、RISC-VのRVV活用などを追加。CVE-2026-124851を含む複数の不具合修正もあり、更新が強く推奨されている。",
+   "url": "https://fosswire.org/news/zstd-16-released-with-aarch64-and-risc-v-performance-optimiz",
+   "date": "2026-11-28T22:06:02.690000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "7枚のESP32-S3で動く「シミュレーション国家」Microcontrôland",
+   "summary": "ESP32-S3ボード7枚だけで動くシミュレーション国家「Microcontrôland」が公開された。120人のニューラルネット市民が選挙を行い、日刊新聞を発行する。消費電力は約6.4W。低コストなマイコンでも社会シミュレーションが回ることを示す実験。",
+   "url": "https://wisevoter.com/world/2026/11/28/microcontroland-simulated-republic-esp32-boards",
+   "date": "2026-11-28T22:06:02.686000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Liquid AI、意思決定モデル「d1.3-ultra」を発表",
+   "summary": "Liquid AIが意思決定に特化した新モデルd1.3-ultraを11月27日に公開。Artificial AnalysisのDecision Indexで76.4を記録し首位に。ランキング機能や、画像・音声からの数値・日付の抽出、音声中の区間特定などの新機能を追加。料金は入力100万トークンあたり0.042ドル、出力は無料。",
+   "url": "https://chainaiwire.com/liquid-ai-d1-3-ultra-decision-model/",
+   "date": "2026-11-28T22:05:39.876000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Microsoftの研究: コーディングエージェントがプロンプト最適化でも専用手法を上回る",
+   "summary": "Microsoft Researchの論文「Coding Agents are Strong Prompt Optimizers」によると、既成のコーディングエージェントを使う手法CASDが、4つのエージェントベンチマークで平均+16.6ポイント改善。1プロンプトあたり約1.60ドルと、従来手法の約22分の1のコストで、専用のプロンプト最適化手法GEPAを3つのベンチマークで上回った。",
+   "url": "https://wpnews.pro/news/microsoft-paper-finds-coding-agents-beat-dedicated-prompt-optimizers-at-tuning",
+   "date": "2026-11-28T22:05:39.823000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "純Rust製のPhotoshopクローン「PhotoCraft」がGitHubスター8万超え",
+   "summary": "Rustだけで作られたオープンソースの画像編集ソフトPhotoCraftが公開され、GitHubスターが8万を超えた。WebAssemblyへのコンパイルに対応し、AIコーディングアシスタントがバッチ処理をローカルで実行できるMCP対応も備える。サブスクリプション不要のデスクトップエディタとして注目されている。",
+   "url": "https://betabriefing.ai/channels/the-builders-canvas/briefings/2026-11-28/",
+   "date": "2026-11-28T22:05:39.758000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "packaging 26.4がリリース — Python 3.9のサポートを終了",
+   "summary": "Pythonのパッケージング基盤ライブラリpackaging 26.4が公開。Python 3.9のサポートを終了し、環境を再利用してマーカーを高速に評価できるprepare_environment()などを追加。ベンチマークでは~=フィルタが30〜45%高速化するなど、全般的な性能改善も。",
+   "url": "https://discuss.python.org/t/announcement-packaging-26-4-released/110276",
+   "date": "2026-11-28T22:05:39.738000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "生成AI",
@@ -384,102 +480,6 @@
    "summary": "配信中のライブストリームをリアルタイムで切り抜き、9:16のショート動画に変換するセルフホスト型クリッパー（MITライセンス）。自分のAIキーを持ち込み、音声処理はオンデバイス、完成クリップはYouTube／Instagram／TikTokへ自動投稿も可能。11/14公開から9日で約1,800スターを集め、GitHubトレンド入りした。",
    "url": "https://github.com/haziqahmedqasmi/PeakCut",
    "date": "2026-11-27T10:16:51.537000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Omi CLI",
-   "summary": "ターミナルで動くAIコーディングエージェント。リポジトリを読み、計画を立て、差分を承認制で編集し、テストが通るまで修正を続ける。ターミナルを閉じてもバックグラウンド／クラウドで作業を継続し、並列サブエージェントはgit worktreeごとに分離して編集する。13モデルから自動選択、Freeプランあり。11/22のProduct Huntでデイリー8位を獲得。",
-   "url": "https://www.producthunt.com/products/omi-cli",
-   "date": "2026-11-27T10:16:51.499000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamOS 3.10 Preview、NVIDIA GPUのメッシュシェーダに対応**",
-   "summary": "ValveがSteamOS 3.10のPreview版で、Turing世代以降のNVIDIA GPU向けにメッシュシェーダ対応や安定性・性能改善を追加した。『Shadow of the Tomb Raider』と『The Surge 2』の描画不具合も修正。あわせてArchベースの更新やデスクトップモードのPlasma 6.8.2移行も含まれる。Preview版のため不具合が残る可能性もある。",
-   "url": "https://windowsforum.com/news/steamos-3-10-preview-adds-nvidia-mesh-shaders-for-turing-and-newer-gpus.454303/",
-   "date": "2026-11-27T10:06:42.305000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**言語モデルが自分の重みを自分で書き換えて自己改善——勾配も再学習もなし**",
-   "summary": "arXivに投稿された論文で、27Bのオープンモデルが自分の重み・採点済みの回答・自己実行能力だけを使い、勾配計算や再学習なしに自分の重みを書き換えて性能を向上させたことが示された。未見の問題で6.6ポイント精度が向上。壊れたコピーを元の重みを読まずに80%以上の精度まで復旧させることにも成功したという。",
-   "url": "https://3quarksdaily.com/3quarksdaily/2026/11/language-models-can-rewrite-their-own-weights.html",
-   "date": "2026-11-27T10:06:41.686000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Microchip、耐放射線RISC-V宇宙船用チップ「PIC64-HPSC」の試験結果を公表**",
-   "summary": "Microchipが64ビットマルチコアRISC-Vの宇宙船用コンピューティング基盤「PIC64-HPSC」の初期放射線試験結果を発表した。耐放射線版PIC64-HPSC1000-RHは総線量200krad(Si)、シングルイベント・ラッチアップ78.2 MeV·cm²/mgの性能を示し、試験中に訂正不能エラーや外部リセットは発生しなかったという。NASAの次世代宇宙船搭載コンピュータ需要に応えるもの。",
-   "url": "https://wisevoter.com/world/us/2026/11/27/microchip-radiation-hardened-spaceflight-computing-chip",
-   "date": "2026-11-27T10:06:41.012000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Kagi、OrionブラウザのLinux/Windows版をオープンソース化**",
-   "summary": "KagiがOrionブラウザのLinux版とWindows版のソースコードをGitHubで公開した（Apache 2.0）。Kagi自身は今後この2つのコードベースをメンテナンスせず、コミュニティによるフォークと継続開発を呼びかけている。iOS/macOS版の開発は引き続きKagiが担当する。",
-   "url": "https://piunikaweb.com/2026/11/27/orion-browser-for-linux-windows-goes-open-source-as-kagi-publishes-github/",
-   "date": "2026-11-27T10:06:40.404000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Windows向け「Python Installation Manager」が登場**",
-   "summary": "Windowsで複数バージョンのPythonを並行管理できる新しい「Python Installation Manager」が登場し、従来のMSIインストーラーに代わる選択肢となった。あわせてPyPIは配布物の形式要件を厳格化し、悪意ある展開攻撃を抑制する。またPython→C++コンパイラ「Shed Skin 1.0」もリリースされた。",
-   "url": "https://news.smargrid.com/software-news/2026/11/protect-your-python-programs-from-problems-and-perils.html",
-   "date": "2026-11-27T10:06:39.811000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**GitHub CopilotのAgent Host——エディタを閉じてもエージェントは働き続ける**",
-   "summary": "GitHub Copilotの新機能「Agent Host」により、コーディングエージェントのセッションがVS Codeのウィンドウから切り離され、ノートPCを閉じても作業が継続されるようになった。Remote SSHやdev tunnel経由で動作し、オープンプロトコルAHPの上に構築されている。11月16日の変更履歴ではClaude Fable 5.2とGemini 4 Carbonも利用可能に。旧Localハーネスは2027年2月に廃止予定。",
-   "url": "https://techdrifting.com/articles/github-copilot-s-agent-host-does-your-editor-still-matter",
-   "date": "2026-11-27T10:06:39.190000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**NVIDIA、ジェンスン・フアンCEOを復帰させる**",
-   "summary": "辞任からわずか11日後の11月23日、NVIDIA取締役会は創業者ジェンスン・フアン氏を社長兼CEOに全会一致で復帰させた。政府高官からのインプットを受け、再任に国家安全保障上のリスクはないと判断したという。フアン氏は不倫スキャンダルを受けて11月12日に辞任していた。なおNVIDIAの2027年度第3四半期売上高は1,158億ドル（前年比+103%）と好調。",
-   "url": "https://www.aljazeera.com/amp/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
-   "date": "2026-11-27T10:06:36.808000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "SteamOS 0.5.11ベータ、Steam Frame向けに正式版候補として公開",
-   "summary": "Valveが11月26日、Steam Frame向けSteamOS 0.5.11ベータを公開。正式版候補と位置づけられ、パススルー（ルームビュー）のグレア修正やストリーミングのデコード性能向上、待機時の消費電力削減、ヘッドセットのトラッキング改善などを実施。SteamVRは2.19.5に更新。",
-   "url": "https://www.noobfeed.com/hardware/valve-steamos-0-511-beta-steam-frame",
-   "date": "2026-11-27T04:06:02.548000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "論文: 部分ルーティングでエージェントを安く・賢く（arXiv:2611.33402）",
-   "summary": "エージェントタスク全体を1つのモデルに任せるのではなく、サブタスクごとに安いモデルへ委譲する「部分ルーティング」を提案する論文が11月26日に公開。過去の実行履歴から委譲先を決めることで、ViBenchのスコアを70.2→78.5に上げつつコストを19%削減したと報告している。",
-   "url": "https://www.foxai.news/en/news/partial-routing-trace-tuned-delegation-for-resource-efficient-agentic-workflows",
-   "date": "2026-11-27T04:06:01.896000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "electronica 2026: ロボティクス・フィジカルAI向けMCUが主役に",
-   "summary": "ミュンヘンで開催されたelectronica 2026では、ロボティクスとフィジカルAI向けのMCU/MPUプラットフォームが目玉に。GigaDeviceはCortex-M7搭載のGD32H7ファミリを発表（ロボット関節サーボ制御向けなど）、InfineonはRISC-Vベースの車載MCUプラットフォーム「AURIX RC1」を披露した。",
-   "url": "https://www.edn.com/electronica-2026-spotlights-robotics-and-physical-ai-as-key-industry-trends/",
-   "date": "2026-11-27T04:05:57.896000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "JPEGの算術符号化を並列化し20〜30%削減する手法、論文が公開",
-   "summary": "従来JPEGの算術符号化にレート歪み最適化量子化（RDOQ）を組み合わせ、再開マーカーで並列処理する手法の論文が11月26日に公開。Huffmanベースの標準エンコーダ比で約20〜30%のビットレート削減を達成しつつ、ビットストリーム互換性を維持するとしている。",
-   "url": "https://www.mdpi.com/2076-3417/16/23/11769",
-   "date": "2026-11-27T04:05:57.064000+00:00"
   }
  ]
 }
