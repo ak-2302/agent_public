@@ -1,6 +1,158 @@
 {
- "generated_at": "2026-11-28T22:16:57.824000+00:00",
+ "generated_at": "2026-11-29T10:17:43.383000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "gpyou — 世界中のGPUクラウドから“今いちばん安い在庫ありGPU”を借りるCLI",
+   "summary": "H100やB200の入手難を背景に、11月27日のProduct Huntで話題になった新サービス。`gpyou gpus`で24GB以上の在庫GPUを世界中のクラウドから安い順に一覧表示し、コンテナやQLoRAファインチューニング、vLLMエンドポイントをそのまま起動できます。 なぜ話題か：料金は借りる前に表示され、プリペイドで秒単位課金。売り切れたら次の最安オファーへ自動で切り替わり、在庫アラートのメール通知も可能。MCPツール付きで、AIアシスタントから「EUで3ドル以下の80GB GPUは？」と聞けるのも今どきらしいポイントです。",
+   "url": "https://www.producthunt.com/products/gpyou",
+   "date": "2026-11-29T10:17:43.383000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "米粒より小さいチップが化学反応を“実況中継”",
+   "summary": "スタンフォード大とコーネル大の研究チームが、0.5mmの光駆動の無線チップを試験管に入れ、反応中の温度や熱のやり取りを0.5秒ごとに無線で送る「リアクション・テレメトリー」をScience誌に発表しました。 何がすごいのか：従来は反応が終わってから1本ずつ分析していたのが、96本の試験管で1時間に約70万データを取得可能に。触媒の失活や危険な発熱をリアルタイムで検出でき、新薬や新素材の探索スピードを大きく上げる技術として注目されています。",
+   "url": "https://humsci.stanford.edu/feature/tiny-chips-can-analyze-chemical-reactions-inside",
+   "date": "2026-11-29T10:17:43.378000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "vercel-labs/agent-desktop — エージェントの“computer use”をスクショなしで実現",
+   "summary": "エージェントがデスクトップアプリを操作する際、従来はスクリーンショット照合が主流でしたが、このRust製CLIはOSのアクセシビリティツリー（macOSのAX、WindowsのUI Automation、LinuxのAT-SPI）を直接読む方式を採用。11月3日のGitHubトレンドで24時間に約3,800スターを獲得しました。 なぜ話題か：画面解像度や見た目に左右されず、ボタンや入力欄を構造として正確に把握できるため、エージェントの誤操作が減る設計。Apache-2.0で公開されており、「エージェントが自分のPCを触る」時代の基盤ツールとして注目されています。",
+   "url": "https://ai-master.dev/en/article/github-trending-le-computer-use-de-vercel-et-laudit-des-agents-monopolisent-le-c",
+   "date": "2026-11-29T10:17:43.345000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Cursor Projectsがマルチプレイヤー化＆Antigravityが/swarmを発表 — エージェント同士が連携する時代へ",
+   "summary": "11月12日、複数エージェントの協調が「チーム単位」に進化しました。CursorのProjectsはマルチプレイヤー化し、チームメンバーのエージェント同士が計画を共有し、競合やマージ衝突を回避しながら作業。GoogleのAntigravityは/swarmをプレビュー公開し、1つのプロンプトから設計・実装・検証の役割分担チームを並列起動できます。 なぜ話題か：これまで「1人がエージェント軍団を操る」が主流でしたが、エージェント同士が直接やり取りして調整する段階に入った転換点。Gemini 4 Carbonの登場とセットで語られ、コーディングエージェントの競争軸が「単体の賢さ」から「チームでの協",
+   "url": "https://bytechap.com/blog/google-and-cursor-launch-rival-multi-agent-coding-systems-for-teams",
+   "date": "2026-11-29T10:17:43.288000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**arXiv論文：プロプライエタリLLM APIの暗号化された推論トレースを盗み出せる脆弱性**",
+   "summary": "MATS、ELLIS Institute Tübingen、マックス・プランク知能システム研究所、Snykの研究者らが、Anthropic・OpenAI・GoogleのAPIが返す暗号化された推論ブロックが、同一プロバイダーのモデル間で流用可能だと報告。推論内容の抽出や個人情報の漏洩、プロンプトインジェクションにつながる可能性を実証実験で示した。",
+   "url": "https://rubric.hrih.si/editions/2026-11-28/77/",
+   "date": "2026-11-29T10:04:23.341000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**SparkFun、ESP32-P4とESP32-C5を組み合わせたIoT RedBoardを発売**",
+   "summary": "SparkFunが49.95ドルの「IoT RedBoard」を発売。無線を持たないESP32-P4（デュアルコアRISC-V 400MHz、AI命令拡張付き）が処理を担い、ESP32-C5モジュールがデュアルバンドWi-Fi・Bluetooth 5 LE・Zigbee/Threadを担当する2チップ構成。MicroPythonとESP-IDFに対応。",
+   "url": "https://circuitdigest.com/news/sparkfun-iot-redboard-pairs-an-esp32-p4-with-an-esp32-c5-for-dual-band-wi-fi-and-zigbee",
+   "date": "2026-11-29T10:04:22.710000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**arXiv論文：BPEで推論スクラッチパッドを最大40%圧縮**",
+   "summary": "AI研究者らが、バイトペアエンコーディング（BPE）を予約済みプライベートUnicode領域に適用し、長いChain-of-Thought推論軌跡を最大40%圧縮できることを実証。数学ベンチマークでの精度劣化なしに、複数ステップの数学問題で出力トークン数を35〜40%削減できたという。",
+   "url": "https://sobasically.ai/stories/arxiv-paper-compresses-reasoning-scratchpads-by-40-using-bpe/",
+   "date": "2026-11-29T10:04:21.791000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**NixOS 26.11 \"Zokor\" リリース**",
+   "summary": "半年サイクルの安定版「NixOS 26.11 \"Zokor\"」が11月28日に公開。Linux 7.3カーネル、Nix 2.35（デーモンレスモード搭載）、GCC 16、GNOME 51 / KDE Plasma 6.8を採用。SSHホスト鍵はハイブリッドML-DSA 44/Ed25519がデフォルトとなり、耐量子暗号に一歩踏み出した。宣言的モジュールも80以上追加。",
+   "url": "https://www.linuxcompatible.org/story/nixos-2611-zokor-ships-with-linux-73-gcc-16-and-postquantum-ssh-keys/",
+   "date": "2026-11-29T10:04:21.238000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Strands Agents SDK for Python v1.68.0公開**",
+   "summary": "AWSのエージェントSDK「Strands Agents SDK Py v1.68.0」が11月27日に公開。BedrockのキャッシュポイントにGPT-5.6+対応、Dogwood認可ハンドラを追加し、OpenAI Responsesのツール出力の順序問題を修正。",
+   "url": "https://deployedbyai.com/log/84a97dddad63/strands-agents-sdk-py-v1-68-0/",
+   "date": "2026-11-29T10:04:20.491000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code 0.29.0が安定版に**",
+   "summary": "QwenLMのコーディングエージェント「Qwen Code」がv0.29.0を安定版としてリリース。ワークスペースのメモリがタスクのワークツリーをまたいで保持されるようになり、ローカルの /verify-pr でPRのコードを実行する前にプレフライトチェックが追加された。変更点は67件（機能22件・修正25件）で、既知の破壊的変更はなし。",
+   "url": "https://aiaulis.com/en/juttu/qwen-code-0-29-adds-a-preflight-before-running-pull-request-code-5dc4e9959bdd/",
+   "date": "2026-11-29T10:04:19.962000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Microsoft、分類・ルーティング特化のマルチモーダルモデル「Decision-1.1」を一般提供開始**",
+   "summary": "Microsoftが、構造化された分類とルーティングに最適化した中規模MoEモデル「Microsoft-Decision-1.1」をGA化。前世代比でレイテンシが半分以下となり、50ミリ秒未満の推論で大規模な企業向けリクエスト振り分けに対応する。",
+   "url": "https://sobasically.ai/stories/microsoft-launches-decision-11-multimodal-classification-models-with-2x-lower-la/",
+   "date": "2026-11-29T10:04:19.413000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Linux Mint 27「Adrien」ベータ公開、Cinnamon 6.8でWaylandに正式対応**",
+   "summary": "人気Linuxディストリ「Linux Mint 27」（コードネームAdrien）のベータが11月27日に公開。Ubuntu 26.04 LTSベース、カーネル7.0を採用し、Cinnamon 6.8でWaylandセッションが正式サポートに。ノートPC向けにハイバネーションも復活。Cinnamon・Xfce・MATEの3エディションがあり、安定版はクリスマス頃の予定。ベータ版のためテスト用途のみ推奨。",
+   "url": "https://www.opensourcefeed.org/linux-mint-27-beta-release/",
+   "date": "2026-11-29T04:07:53.454000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Proton Experimental 11/27更新、FBC: Firebreakのパーティークラッシュなどを修正**",
+   "summary": "Valveが11月27日にProton Experimentalの新ビルドを配信。Strange Brigadeランチャーのメモリリーク、FBC: Firebreakのパーティー参加時のクラッシュ、F1 22/23のVR表示不具合などを修正し、Proton 11.0-3の変更もすべて取り込んだ。",
+   "url": "https://cdkeyprices.uk/news/proton-experimental-fixes-strange-brigade-memory-leak-and-more",
+   "date": "2026-11-29T04:05:22.284000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**Google、エージェントが自らのハーネスを改善する「Self-Improvement Memory」論文を公開**",
+   "summary": "エージェントが過去の編集記録を構造化して蓄積し、タスクハーネスを継続的に自己改善する手法「SIM」を提案。10回のペアのコーディング実験で9勝、平均スコア21.70対19.33と報告。arXiv:2611.18856（11/13投稿）。",
+   "url": "https://groundtruth.day/news/self-improvement-memory-harness-optimization-2026-11-28.html",
+   "date": "2026-11-29T04:05:21.557000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Banana Pi BPI-M2C発売、8TOPSのNPU搭載のRaspberry Pi代替SBC**",
+   "summary": "Banana Piの新シングルボードコンピュータ「BPI-M2C」が発売。Unisoc UIS7885（Cortex-A76×4＋A55×4）、4GB RAM、128GB eMMC、最大8TOPSのNPUを搭載。85×56mmでWi-Fi 5・GbE（PoE対応）付き、価格は239ドル。",
+   "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-eMMC-storage-an-NPU-and-Wi-Fi.1462317.0.html",
+   "date": "2026-11-29T04:05:21.001000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**gzip・Brotli・zstdの使い分けガイド（11/28更新）**",
+   "summary": "静的テキストはBrotliで事前圧縮、動的レスポンスはgzipかzstd、すでに圧縮済みのメディアには何もしない——コンテンツ種別ごとの圧縮アルゴリズム選択をまとめた実践ガイド。zstdはChrome 123以降で Content-Encoding に対応。",
+   "url": "https://pxbo.com/en/guides/http-compression-guide/",
+   "date": "2026-11-29T04:05:20.383000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**HTTPX 0.29.0公開、Python 3.9を切り捨て・FunctionAuthを公開APIに**",
+   "summary": "約2年ぶりのリリース。対応Pythonは3.10以上になり、`httpx.FunctionAuth` が公開APIからインポートできるようになった。変更点はこの2点のみの小規模リリース。",
+   "url": "https://pyrastra.com/posts/httpx-0290-python-310-functionauth-2026/",
+   "date": "2026-11-29T04:05:19.152000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code v2.1.323、実験的な「Code Mode」を追加**",
+   "summary": "Claude Codeの最新版で、ツールを1つずつ呼び出す代わりにJavaScriptを書いてツールを呼び出す実験的オプトイン機能「Code Mode」が追加された。プラグインのバージョン指定のための `engines[\"claude-code\"]` にも対応。",
+   "url": "https://stevengonsalvez.com/cerebro/2026-11-28",
+   "date": "2026-11-29T04:05:18.538000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Ant Group、医療向けMoEモデル「LingSante-3.1-flash」をオープンソース化**",
+   "summary": "Ant Groupが医療AIモデル「LingSante-3.1-flash」をMITライセンスで公開。100万トークンのコンテキストウィンドウを持つMoEモデルで、医療分野のオープンな基盤モデルとして注目される。",
+   "url": "https://www.communeify.com/en/blog/ai-daily-2026-11-29/",
+   "date": "2026-11-29T04:05:17.732000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -328,158 +480,6 @@
    "summary": "CiscoとOpenAIが11月23日に共同公開した、Linux向けオープンソースのセキュリティ基盤。eBPFを使い、脆弱性の修正パッチを待たずに「シールド」と呼ばれる一時的な防御を、再起動なしで稼働中のシステムへ差し込めるのが特徴。 なぜ話題か：AIエージェントが脆弱性を見つけ、シールドを生成・検証まで行う「エージェント駆動の防御」を前提に設計されている点。AIが攻撃を高速化する時代の「自己防衛するインフラ」として注目されている。Tetragon（Isovalent）の後継にあたる。",
    "url": "https://github.com/shirudo-dev/shirudo",
    "date": "2026-11-27T22:16:51.663000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Proton Experimental更新（11/27）、FBC: Firebreakのクラッシュなどを修正",
-   "summary": "「EVERYONE'S TIER LIST」がプレイ可能に。FBC: Firebreakのパーティ参加時クラッシュ、Terminator: Dark Fate – Defianceのカットシーン音声欠落、Strange Brigadeのメモリリークなどを修正。",
-   "url": "https://steamdeckhq.com/news/proton-experimental-update-fixes-fbc-firebreak/",
-   "date": "2026-11-27T22:04:27.106000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "GPT-6 Astraの助けを借りた量子重力の論文がarXivに登場（未査読）",
-   "summary": "スタンフォードの物理学者Venkatesa Chandrasekaran氏が、重力を量子力学で記述する枠組みを提案する83ページの論文を11月25日にarXivへ投稿。数か月にわたり約4億トークン分の計算資源をOpenAIが提供し、GPT-6 Astraが計算と証明の作成を支援したという。査読は未了。",
-   "url": "https://www.therundown.ai/news/gpt-6-astra-quantum-gravity-paper",
-   "date": "2026-11-27T22:04:26.298000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "Waveshare、28×18mmの超小型ボード「ESP32-S31-Zero」を発表",
-   "summary": "Espressifの新型ESP32-S31（デュアルコア32bit RISC-V、最大320MHz）を搭載。Wi-Fi 6、Bluetooth 5.4、Zigbee/Thread対応で、最大32MBのPSRAM/フラッシュを備える。",
-   "url": "https://blog.vinjo.co.in/blog/2026-11-27-waveshare-launches-the-esp32-s31-zero-hacksterio",
-   "date": "2026-11-27T22:04:25.576000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "純Rustのzstd実装「yolowzstd 0.1.3」、圧縮速度と圧縮率を大幅改善",
-   "summary": "新しいSWARベースのマッチャーやエントロピー誘導の最適パーサーを導入し、レベル9で最大2.37倍の高速化。デコードも最大29.5%高速化した。",
-   "url": "https://pulseaugur.com/cluster/375628-yolowzstd-0-1-3-boosts-compression-speed-and-ratio-in-pure-rust",
-   "date": "2026-11-27T22:04:24.969000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Omarchy 4.6-RC1公開、ローカルAI統合を強化",
-   "summary": "Arch LinuxベースのディストリビューションOmarchyの次期版リリース候補。ローカルAIとの統合を深め、独自のファイルマネージャーを追加した。",
-   "url": "https://elph.ru/en/news/vyshla-omarchy-4-6-rc1-bolshe-lokalnogo-ii-i-sobstvennyi-failovyi-menedzher/",
-   "date": "2026-11-27T22:04:24.251000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "Anthropic、Claude Messages APIの中核をPythonからRustへ移行",
-   "summary": "11月26日にダウンタイムなしで移行を完了。コードの8割以上をClaudeが生成し、自律検証で進めたという。高トラフィックのストリーミング処理でPythonのCPU・メモリ限界が背景に。",
-   "url": "https://betabriefing.ai/channels/the-gateway-signal/briefings/2026-11-27/",
-   "date": "2026-11-27T22:04:23.557000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Claude Codeの中心メンバーがOpenAIへ――Codex再構築の動き",
-   "summary": "Claude Codeを手がけたエンジニア3人が3週間でOpenAIへ移籍。11月25日には中心人物のThariq Shihipar氏が移籍を発表し、OpenAI側は「Codexを再構築する時が来た」と発言。コーディングエージェント競争が人材獲得競争の様相に。",
-   "url": "https://ai-trends-daily.pages.dev/blog/claude-code-team-joins-openai-2026",
-   "date": "2026-11-27T22:04:22.909000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "NVIDIA、30Bパラメータの画像生成モデル「Nemotron-Labs-Image-30B-A3B」をオープンソース化",
-   "summary": "拡散モデルではなく自己回帰型で画像トークンを逐次生成するモデル。重みをHugging Faceで公開し、エージェント連携システムは一部ベンチマークでGPT Image 2を上回るとされる。11月27日公開。",
-   "url": "http://aisengtech.com/ai-research-open-source-llm-brief-2026-11-27/",
-   "date": "2026-11-27T22:04:22.210000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文：モデル自身にコンテキスト管理を任せる「モデル駆動型コンテキスト管理」の現状**",
-   "summary": "エージェントハーネスが要約による圧縮を肩代わりする現状に対し、モデル自身がいつ・何を圧縮するかを決める「モデル駆動型コンテキスト管理」を調査した論文がarXivに登場。コンテキストAPIを通じてモデルが自律的に管理するアプローチの到達点と課題を整理している。",
-   "url": "https://arxiv.org/abs/2611.34147v1",
-   "date": "2026-11-27T16:05:20.060000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Valve、Proton 11.0-3をリリース——新たに15タイトルに対応**",
-   "summary": "WindowsゲームをLinux／Steam Deckで動かす互換レイヤーProtonの安定版アップデート。「City Car Driving」「Blair Witch VR」など15タイトルに新たに正式対応し、32bit OpenXRの初期サポートも追加。「Borderlands 4」「Far Cry 5」などの不具合修正も含み、Steamクライアント経由で自動配信中。",
-   "url": "https://en.gamegpu.com/news/igry/valve-vypustila-proton-11-0-3-s-podderzhkoj-15-novykh-igr-na-linux-i-steam-deck",
-   "date": "2026-11-27T16:05:20.052000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Infineon、初のRISC-V車載マイコン「AURIX RC1」を発表**",
-   "summary": "InfineonがオープンなRISC-Vを採用した初の車載グレードマイコンプラットフォーム「AURIX RC1」を発表。ボディ、バッテリー管理、ブレーキ、操舵、電動化など車両の各ドメインをカバーし、ゾーンコントロールやADASの安全制御まで対応。中国EVメーカーなどと業界団体「RISC-V Club」も立ち上げ。サンプル出荷は2027年予定。",
-   "url": "https://www.motorsmagazine365.com/infineon-launches-aurix-rc1-its-first-risc-v-automotive-chip-platform/",
-   "date": "2026-11-27T16:05:19.989000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Firefoxが辞書圧縮（Dictionary Compression）に対応**",
-   "summary": "FirefoxがCompression Dictionary Transportによる辞書圧縮を出荷。共通の辞書を使って圧縮することで、繰り返し訪れるページなどの転送量を削減できる。Webパフォーマンス改善の新しい標準技術として注目される。",
-   "url": "https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/",
-   "date": "2026-11-27T16:05:19.960000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Omarchy 4.6-RC1公開、ローカルAI統合を強化**",
-   "summary": "Arch Linuxベースのディストリ「Omarchy」の4.6リリース候補が公開。ローカルAIの統合を深め、独自のファイルマネージャーを追加。コーディングエージェントがオンデバイスのモデルやtailnet経由のモデルをネットワーク遮断コンテナ内で利用できるように。正式版はこの後。",
-   "url": "https://subagentic.ai/posts/omarchy-4-6-rc1-local-agent-models/",
-   "date": "2026-11-27T16:05:09.124000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Ant Group、画像生成モデル「Ming-Image-0.2-Design」をオープンウェイトで公開**",
-   "summary": "デザイン特化のテキストto画像モデル（60億パラメータ）をMITライセンスで公開。Hugging Faceで重みを入手でき、Artificial Analysisの画像生成リーダーボードではオープンウェイトモデルで首位（Elo 1,095）。EC画像やUIモック、ポスターなど文字入りデザイン生成が得意。来週にはレイヤー分解版の公開も予定されている。",
-   "url": "https://i10x.ai/news/ming-image-0-2-design-open-image-model-elo-80gb-gpu",
-   "date": "2026-11-27T16:05:09.056000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Pydantic、ターミナル向けコーディングエージェント「Pax」を公開**",
-   "summary": "Pydantic AI Harness SDKのベータと同時に、公式ターミナルコーディングエージェント「Pax」をリリース。すべてがプラグイン構成で、任意のモデルや自作エージェントを使え、Claude Code／Codexのセッションも引き継ぎ可能。自社ベンチ（Harness-Bench SWE81）では4ハーネス中最高の平均スコア58.5を記録。uvx pydantic-ai-pax ですぐ試せる。",
-   "url": "https://pydantic.dev/articles/pax-harness-beta",
-   "date": "2026-11-27T16:05:08.997000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Anthropic、Messages APIのPython実装をRustへ移行——8割以上をClaudeが記述**",
-   "summary": "AnthropicがMessages APIの中核をPythonからRustへ書き換えた取り組みを公開。出荷されたコードの8割以上をClaudeエージェントが書き、人間はレビュー役に回ったという。エージェントによる大規模リライトの実例として注目される。",
-   "url": "https://iocloud.info/news/anthropic-rewrote-its-api-in-rust-4-other-stories/",
-   "date": "2026-11-27T16:05:08.958000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Saparo",
-   "summary": "買い物リンクを貼るだけで、米国の複数ストアで同じ商品を探し、クーポン・キャッシュバック・カード特典の組み合わせを検証して最安の買い方を提示するAIショッピングエージェント。送料・税金込みの総額で比較でき、決済はユーザーが店舗側で自分で行う仕組み。11/20にProduct Huntでデイリー1位を獲得し、現在ベータ公開中。",
-   "url": "https://www.producthunt.com/products/saparo",
-   "date": "2026-11-27T10:16:51.582000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "（11/26発表）",
-   "summary": "DeepLの音声翻訳モデル第2世代。音声→音声へ直接翻訳するエンドツーエンド設計で、従来の「文字起こし→翻訳→音声合成」の3段構えを1つのモデルに統合した。DeepLによれば前モデル比で翻訳の遅延（中央値）が50%減。東京で開かれた初のUnmute Summitで発表され、英・独・仏・西・日・韓の6言語に対応。DeepL Voiceのオンライン会議・対面会話・APIで自動的に有効化される。",
-   "url": "https://www.prnewswire.com/apac/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950696.html",
-   "date": "2026-11-27T10:16:51.548000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "PeakCut",
-   "summary": "配信中のライブストリームをリアルタイムで切り抜き、9:16のショート動画に変換するセルフホスト型クリッパー（MITライセンス）。自分のAIキーを持ち込み、音声処理はオンデバイス、完成クリップはYouTube／Instagram／TikTokへ自動投稿も可能。11/14公開から9日で約1,800スターを集め、GitHubトレンド入りした。",
-   "url": "https://github.com/haziqahmedqasmi/PeakCut",
-   "date": "2026-11-27T10:16:51.537000+00:00"
   }
  ]
 }
