@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-11-29T10:17:43.383000+00:00",
+ "generated_at": "2026-11-29T16:10:10.029000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**LlamaIndex、CPUで動く8.1MパラメータのOCRモデル「OCRia-nano-1」を公開**",
+   "summary": "LlamaIndexが11月23日に発表したOCRia-nano-1は、4BパラメータのOCRia-1から蒸留した7つの小モデルからなる文書解析モデル。重みはオープンで、GPUなしのCPUだけで動作し、テキスト読み取り・表の再構築・レイアウト復元を行う。LlamaIndexの自社ベンチマークParseBench-2では59.2を記録し、1コアで1ページあたり426ms。オープンソースのLiteParse内で動く。",
+   "url": "https://oossa.com/en/llamaindex-launches-8-1-m-parameter-ocr-model-that-runs-on-cpus",
+   "date": "2026-11-29T16:10:10.029000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**OpenClaw 2026.11.11リリース、モデル接続やメモリ、プラグインの修正を含む**",
+   "summary": "オープンソースのAIエージェント実行環境OpenClawが11月29日、バージョン2026.11.11をGitHubで公開。モデル接続、メッセージングチャンネル、メモリ、プラグインの修正を含むアップデートとセキュリティ修正。MITライセンス。",
+   "url": "https://aiaulis.com/en/juttu/openclaw-releases-version-2026-11-11-with-update-and-security-fixes-0cee1e7d1230/",
+   "date": "2026-11-29T16:06:03.913000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**usbnet: Raspberry Pi経由でMacからESP32を書き込める小さなツール**",
+   "summary": "Raspberry PiにUSBハブ経由でつないだESP32-S3を、Macから`rfc2217://`ポートとして見せ、esptoolで書き込めるようにするツール「usbnet」が11月28日に公開された。約1,000行のPython＋シェル、MITライセンス。Uno R3の書き込み・検証も確認済み。",
+   "url": "https://sinkers.github.io/devlog/2026/11/28/usbnet/",
+   "date": "2026-11-29T16:06:01.404000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**GPT-6 Astra、専門家作成の高度な理論物理学問題50問中49問を解く**",
+   "summary": "NYTの11月28日報道によると、OpenAIのGPT-6 Astraが、専門家が作成した古典物理・量子場理論・統計力学・重力・宇宙論などの高度な理論物理学問題50問のうち49問を正解。AnthropicのOpus 5.5は92%だったという。結果は10月にarXivへ投稿されている。",
+   "url": "https://dongascience.com/en/news/81122",
+   "date": "2026-11-29T16:06:01.312000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PydanticのターミナルエージェントPax、サンドボックスなしで動く点に注意**",
+   "summary": "Pydanticが11月25日に公開したターミナル型コーディングエージェントPaxは、公式ドキュメントにもある通り「サンドボックスなし・承認ステップなしで、ユーザー自身としてコマンド実行やファイル編集を行う」。11月28日にはPyPIで0.77.0が公開された。試す際は専用の環境・権限で使うのが安全。Python 3.11以上、MITライセンス。",
+   "url": "https://kryptonforge.in/blog/2026-11-28-pydantic-pax-runs-as-you-no-sandbox-what-to-do-before-first-run",
+   "date": "2026-11-29T16:06:01.198000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新サービス",
@@ -440,46 +480,6 @@
    "summary": "Artificial AnalysisのCoding Agent Index 2.1（11月27日時点）で、Google Antigravity＋Gemini 4 Neonが58.6でトップに。Claude Code（58.5）を僅差で上回った。Codexはタスクあたりのコストが最も安い。",
    "url": "https://enjoy.dev/blog/best-ai-coding-agent/",
    "date": "2026-11-28T04:05:43.255000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Tencent、推論高速化モデル「DFly2」をオープンソース化**",
-   "summary": "Tencentが長文脈推論のトークン生成を加速するドラフトモデル「DFly2」を公開。重み・学習コード・技術レポート付き。DeepSeek-V4.1-Flashで最大81%のスループット向上、エージェントタスクでは最大4.2倍の高速化を報告している。",
-   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/",
-   "date": "2026-11-28T04:05:42.753000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "AI Context Flow MCP",
-   "summary": "複数のAIエージェントで共有できる「記憶」のレイヤー。MCP経由で、Claudeに保存した情報を翌日ChatGPTやCursorのエージェントが同じ内容で引き継げる。11月21日にProduct Huntで公開され、その日の2位に。 なぜ話題か：使うエージェントが増えるほど「エージェント間の記憶の断絶」が課題になる中で、共有メモリという発想が注目されている。エージェント同士の連携を支える plumbing（配管）系ツールの代表例。",
-   "url": "https://openaimaster.ai/7-new-ai-tools-week-47-november-2026/",
-   "date": "2026-11-27T22:16:53.468000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Superpowers",
-   "summary": "コーディングエージェント向けの「スキルベース開発手法」。仕様を決めてから計画を立て、サブエージェントに実装とテストを任せる流れをスキルとして体系化したもので、GitHubで今週の注目リポジトリ上位に入っている。 なぜ話題か：エージェントに「どう開発を進めるか」の型を与えるアプローチで、Claude Codeなどのエージェントのプラグインマーケットから無料（MIT）で使える。エージェント時代の開発ワークフローとして注目されている。",
-   "url": "https://github.com/obra/superpowers",
-   "date": "2026-11-27T22:16:52.837000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Solana Playground",
-   "summary": "Solanaが11月25日に発表した、ブラウザだけでSolanaのプログラムを学び・作り・デプロイできる開発環境。ローカルの重いセットアップは不要で、AIエージェントがコードの説明や共同編集を手伝ってくれるのが新しいポイント。 なぜ話題か：2022年からベータ運用されていた従来版を刷新し、初心者でもブロックチェーン開発に入りやすくなったこと。AIアシスト付きのブラウザ完結型開発環境という形が、他のチェーンにも広がりそうだと注目されている。",
-   "url": "https://cryptobriefing.com/solana-playground-ai-developer-tool/",
-   "date": "2026-11-27T22:16:52.267000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "Shirudo（シルード）",
-   "summary": "CiscoとOpenAIが11月23日に共同公開した、Linux向けオープンソースのセキュリティ基盤。eBPFを使い、脆弱性の修正パッチを待たずに「シールド」と呼ばれる一時的な防御を、再起動なしで稼働中のシステムへ差し込めるのが特徴。 なぜ話題か：AIエージェントが脆弱性を見つけ、シールドを生成・検証まで行う「エージェント駆動の防御」を前提に設計されている点。AIが攻撃を高速化する時代の「自己防衛するインフラ」として注目されている。Tetragon（Isovalent）の後継にあたる。",
-   "url": "https://github.com/shirudo-dev/shirudo",
-   "date": "2026-11-27T22:16:51.663000+00:00"
   }
  ]
 }
