@@ -1,6 +1,142 @@
 {
- "generated_at": "2026-11-29T22:17:18.705000+00:00",
+ "generated_at": "2026-11-30T10:17:14.717000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "専門家が知識を発信し、フォロワーを顧客につなげるためのハブサービス。記事を公開すると適切な読者に届け、誰が読んだかを記録し、AIエージェントがClaudeやChatGPT経由でフォローアップまで対応。11月29日にProduct Huntでデイリー2位を獲得し話題に。無料プランは購読者500人まで。",
+   "summary": "",
+   "url": "https://www.hunted.space/dashboard/nashra-turn-followers-into-clients",
+   "date": "2026-11-30T10:17:14.717000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "香港科技大学の研究チームが、フルカラー撮影・160度超の広視野・イベント駆動型の動き検出を備えた人工眼を開発。半球状の人工網膜に約36万7500画素を集積し、2020年の100画素から大幅に向上。Nature Materialsに掲載され、ロボットの視覚センサーや視覚補助デバイスへの応用が期待されている。",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-11-high-resolution-bionic-eye-combines.html",
+   "date": "2026-11-30T10:17:14.681000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "デスクトップのMCPエージェントからiPhone/Androidの実機を操作できるオープンソースツール。画面ミラーリング、タップ、文字入力に対応し、重要な操作は人間が承認する仕組み。11月6日公開から約2週間で2,000超のスターを集めGitHubトレンド入り。銀行認証や2FAなど、モバイルアプリでしかできない作業をエージェントに任せられる点が注目されている。",
+   "summary": "",
+   "url": "https://www.explainx.ai/blog/diygod-pinky-phone-mcp-agent-human-in-loop-2026",
+   "date": "2026-11-30T10:17:14.615000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "IBMとMicrosoftが11月10日に発表したAIエージェント基盤。6,000以上のプリビルドAIエージェントとMicrosoftのクラウド基盤を組み合わせ、銀行・保険・小売の業務プロセス自動化を狙う。業界特化型エージェントの大規模展開として注目されている。",
+   "summary": "",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ibm-and-microsoft-launch-ai-agent-platform/",
+   "date": "2026-11-30T10:17:14.573000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Deadlock、11月29日のマイナーアップデートで基本体力+25・銃ダメージ+4%",
+   "summary": "ValveがDeadlockのマイナーアップデート（11-29-2026）を配信。基本体力が+25、ほとんどのヒーローの基本銃ダメージが+4%。ランク解放に必要なポイントが35→30に緩和され、Hauntsやクレートの報酬・リスポーンも調整。WardenのLast Standなどが弱体化。",
+   "url": "https://gamersclassified.com/latest-news/deadlock-minor-update-29-november-base-health-gun-damage-haunts-mid-boss-warden-kelvin/",
+   "date": "2026-11-30T10:05:18.119000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "良性のRLが潜在バックドアを増幅する（Carliniら、arXiv:2611.35190）",
+   "summary": "SFTで仕込まれたバックドアは攻撃成功率0〜0.2%だったが、通常のRL後学習を経ると訓練分布で40〜98%、未知の評価でも13〜30%まで上昇——RLのデータや報酬関数を改変しなくても起きる、という研究。Qwen3-8BとClaude Haiku 4.5で検証。既存のガードモデルやLLM監査では検出が難しいことも指摘。",
+   "url": "https://arxiv.org/abs/2611.35190",
+   "date": "2026-11-30T10:05:17.254000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "OCIイメージのレイヤー圧縮をgzipからzstdに替えると約20%軽量化",
+   "summary": "コンテナイメージのレイヤー圧縮をgzipからzstdに切り替えると、内容を変えずにイメージサイズを約20%削減できるとするベンチマーク結果。zstdへの移行だけで得られる効果として紹介されている。",
+   "url": "https://tldr.tech/story/f4377526-5b5f-43a5-8444-3c3b2b80b1dd",
+   "date": "2026-11-30T10:05:15.827000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "APIリンター「Spectral」のコミュニティフォーク「OpenLint」がapidays Parisで始動",
+   "summary": "OpenAPI/AsyncAPI/Arazzo文書を検査するルールセット形式を、ベンダー中立のオープン仕様として定義するプロジェクト「OpenLint」が始動。Spectralのコミュニティフォークで、Apache 2.0ライセンス。仕様書・240件の適合性テスト・npm版ツールボックスを公開済み。オランダ政府の開発者ポータルも11月に移行した。",
+   "url": "https://www.internationaltechtimes.com/article/959385927-openlint-launches-at-apidays-paris-an-open-vendor-neutral-standard-for-api-governance-rules-hosted-in-europe",
+   "date": "2026-11-30T10:05:15.116000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "Python Weekly #10: 3.15.2の緊急セキュリティリリースを振り返る",
+   "summary": "今週の公式ブログは新発表なしの静かな週。その分、10月26日に5ブランチ同時に出た3.15.2等の「緊急セキュリティリリース」（eMudhraの中間CA鍵の危殆化への対応）や、3.10のメンテナンス終了、ドキュメント翻訳チームへのTransifexのスポンサー提供などを整理したまとめ。",
+   "url": "https://daily.steinslab.io/en/lang/2026-11-30-python-weekly-2026-w49/",
+   "date": "2026-11-30T10:05:12.331000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Perplexity、Claude生成コードを監査する新Teammateを投入——エージェントが同社トークン使用量の約7割に",
+   "summary": "Perplexityが、Claudeが書いたコードを監査する専用Teammateを発表。バグや隠れた上書き、トークンの使い方のズレをチェックする。PerplexityのCEOによると、エージェント（ComputerとTeammates）が同社の外部トークン使用量の約70%を占めるまでに拡大したという。",
+   "url": "https://dev.to/paullovelace/perplexitys-new-teammate-audits-claudes-code-and-agents-now-drive-70-of-its-token-use-37e3",
+   "date": "2026-11-30T10:05:11.745000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Tencent、3D生成AI「Hy3D 3.6」を発表",
+   "summary": "Tencentがプロ向け3Dアセット生成モデル「Hy3D 3.6」を発表。よりクリーンな高ポリゴン形状、部品構造の再現、PBRマテリアルマップの品質向上が特徴。Tencent CloudのTokenHubでAPI提供を開始し、Tencent Design Mioraなどにも統合済み。",
+   "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html",
+   "date": "2026-11-30T10:04:46.773000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Debian 14「Forky」がSteam Deckで動作",
+   "summary": "Debianメンテナーの報告によると、次期Debian 14「Forky」がSteam Deckで動作し、スリープやサスペンド、Wi-Fi、Gamescopeなど大半のハードウェアが機能するとのこと。SteamOS以外の選択肢として、Steam Deckで汎用Linuxディストリビューションを使う道が広がっています。",
+   "url": "https://wisevoter.com/world/2026/11/29/debian-14-forky-runs-on-steam-deck",
+   "date": "2026-11-30T04:07:25.377000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "実験計画とロボット制御をつなぐ適応型AIエージェント「ESA」",
+   "summary": "UCLなどの研究チームが、科学実験を自律的に計画・実行する「Embodied Science Agent（ESA）」をarXivで発表しました。廃水処理の染料除去実験で、実験の計画からロボットによる実行までを自律的に行えたとのこと。デジタルエージェント、身体化エージェント、両者をつなぐインターフェースの3要素で構成されています。",
+   "url": "https://techxplore.com/news/2026-11-ai-agent-experimental-robotic-wastewater.html",
+   "date": "2026-11-30T04:07:24.832000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "pico6502：RP2350B＋ESP32-S3で6502 CPUをエミュレートするボード",
+   "summary": "Raspberry Pi RP2350BとESP32-S3を使い、BBC MicroやApple Iの40ピンCPUソケットに直接挿して往年の6502をエミュレートするボード「pico6502」が登場しました。RP2350BのPIOでバス信号のタイミングを再現し、ESP32-S3がネットワークやストレージ、ブラウザ管理画面を担当。仮想フロッピー/HDDやカセットのエミュレーションも備え、物理モードで実機の97%の性能を達成しています。ファームウェアはGPLv3で公開。",
+   "url": "https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/",
+   "date": "2026-11-30T04:07:24.141000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "AI Open Source Weekly（11/18〜24）",
+   "summary": "今週のオープンソースまとめです。AG-UIがLangGraphの再開制御を厳格化、Univerがスプレッドシートの編集権限をクライアントと協調サーバーの両側で適用、ffmpeg-skillが多言語トラックの書き出しに対応。TensorRT-LLM 1.3はRubin対応をプレビューで開始しました。",
+   "url": "https://www.aigcage.com/en/radar/aigc-open-source-weekly-2026-11-18-24",
+   "date": "2026-11-30T04:07:04.279000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Perplexity、コード監査用のAIチームメイトを発表",
+   "summary": "Perplexityが、Claudeで生成されたコードを監査するNeon搭載のチームメイトを発表しました。CEOによれば、エージェントが外部トークン量の約70%を占めるまでになっているとのこと。AIコーディングが「書く」から「検証する」フェーズへ移っていることを示す動きです。",
+   "url": "https://www.communeify.com/en/blog/ai-daily-2026-11-30/",
+   "date": "2026-11-30T04:07:03.392000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Qwen-Audio-Jev、11月30日に公開",
+   "summary": "AlibabaのQwenチームが音声判定モデル「Qwen-Audio-Jev」を公開しました。音声をテキストに変換せず、1回の推論で分類・真偽判定・スコアを直接出力するのが特徴です。BaseはQwen3.5-35B、Tinyは0.8Bで160msのストリーミングに対応。音声エージェントの「判断層」として使えるモデルです。",
+   "url": "https://www.startrise.io/models/",
+   "date": "2026-11-30T04:06:53.720000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新サービス",
@@ -344,142 +480,6 @@
    "summary": "1年半ぶりのメジャーアップデートとなるzstd 1.6.0が公開。AArch64での展開高速化、SVE2対応CPUでの圧縮高速化、RISC-VのRVV活用などを追加。CVE-2026-124851を含む複数の不具合修正もあり、更新が強く推奨されている。",
    "url": "https://fosswire.org/news/zstd-16-released-with-aarch64-and-risc-v-performance-optimiz",
    "date": "2026-11-28T22:06:02.690000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "7枚のESP32-S3で動く「シミュレーション国家」Microcontrôland",
-   "summary": "ESP32-S3ボード7枚だけで動くシミュレーション国家「Microcontrôland」が公開された。120人のニューラルネット市民が選挙を行い、日刊新聞を発行する。消費電力は約6.4W。低コストなマイコンでも社会シミュレーションが回ることを示す実験。",
-   "url": "https://wisevoter.com/world/2026/11/28/microcontroland-simulated-republic-esp32-boards",
-   "date": "2026-11-28T22:06:02.686000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "Liquid AI、意思決定モデル「d1.3-ultra」を発表",
-   "summary": "Liquid AIが意思決定に特化した新モデルd1.3-ultraを11月27日に公開。Artificial AnalysisのDecision Indexで76.4を記録し首位に。ランキング機能や、画像・音声からの数値・日付の抽出、音声中の区間特定などの新機能を追加。料金は入力100万トークンあたり0.042ドル、出力は無料。",
-   "url": "https://chainaiwire.com/liquid-ai-d1-3-ultra-decision-model/",
-   "date": "2026-11-28T22:05:39.876000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Microsoftの研究: コーディングエージェントがプロンプト最適化でも専用手法を上回る",
-   "summary": "Microsoft Researchの論文「Coding Agents are Strong Prompt Optimizers」によると、既成のコーディングエージェントを使う手法CASDが、4つのエージェントベンチマークで平均+16.6ポイント改善。1プロンプトあたり約1.60ドルと、従来手法の約22分の1のコストで、専用のプロンプト最適化手法GEPAを3つのベンチマークで上回った。",
-   "url": "https://wpnews.pro/news/microsoft-paper-finds-coding-agents-beat-dedicated-prompt-optimizers-at-tuning",
-   "date": "2026-11-28T22:05:39.823000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "純Rust製のPhotoshopクローン「PhotoCraft」がGitHubスター8万超え",
-   "summary": "Rustだけで作られたオープンソースの画像編集ソフトPhotoCraftが公開され、GitHubスターが8万を超えた。WebAssemblyへのコンパイルに対応し、AIコーディングアシスタントがバッチ処理をローカルで実行できるMCP対応も備える。サブスクリプション不要のデスクトップエディタとして注目されている。",
-   "url": "https://betabriefing.ai/channels/the-builders-canvas/briefings/2026-11-28/",
-   "date": "2026-11-28T22:05:39.758000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "packaging 26.4がリリース — Python 3.9のサポートを終了",
-   "summary": "Pythonのパッケージング基盤ライブラリpackaging 26.4が公開。Python 3.9のサポートを終了し、環境を再利用してマーカーを高速に評価できるprepare_environment()などを追加。ベンチマークでは~=フィルタが30〜45%高速化するなど、全般的な性能改善も。",
-   "url": "https://discuss.python.org/t/announcement-packaging-26-4-released/110276",
-   "date": "2026-11-28T22:05:39.738000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "Sber、次世代「GigaChat 4」を発表",
-   "summary": "ロシアSberが11月26日、モスクワのAI Journeyで次世代モデル「GigaChat 4」を発表しました。複数ステップのタスクを自律的に計画・実行・検証できるエージェント型モデルで、100万トークンのコンテキストに対応。コンパクト版「GigaChat 4 37B」はGPU 1〜2枚やノートPCでも動作し、フラッグシップモデルはMITライセンスで公開されました。",
-   "url": "https://www.business-standard.com/content/press-releases-ani/sber-unveils-next-generation-of-gigachat-4-models-capable-of-operating-autonomously-and-solving-complex-tasks-126112800256_1.html",
-   "date": "2026-11-28T16:04:52.235000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Steam、「割引とイベント」ページを刷新 — パーソナライズ表示が常設に",
-   "summary": "Valveが11月26日、Steamの「割引とイベント」ページを刷新しました。表示されるカテゴリやゲームが、ユーザーごとのパーソナライズと人気・トレンドの組み合わせで選ばれるように。ブラックフライデーの装飾は11月30日に外れますが、新レイアウトはその後も残ります。なおValveは公式のブラックフライデーセールを実施しておらず、割引は各開発者が設定しています。",
-   "url": "https://gpdsgameshop.com/blog/steam-discounts-and-events-page-redesign-personalized-picks",
-   "date": "2026-11-28T16:04:52.108000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "Waveshare、ESP32-S31搭載の4.3インチタッチLCD開発ボードを発売",
-   "summary": "WaveshareがESP32-S31搭載の4.3インチタッチLCD開発ボードを発表しました（11月28日）。デュアルコアRISC-V（最大320MHz）、フラッシュ/PSRAM各16MB、800×480のIPSタッチ画面に加え、RS485とCAN FDを搭載。ESP-IDF v6.1のサンプル16種が用意され、Arduinoは現時点で未対応です。",
-   "url": "https://www.geeky-gadgets.com/waveshare-esp32-s31-touch-lcd/",
-   "date": "2026-11-28T16:04:52.043000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "skeeto氏、軽量なC++製コーディングハーネス「Prospero」を公開",
-   "summary": "プログラマーのChristopher Wellons氏（skeeto）が、Dear ImGuiベースのネイティブC++製LLMコーディングハーネス「Prospero」を公開し、11月27日にHacker Newsのフロントページに到達。Windows/macOS/Linux向けの単一バイナリで、OpenAI・Anthropic APIやllama.cpp/vLLM経由のローカル推論に対応。Unlicense（パブリックドメイン）で公開されています。",
-   "url": "https://aiweekly.co/alerts/skeeto-releases-prospero-a-native-c-coding-harness-for-llms",
-   "date": "2026-11-28T16:04:52.032000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Solana PlaygroundにAIコーディングエージェント搭載",
-   "summary": "Solana Developersがブラウザ版IDE「Solana Playground」にAIコーディングエージェントを追加しました（11月25日）。RustやAnchorをローカルに導入せず、ブラウザ上でスマートコントラクトの説明やコード編集が可能に。チャットパネルからコードの質問や書き換えができます。",
-   "url": "https://www.crypto-news-flash.com/solana-playground-ai-agent/",
-   "date": "2026-11-28T16:04:52.002000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "Bitmovin、Encoder Version 3を発表 — AV1は同画質で66%高速化",
-   "summary": "Bitmovinが11月27日、エンコーダーの新版「Encoder Version 3」を発表。新しいHEVCコーデックは同画質で約15%低いビットレート、AV1はエンコード時間を66%短縮しつつ同画質でHEVC比23%少ないビット数に。低遅延ライブ向けにMedia over QUICにも対応し、ClaudeやChatGPTなどからエンコード状況を問い合わせられるMCPサーバーも追加されました。",
-   "url": "https://www.digitalmediaworld.tv/awards/bitmovin-encoder-version-3",
-   "date": "2026-11-28T16:04:52.002000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "今週のパッケージ管理: uv 0.13.10がセキュリティ修正",
-   "summary": "Andrew Nesbitt氏の週刊まとめ（11月28日）より。uv 0.13.10はZIPアーカイブ解析の差異による脆弱性（GHSA-vjvj-3m3f-fgmm）を修正し、uv.lockの依存関係検証も強化。packaging 26.4はPython 3.9を切り捨て、pnpmやmiseなど各ツールの新版も紹介されています。",
-   "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
-   "date": "2026-11-28T16:04:51.995000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "MIT、センサーとコンピュータを自ら搭載した羽ばたき式マイクロロボットを発表",
-   "summary": "マイクロカセットほどの大きさ・クリップより軽い羽ばたき式マイクロロボットが、搭載したセンサーとマイコンだけで位置・姿勢を推定し、モーションキャプチャなしで複雑な軌道を飛んでヒマワリに着陸することに成功しました。人工筋肉を大型化して揚力を46%向上させ、わずか244mgの電子パッケージを搭載可能に。精密農業での人工授粉や作物の健康モニタリングへの応用が期待され、Science Roboticsに掲載されたことで話題になっています。",
-   "url": "https://www.eecs.mit.edu/this-featherweight-flying-robot-carries-its-own-sensors-and-computers/",
-   "date": "2026-11-28T10:16:33.712000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Google、コーディングエージェント向け新モデル「Gemini 4 Neon」を発表",
-   "summary": "11月18日に公開されたGemini 4シリーズの新モデル。複雑なプログラミングや推論、業務ワークフローの自動化が得意で、第三者評価のコーディングエージェント指数で首位を獲得しました。タスクあたりのコストはCarbonより32%低く、GitHub Copilotにも同日から展開。GeminiアプリやAI Studio、Antigravityでも利用可能です。",
-   "url": "https://ai.codigital.co.jp/en/news/gemini-4-neon/",
-   "date": "2026-11-28T10:16:33.687000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Metaのオープンソース・デザインシステム「Astryx」が急上昇中",
-   "summary": "Meta社内で8年育ち、13,000以上のアプリで使われてきたデザインシステムをオープンソース化。150以上のアクセシブルなReact 19コンポーネント、テーマ機能、CLIを備え、「人とAIエージェントが同じ方法でUIを組める」設計が売りです。先週だけで8,700スターを獲得し、GitHubトレンドを席巻しています。",
-   "url": "https://github.com/meta/astryx",
-   "date": "2026-11-28T10:16:33.680000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Alibaba Cloud、話しながら裏で作業する音声AI「Qwen-Audio-3.1-Live」を公開",
-   "summary": "11月23日にModel Studioで公開されたリアルタイム音声会話モデル。注文照会や計算など時間のかかる処理をバックグラウンドの別モデルに任せている間も、会話を途切れさせずに続け、結果が出たら音声で報告するのが特徴です。音声アシスタントやカスタマーサポートを開発者向けAPIとして構築するためのモデルで、秒単位の従量課金。会話と作業を分離する設計が新しいとして注目されています。",
-   "url": "https://ai.codigital.co.jp/en/news/qwen-audio-3-1-live/",
-   "date": "2026-11-28T10:16:33.655000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Valve、Proton 11.0-3をリリース——新たに15タイトルがプレイ可能に**",
-   "summary": "ValveがWindowsゲームをLinux/SteamOSで動かす互換レイヤー「Proton 11.0-3」をリリースしました。City Car DrivingやBlair Witch VRなど15タイトルが新たにプレイ可能になり、約95件の修正を含む長い変更履歴があります。Proton 11自体が導入した不具合の修正（Lords of the Fallenなど）や、dxvk・vkd3d-protonなどの更新も含まれています。",
-   "url": "https://techscoopdaily.com/valve-releases-proton-11-0-3-with-15-newly-playable-games-on-linux-and-a-long-list-of-fixes/",
-   "date": "2026-11-28T10:03:36.944000+00:00"
   }
  ]
 }
