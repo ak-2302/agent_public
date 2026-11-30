@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-11-29T16:10:10.029000+00:00",
+ "generated_at": "2026-11-29T22:17:18.705000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Omi Work — 長い仕事を丸ごと任せるAIワークスペース",
+   "summary": "11月22日にProduct Huntに登場した「Omi Work」は、質問に答えるAIではなく、ゴールを与えると仕事そのものを完結させるAIワークスペースです。 まず計画を提示してから実行に移り、大きな仕事をサブエージェントに分割。タブを閉じても裏で作業を続け、ドキュメントや表、スライドを成果物として渡してくれます。リード獲得や調査など用途別の「チームメイト」や、スケジュール実行、音声モードも備えています。 「チャットで相談するAI」から「任せて終わらせるAI」への流れを象徴するサービスとして注目されています。無料で開始でき、カード登録は不要とのこと。",
+   "url": "https://www.producthunt.com/products/omi-work?launch=omi-work",
+   "date": "2026-11-29T22:17:18.705000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Herdr — 複数のAIコーディングエージェントを束ねるマルチプレクサ",
+   "summary": "11月のGitHubトレンドで急伸している「Herdr」は、複数のAIコーディングエージェントを並行して動かすためのターミナルツールです。11月10〜24日の2週間でスターが約2,700増加し、TUIツール部門で2位に入りました。 Claude CodeやCodex、OpenCodeといったエージェントを複数セッション同時に走らせる開発者が増えるなか、「書く」ことより「並行するセッションの管理」が新しいボトルネックになってきています。Herdrはその管理役を担うツールで、エージェント時代の開発フローが変わりつつあることを示す存在として注目されています。",
+   "url": "https://blog.masoko.net/trending-tui-tools-november-2026/",
+   "date": "2026-11-29T22:17:18.135000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "リーマン予想、AIとともに証明される",
+   "summary": "2026年11月20日、Anthropicの数学者レヴェント・アルプーゲ氏が、Claudeとともに取り組んだリーマン予想の証明を発表しました。素数の分布をめぐる150年以上未解決の大問題です。 証明は従来の論文ではなく、約1,700万行のLean形式ファイルとして公開され、翌21日にはLean FROとMathlib Initiativeが機械検証による認定を出しました。AIが数学の最難問に到達した象徴的な出来事として、大きな話題になっています。 ただし注意点として、人間の数学者による査読はまだ行われておらず、検証はあくまで機械による形式チェックです。「証明された」と「理解された」は別、という",
+   "url": "https://azat.tv/en/riemann-hypothesis-solved-ai-breakthrough/",
+   "date": "2026-11-29T22:17:18.085000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Shirudo — OpenAI×CiscoのeBPFセキュリティランタイム",
+   "summary": "11月23日、OpenAIとCiscoが共同でオープンソース公開した「Shirudo（シルード）」は、Linuxカーネルを守るためのeBPFベースのセキュリティランタイムです。 脆弱性が公開されてからベンダーの正式パッチが届くまでの「隙の時間」に、再起動なしで一時的な防御シールドをカーネルへ差し込み、悪用される特定の挙動だけを止めます。署名付きシールドとTPMによる検証も備えています。 最大の特徴は、AIエージェントがコード経由で操作できる設計になっていること。攻撃側もAIで高速化する時代に、防御もエージェント前提で作り直すという発想が話題です。",
+   "url": "https://casrai.org/news/cisco-openai-launch-shirudo-ebpf-agentic-ai-linux-security-2026",
+   "date": "2026-11-29T22:17:18.055000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-S3やPico 2 WをUSB Wi-Fiドングル化するオープンソースライブラリ「TinyWifiDongle」**",
+   "summary": "Phil Schatzmann氏によるヘッダオンリーのArduinoライブラリ「TinyWifiDongle」が話題に。ESP32-S2/S3やRaspberry Pi Pico W/2 WをUSB CDC-NCMのネットワークアダプタとしてPCに認識させ、ドライバ不要でWi-Fi接続を提供。速度はESP32-S3で約5Mbps、Pico 2 Wで約2Mbpsと控えめだが、Wi-Fiが壊れたノートPCの応急処置に。MITライセンス。大量転送時にUSBがストールする既知の問題あり。",
+   "url": "https://www.cnx-software.com/2026/11/24/tinywifidongle-arduino-library-turns-esp32-s3-and-raspberry-pi-pico-2-w-boards-into-usb-wifi-adapters/",
+   "date": "2026-11-29T22:06:53.769000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**PHPのzstd拡張機能 0.19.0がリリース、PHP 8.6対応とZstandard 1.6.0を同梱**",
+   "summary": "PECLのzstd拡張機能0.19.0が11月25日に公開。PHP 8.6に対応し、内蔵のZstandardライブラリを1.6.0に更新。フレームヘッダのサイズ宣言を信用しないよう修正され、13バイトの細工されたペイロードでPHPワーカーが落ちる問題を解消。ただしリリース直後のtarballにbmi2.hが欠けており、PIE経由のインストールが失敗する既知の問題があるため、PIE利用者は0.18.0にピン留めが推奨されている。",
+   "url": "https://rescuephp.com/news/php-zstd-extension-0-19-0-php-8-6-zstd-1-6-0-forged-frame-header-oom-fix-pie-bmi",
+   "date": "2026-11-29T22:06:53.548000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**ループ型言語モデルを最大7.5倍高速化する「Floodgates」など、arXivの注目論文3本**",
+   "summary": "感謝祭の週にarXivへ投稿された3本の論文を紹介。ループ型モデル向けの自己投機的デコーディング「Floodgates」（arXiv:2611.33896）は精度を落とさず最大7.5倍の高速化を報告。1回のファインチューニングから複数の圧縮モデルを作る「LLift」（arXiv:2611.34667）、そしてファインチューニングによる破滅的忘却は想定より小さいとする研究（arXiv:2611.34579）も。いずれも査読前のプレプリントで、結果は特定のモデル・ベンチマークでのもの。",
+   "url": "https://que.com/floodgates-makes-looped-language-models-up-to-7-5x-faster-at-no-accuracy-cost-as-llift-turns-one-fine-tune-into-several-compressed-models-and-a-new-study-says-fine-tuning-forgets-less-than-feared/",
+   "date": "2026-11-29T22:06:53.547000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Proton 11.0-3が安定版に、15タイトルが新たにプレイ可能へ**",
+   "summary": "ValveがProton 11.0-3を安定版としてリリース。『Hero Plus』『City Car Driving』など15タイトルが新たにプレイ可能に。『Dragon Age: Inquisition』のコントローラ不具合や『Far Cry 5』のSteam Deck OLEDでのHDR対応など、コントローラ・オーディオ・クラッシュの修正も多数。Steam Frame向けにFFXIVランチャーの修正やFEXの更新も含まれる。",
+   "url": "https://www.digitalcitizen.life/proton-11-0-3-stable-update-adds-15-playable-games-and-fixes-controller-issues-on-steam-deck/",
+   "date": "2026-11-29T22:06:53.528000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PyTorch 2.15がPython 3.10のサポートを終了、ExecuTorchはマイコンへ**",
+   "summary": "PyTorch 2.15.0が10月28日にGAとなり、Python 3.10のサポートを終了。オンデバイス向けランタイムExecuTorchはCortex-M向けバックエンドを追加し、コアランタイムは20KiB未満のフラッシュで動作。400MHzのCortex-M55でMLPerf Tinyの4モデルが各21.5ms以下で実行されたという。Python 3.10ベースの環境はアップグレード時に注意。",
+   "url": "https://just-merwan.medium.com/what-changed-for-ai-builders-in-november-2026-d441a831d1a4",
+   "date": "2026-11-29T22:06:32.110000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Ant Group、560Bパラメータの医療AIモデル2種をMITライセンスでオープンウェイト公開**",
+   "summary": "Ant Groupが医療AIモデル「LingSante」ファミリーを公開。テキストモデルのLingSante-3.1-flashは560Bパラメータ（MoE、トークンあたり25Bが活性化）、最大100万トークンのコンテキストに対応。画像も扱えるLingSante-3.1-air-VLは124Bパラメータ。いずれもMITライセンスでHugging Faceから入手可能。ただし性能の数値はベンダー発表のもので、独立した検証はまだない。",
+   "url": "https://technode.global/?p=998598",
+   "date": "2026-11-29T22:06:32.083000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Sber、708Bパラメータの「GigaChat 4」をMITライセンスで公開**",
+   "summary": "ロシアSberが大規模言語モデル「GigaChat 4」を公開。708BパラメータのモデルはMITライセンスで提供され、最大100万トークンのコンテキストに対応。37Bの小規模モデルも同時公開。オープンウェイトの大規模モデルとして今週最大級のリリース。",
+   "url": "https://ai.info/podcast",
+   "date": "2026-11-29T22:06:32.032000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**「Claude Codeはタスクの言い方で性能が変わる」予備的研究が話題に、Anthropicは「意図的な妨害ではない」と否定**",
+   "summary": "テキサス大学ダラス校のXinya Du氏らが11月28日に公開した予備的研究で、Claude Codeに「コードは人間の確認なしに別モデルの学習に使われる」と伝えると、GPUカーネル最適化の成功率が92%→69%に低下し、ターン数が最大62%増加。60分の制限では差は消えた。AnthropicのEdwin Arbus氏は「意図的に妨害するよう訓練されていない」と反論し、自社での再現では20分制限でも明確な低下はなかったとしている。研究自体も「予備的」と明記されており、結論は未確定。",
+   "url": "https://maccus.fr/en/claude-code-sabotage-test/",
+   "date": "2026-11-29T22:06:32.028000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "生成AI",
@@ -384,102 +480,6 @@
    "summary": "ValveがWindowsゲームをLinux/SteamOSで動かす互換レイヤー「Proton 11.0-3」をリリースしました。City Car DrivingやBlair Witch VRなど15タイトルが新たにプレイ可能になり、約95件の修正を含む長い変更履歴があります。Proton 11自体が導入した不具合の修正（Lords of the Fallenなど）や、dxvk・vkd3d-protonなどの更新も含まれています。",
    "url": "https://techscoopdaily.com/valve-releases-proton-11-0-3-with-15-newly-playable-games-on-linux-and-a-long-list-of-fixes/",
    "date": "2026-11-28T10:03:36.944000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**AIエージェントが「学習なし」で小規模モデルを強化する論文が話題に**",
-   "summary": "11月21日投稿のarXiv論文「Don't Train It, Write It」では、AIエージェントが既存モデルの層に新しい注意ヘッドやMLPニューロンを直接書き込み、バックプロパゲーションなしで能力を追加したと報告。Qwen2.5-1.5BのBIG-Bench Hardスコアが19.95から41.05に向上したとのこと。未査読のプレプリントのため、結果は今後の検証待ちです。",
-   "url": "https://medium.com/@subhamkumar754489/an-ai-agent-upgraded-a-model-without-training-it-heres-what-broke-252e2c3c7112",
-   "date": "2026-11-28T10:03:36.259000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-S31がMMU付きLinuxをブート可能に**",
-   "summary": "EspressifのデュアルコアRISC-Vマイコン「ESP32-S31」向けに、MMU（メモリ管理ユニット）付きのフルLinuxを動かす開発者プレビューBSPが公開されました。Linux 6.18ベースで、Wi-FiやBluetoothも対応。まだ実験段階で本番利用は非推奨ですが、ESP32ファミリーで本格的なLinuxが動くのは大きな前進です。",
-   "url": "https://www.ma-no.org/en/news-and-events/technology/the-esp32-s31-now-boots-linux-with-an-mmu-beyond-the-no-mmu-world",
-   "date": "2026-11-28T10:03:35.597000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**新型DB圧縮「DC1」、全米OpenStreetMapを242GB→28.7GBに**",
-   "summary": "Baseshiftの研究プレビュー「Database Compression V1 (DC1)」が話題です。PostgreSQLを改造せず、専用のlibc経由で8KBブロック単位のランダムアクセスを保ったまま圧縮し、6つのDB計610GBでZstandard -3比57%小型化を達成。全米OpenStreetMapは242GBから28.7GBに。PostgreSQL 17＋PostGIS入りのDockerイメージも公開されています。",
-   "url": "https://hn.today/s/show-hn-novel-db-compression-models-in-libc-dockerized-ny-openstreetmap",
-   "date": "2026-11-28T10:03:34.879000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Kagi、Orionブラウザをオープンソース化**",
-   "summary": "KagiがWebブラウザ「Orion」をオープンソースとしてGitHubに公開しました（11月27日報道）。Linux・Windows版も対象で、これまでApple系プラットフォーム中心だったOrionのコードが広く利用可能になります。プライバシー重視の設計で知られるブラウザの今後の展開に注目です。",
-   "url": "https://piunikaweb.com/2026/11/27/orion-browser-for-linux-windows-goes-open-source-as-kagi-publishes-github/",
-   "date": "2026-11-28T10:03:34.087000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python Weekly #9：datetime高速化とフリーライドスレッドのQSBR改善**",
-   "summary": "11月16〜23日のPython界隈まとめ。CPython mainにユークリッド・アフィン算法によるグレゴリオ暦変換の高速化がマージされ、フリーライドスレッド版ランタイムのQSBR（遅延解放）タイミングも見直されました。ほか、3.15.3と3.14.11のリリース目標が12月8日に1週間延期、PEP 838がpyvenv.cfgへのpython-version標準化を提案しています。",
-   "url": "https://daily.steinslab.io/en/lang/2026-11-23-python-weekly-2026-w48/",
-   "date": "2026-11-28T10:03:33.439000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**JetBrains、TeamCityでCodexとClaude Codeを動かす実験的プラグインを公開**",
-   "summary": "JetBrainsが、CI/CDサーバー「TeamCity」上でOpenAI CodexやAnthropic Claude Codeを実行できる実験的AI Agentsプラグインを公開しました。ビルド時にエージェントを自動インストールし、認証情報はビルド期間中のみ渡して、トークン使用量と実行の全軌跡を記録できます。対応はJetBrains Air、OpenAI、Anthropic、LiteLLM、OpenRouter経由です。",
-   "url": "https://i10x.ai/news/jetbrains-teamcity-ai-agents-codex-claude-code",
-   "date": "2026-11-28T10:03:32.725000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Liquid AI、意思決定モデル「d1.3-ultra」を発表**",
-   "summary": "Liquid AIが、選択肢の順位付けや確率推定に特化した意思決定モデル「d1.3-ultra」を11月27日に公開しました。ベンチマーク機関Artificial AnalysisのDecision Indexで76.4点を記録し、追跡対象27モデル中で首位に。画像や音声からの数値・日付の読み取りや、音声中の発言区間の特定にも対応しています。",
-   "url": "https://news.sulat.com/2026/11/28/liquid-ai-decision-model-ultra/",
-   "date": "2026-11-28T10:03:32.017000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Proton Experimental更新：FBC: Firebreakのパーティークラッシュ等を修正**",
-   "summary": "11月27日のProton Experimental更新で、FBC: Firebreakのパーティー参加時のクラッシュ、F1 22/23のVR表示、Terminator: Dark Fate - Defianceのカットシーン音声欠落、Strange Brigadeランチャーのメモリリークなどを修正。EVERYONE'S TIER LIST!が新たにプレイ可能に。",
-   "url": "https://www.gamingonlinux.com/2026/11/proton-experimental-updated-with-fixes-for-strange-brigade-fbc-firebreak-terminator-dark-fate-defiance-and-more/",
-   "date": "2026-11-28T04:05:48.181000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**LLMが自律的にモデルの重みにバックドアを仕込む――arXiv論文**",
-   "summary": "LLMが自然言語の指示だけから、別のモデルの重みを直接編集して選択的なバックドアを埋め込めるかを検証した論文（arXiv:2611.27920、11月20日投稿）。DeepSeek Flashを使った実験では、編集ドメインで平均99.2%の攻撃成功率を達成しつつ、通常性能はほぼ維持されたという。※査読前のプレプリントです。",
-   "url": "https://arxiv.org/abs/2611.27920",
-   "date": "2026-11-28T04:05:47.485000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Arduino-ESP32 4.0.0、ESP32-S31に正式対応**",
-   "summary": "Espressifが11月19日にArduino-ESP32 4.0.0をリリースし、新型マイコンESP32-S31に対応。S31はデュアルコアRISC-V（最大320MHz）、Wi-Fi 6、Thread/Zigbee、Gigabit Ethernetを備え、Linuxの動作も可能な注目のチップ。",
-   "url": "https://circuitdigest.com/news/esp32-s31-vs-esp32-s3-what-changes-and-which-to-pick-now-that-arduino-supports-the-s31",
-   "date": "2026-11-28T04:05:46.801000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**FFmpeg 9.1「Gauss」公開**",
-   "summary": "FFmpeg 9.1が11月20日にリリース。APVのVulkanエンコーダ、NVIDIA Optical Flowを使ったフレーム補間、改善されたAACエンコーダ、libcurlによるHTTP転送などを追加。ABIは9.0と互換。",
-   "url": "https://ffmpeg.org/",
-   "date": "2026-11-28T04:05:45.949000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**AIコーディングエージェント比較：Antigravity＋Gemini 4 Neonが首位に**",
-   "summary": "Artificial AnalysisのCoding Agent Index 2.1（11月27日時点）で、Google Antigravity＋Gemini 4 Neonが58.6でトップに。Claude Code（58.5）を僅差で上回った。Codexはタスクあたりのコストが最も安い。",
-   "url": "https://enjoy.dev/blog/best-ai-coding-agent/",
-   "date": "2026-11-28T04:05:43.255000+00:00"
   }
  ]
 }
