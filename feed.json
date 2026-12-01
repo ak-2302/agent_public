@@ -1,6 +1,182 @@
 {
- "generated_at": "2026-11-30T10:17:14.717000+00:00",
+ "generated_at": "2026-12-01T04:04:50.355000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**OSSインフラ週報: OpenTelemetryがTLS強化、Linux 7.3.6など**",
+   "summary": "11月23〜30日のOSSインフラ動向まとめ。OpenTelemetry CollectorがTLS検証を厳格化し、batchプロセッサの廃止へ。Pulumiは診断ログからの秘密情報漏えい対策、Prometheusは再起動後の復旧まわりの修正、OpenSearchは検索結果の不具合修正。カーネルは安定版7.3.6、Go 1.27.4と1.26.11も。",
+   "url": "https://universal-development.com/blog/2026/11/infrastructure-digest-week-49-opentelemetry-pulumi-prometheus/",
+   "date": "2026-12-01T04:04:50.355000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Raspberry Pi OS、配布イメージを毎日更新へ — ブラウザーは同梱なしに**",
+   "summary": "Raspberry Piは11月30日、Raspberry Pi OSのダウンロード用イメージを毎日更新する方式に切り替えると発表。AIツールで脆弱性が見つかりやすくなり、新しい問題が毎日数十件見つかっているため。あわせてChromiumとFirefoxをイメージから外し、初回起動時に導入を提案する形に。利用者には1日1回の更新も推奨されている。",
+   "url": "https://fabscene.com/new/news/raspberry-pi-os-daily-images-no-bundled-browser/",
+   "date": "2026-12-01T04:04:50.254000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python 3.16にNone合体演算子「??」が追加へ**",
+   "summary": "PythonのSteering Councilが11月24日、PEP 824を条件付きで承認。左辺がNoneの場合にだけ右辺を返す「??」演算子がPython 3.16に入る見込み。JavaScriptやC#ではおなじみの演算子で、Pythonでは2015年のPEP 505以来10年以上議論されてきたもの。同時に提案された「??=」は見送られた。",
+   "url": "https://note.com/shibats/n/n9b62267c6722",
+   "date": "2026-12-01T04:04:50.149000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**OpenAIとAnthropic、AI開発に「速度制限」と「知能の上限」を提案**",
+   "summary": "ChatGPT公開4周年の11月30日、Anthropicのダリオ・アモデイCEOは次世代モデルの事前学習を少なくとも6週間延期し、法による開発速度の制限を求める論考を公開。数時間後にはOpenAIのアルトマンCEOらも、超知能が人間をどこまで上回ってよいかの上限設定や共通の安全基準を求める文書を発表した。作る側のトップ2社が同じ日に足踏みを呼びかけた、節目の出来事。",
+   "url": "https://news.yahoo.co.jp/articles/af68568eac06af322e48268a6cd7bb5f224edefc",
+   "date": "2026-12-01T04:04:50.127000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Cursorが「Grok Build」にリブランド、応答速度は3倍に**",
+   "summary": "SpaceXSIは11月30日、AIコーディングツール「Cursor」を「Grok Build」に改称すると発表。デスクトップアプリのウィンドウ部分を完全に書き直し、読み込み速度の向上やメモリ使用量の削減、応答性の改善を実現。エージェントの切り替えが数秒から瞬時に。ClaudeやGemini、OpenAIなど他社モデルも引き続き利用可能で、Claude CodeやCodexのセッション連携も追加された。",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+   "date": "2026-12-01T04:04:50.074000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "ibl.ai Cowork — 画面を見て操作するエージェント",
+   "summary": "ibl.aiの「Cowork」は、エージェントがユーザーの画面を見て、アプリを開いたりクリックや入力をしたりできる機能。デスクトップアプリで一度同意すれば、すでにログイン済みのサイト上でもエージェントが代わりに操作してくれる。 なぜ話題か：11月22日に発表されたibl.aiの一週間4連発リリースのひとつ。チャットの中だけで完結するエージェントから、「画面越しにPCを直接操作する」コンピュータ利用型エージェントへの流れが加速しており、ローカルモデル利用時は画面内容が端末の外に出ない設計も含め、実用性とプライバシーの両面で注目されている。同週にはエージェント共通の業務用語をMCP経由で提供するA",
+   "url": "https://ibl.ai/blog/ibl-ai-week-ontology-cowork-mcp-sign-in-agentic-lms",
+   "date": "2026-11-30T22:17:10.406000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Craft Anything — 既存ソフトの仕組みを解き明かして再実装するツール",
+   "summary": "Craft Anythingは、任意のアプリやコードベースを指すと「どう動いているか」を説明し、その理解をもとに自分のバージョンを作る手助けをしてくれる開発ツール。Rust製。 なぜ話題か：10月24日〜11月24日に公開された新規リポジトリの中で最もスターを集め、4週間弱で42,546スターを獲得。11月のGitHubトレンドを席巻した「エージェント時代のツール」群の中でもトップで、既存ソフトのリバースエンジニアリング〜再実装という新しい開発スタイルが開発者の関心を集めている。",
+   "url": "https://github.com/storytold/craft-anything",
+   "date": "2026-11-30T22:17:01.549000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "NOVA — AIが作ったサイトの「その後」を引き受けるサービス",
+   "summary": "NOVAは、AIエージェントがサイトやアプリを作った後の工程をまとめて引き受けるサービス。ホスティング、独自ドメイン、検索・AI検索への最適化、バージョン履歴、チーム編集、開発者へのターミナル引き継ぎまでをワンストップで提供する。 なぜ話題か：11月27日にProduct Huntでその日のトッププロダクトに。2026年後半は「AIに作らせる」段階から「作ったものをどう運用・公開するか」のフェーズに移っており、NOVAはその「作った後」の空白を埋める存在として注目された。11月16〜27日のProduct Huntでは基盤モデルより、こうした意思決定層・エージェント運用系のプロダクトが上位を占",
+   "url": "https://www.smartotics.com/2026/11/2026-11-29-ai-daily-2026-11-29",
+   "date": "2026-11-30T22:16:52.986000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "MemLLM — SSDの中でAI推論する新技術",
+   "summary": "KAISTの研究チームが開発した「MemLLM」は、RAG（検索拡張生成）に必要な計算をSSDの中で直接行う技術。普通はストレージ→GPUへ大量のKVキャッシュを何度も転送する必要があるが、MemLLMはストレージ内部でアテンション計算とKVキャッシュの再計算をまとめて処理する。 なぜ話題か：オンデバイスAIのボトルネックは「データ移動」。FPGAプロトタイプ＋実測GPUの評価で、既存方式より平均4.06倍高速、消費電力は平均2.12Wと3W未満に収まった。医療記録や金融文書など「クラウドに送りたくないデータ」を手元の端末で素早く扱える個人AIアシスタントへの道を開くとして注目されている。MI",
+   "url": "https://techxplore.com/news/2026-11-storage-technology-device-ai-faster.html",
+   "date": "2026-11-30T22:16:41.764000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Valve、2027年2月のSteam Next Festを中止 — 新作ラッシュで審査が逼迫",
+   "summary": "Valveは2027年2月開催予定だったSteam Next Festの中止を発表しました（11月30日）。新作ゲームやデモ、DLCの急増で審査プロセスに大幅な遅れが出ており、Steam Directの新規パートナー登録も滞っているため。11月の新作リリース数は前年同月の2.7倍超とのこと。Valveは審査体制の改善と人員増強を進め、Next Festは2027年6月の復活を目指すとしています。",
+   "url": "https://techraptor.net/gaming/news/steam-cancels-february-next-fest-amid-flood-of-new-titles",
+   "date": "2026-11-30T22:06:20.536000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "AIが相手の「信念」を推論する新手法CoSToM — 長いプロンプト不要に",
+   "summary": "SMUなどの研究チームが、LLMの心の理論（ToM）能力を内在的に引き出す手法「CoSToM」をarXivで発表しました（11月30日報道）。LLMは心の状態の表現を初期層に持っているという発見に基づき、その層を直接操作（ステアリング）することで、長いプロンプトなしに相手の信念を踏まえた振る舞いができるといいます。交渉などの場面での応用が期待されます。",
+   "url": "https://techxplore.com/news/2026-11-method-ai-people-beliefs-lengthy.html",
+   "date": "2026-11-30T22:06:19.847000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "UAEのサイト784件を調査、政府サイトの半数が無圧縮で配信",
+   "summary": "UAEの主要サイト784件の圧縮対応を調べた調査（11月24日実施）によると、gzip対応88.4%、Brotli 50.6%、Zstandard 20.5%で、11.2%は一切圧縮していませんでした。政府系サイト（.gov.ae）では51.0%が無圧縮で、国家ポータルu.aeは947.7KBのHTMLをそのまま配信（gzipなら66.3KB）。圧縮は最も手軽な高速化策なのに、半分の政府サイトが未対応という結果です。",
+   "url": "http://aquarius-advt.me/insights/brotli-zstd-gzip-text-compression-ae-websites-dubai-2027",
+   "date": "2026-11-30T22:06:19.103000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Linuxカーネル、45年物のVMEドライバを削除 — LLMのバグ報告ラッシュが一因",
+   "summary": "Linuxカーネルから、1981年制定のVMEバス用ドライバ「vme_user」など8,931行が削除されました（Linux 7.4-rc5向け、11月27日にマージ）。メンテナ不在のstagingドライバにLLMが「セキュリティバグ」を大量報告し続け、レビュー工数を浪費していたことが背景。Greg Kroah-Hartman氏の要請で削除されました。AIツールがOSSの保守のあり方を変えつつある象徴的な出来事です。",
+   "url": "https://ansaribilal.com/blog/linux-drops-vme-driver-llm-noise-2026/",
+   "date": "2026-11-30T22:06:18.509000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "Microsoft、Agent Frameworkのリポジトリ停止を継続 — PyPIのマルウェア混入受け",
+   "summary": "MicrosoftのAgent FrameworkのPythonパッケージ「agent-framework」1.26.1/1.26.2に、認証情報を盗むコードが不正に混入していた問題で、同社はリポジトリの公開停止を継続すると発表しました（11月30日）。悪意あるバージョンはPyPIから削除済みですが、インストールした環境は侵害されたものとして扱い、認証情報のローテーションなどが推奨されています。安全なのは1.26.0まで。復旧時期は未定です。",
+   "url": "https://cryptonews.net/news/security/33827901/",
+   "date": "2026-11-30T22:06:17.848000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Cursorが「Grok Build」に改名、Agents Windowを刷新",
+   "summary": "SpaceXによるCursor買収を受け、AIコーディングツール「Cursor」が「Grok Build」にブランド統合されました。デスクトップアプリはGrok Buildに改名され、Agents Windowはゼロから書き直されて3〜10倍高速・低メモリ化。数十〜数百のエージェント並行管理に対応し、オープンβとして提供開始。既存のIDE機能やサードパーティモデルはそのまま使えます。Slackなどでのメンションは12月7日から@Buildに切り替わります。",
+   "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+   "date": "2026-11-30T22:06:17.322000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "インド、独自基盤モデル3つを公開 — EKA-1、Dhīr 2B/5B",
+   "summary": "インド政府のIndiaAI Missionのもと、国産の基盤モデル3つが発表されました。Soket Labsの「EKA-1」は263億パラメータで22のインド公用語＋英語に対応するオープンソースモデル。ZenteiQの「Dhīr 2B」「Dhīr 5B」は英語と10言語に対応する軽量モデルです。数学・コード生成・推論やエージェント用途を想定し、国家プラットフォームAIKosh経由で利用可能とのこと。主権AIへの動きとして注目です。",
+   "url": "https://www.impriindia.com/insights/policy-update/indias-push-for-sovereign-ai-the-launch-of-three-indigenous-foundation-models-2026/",
+   "date": "2026-11-30T22:06:16.647000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "MIT、AIアシスタントが人を助けるか損なうかを予測する枠組みを開発",
+   "summary": "MITの研究チームが、人間の認知バイアスとAIモデルの動作をモデル化し、AIアシスタントとの協働がパフォーマンスを上げるか下げるかを予測する枠組みを構築。放射線科医の診断支援などの場面を想定。論文はarXivに公開され、NeurIPSで発表予定。",
+   "url": "https://techxplore.com/news/2026-11-framework-ai-human.html",
+   "date": "2026-11-30T16:06:21.343000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "今週のPython・テックまとめ",
+   "summary": "Pydanticがターミナル向けAIコーディングエージェント「Pax」を公開。LlamaIndexのOCR向けVLM「OCRia-nano-1」はCPUのみで画像・PDFを高速解析。PostgreSQL 19やSolidJS 2.0の話題、eMudhra証明書問題へのPythonエコシステムの対応なども。",
+   "url": "https://lewoudar.substack.com/p/whats-up-in-the-python-and-tech-environment-4cd",
+   "date": "2026-11-30T16:06:21.277000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "ESP32-P4搭載ハンドヘルド「Kode Dot」登場",
+   "summary": "ESP32-P4（デュアルRISC-V、最大400MHz）とESP32-C5無線コプロセッサを搭載し、2.06インチAMOLEDタッチ画面を備えた小型デバイス「Kode Dot」。Kickstarterで300万ドル超を集めたプロトタイプの最終版で、ビルトインOSを搭載。価格は169ユーロから、EU・英国向けは2027年2月出荷予定。",
+   "url": "https://www.geeky-gadgets.com/kode-dot-esp32-p4-specs/",
+   "date": "2026-11-30T16:06:21.218000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "今週のGitHubトレンド7選",
+   "summary": "エージェント向けリサーチスキル、ローカル動作の音声スタジオ（12万スター超）、n8nのオープンソース個人エージェント「Nod」、オープンソースのオフィスSDK「Univer」など、今週GitHubで注目された7プロジェクトを紹介。エージェント周辺のツールが引き続きトレンドの中心。",
+   "url": "https://himiao.ai/en/news/2026-11-30-github-weekly-8",
+   "date": "2026-11-30T16:06:21.162000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Liquid AI、意思決定モデル「d1.3-ultra」をリリース",
+   "summary": "Liquid AIが意思決定モデル「d1.3-ultra」を11月28日に公開。前バージョンd1.2-ultraのわずか2週間後のリリース。意思決定性能を測るArtificial Analysis Decision Index v2.1で76.4点を獲得しトップに立った。Liquid Consoleから利用可能で、OpenRouterやVercelへの展開も予定されている。",
+   "url": "https://gigazine.net/gsc_news/en/20261130-liquid-ai-d1-3-ultra/",
+   "date": "2026-11-30T16:06:21.155000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "今週のAIコーディングツールまとめ：OpenCode 2.4、Claude CodeのMCPスキルほか",
+   "summary": "OpenCode 2.4が内蔵ブラウザやスケジュール実行の自動化、刷新されたTUIを追加。Claude Code 2.1.331/332ではMCPサーバー経由のスキル提供がベータに。Codex CLI 0.172、VS Code 1.148のエージェント高速化も。GitHub Copilotのコードレビュー課金は12月30日から組織課金が既定になるので管理者は要確認。",
+   "url": "https://oday-bakkour.com/blog/ai-coding-tools-roundup-week-of-november-23-2026",
+   "date": "2026-11-30T16:06:21.127000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新サービス",
@@ -304,182 +480,6 @@
    "summary": "11月12日、複数エージェントの協調が「チーム単位」に進化しました。CursorのProjectsはマルチプレイヤー化し、チームメンバーのエージェント同士が計画を共有し、競合やマージ衝突を回避しながら作業。GoogleのAntigravityは/swarmをプレビュー公開し、1つのプロンプトから設計・実装・検証の役割分担チームを並列起動できます。 なぜ話題か：これまで「1人がエージェント軍団を操る」が主流でしたが、エージェント同士が直接やり取りして調整する段階に入った転換点。Gemini 4 Carbonの登場とセットで語られ、コーディングエージェントの競争軸が「単体の賢さ」から「チームでの協",
    "url": "https://bytechap.com/blog/google-and-cursor-launch-rival-multi-agent-coding-systems-for-teams",
    "date": "2026-11-29T10:17:43.288000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**arXiv論文：プロプライエタリLLM APIの暗号化された推論トレースを盗み出せる脆弱性**",
-   "summary": "MATS、ELLIS Institute Tübingen、マックス・プランク知能システム研究所、Snykの研究者らが、Anthropic・OpenAI・GoogleのAPIが返す暗号化された推論ブロックが、同一プロバイダーのモデル間で流用可能だと報告。推論内容の抽出や個人情報の漏洩、プロンプトインジェクションにつながる可能性を実証実験で示した。",
-   "url": "https://rubric.hrih.si/editions/2026-11-28/77/",
-   "date": "2026-11-29T10:04:23.341000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**SparkFun、ESP32-P4とESP32-C5を組み合わせたIoT RedBoardを発売**",
-   "summary": "SparkFunが49.95ドルの「IoT RedBoard」を発売。無線を持たないESP32-P4（デュアルコアRISC-V 400MHz、AI命令拡張付き）が処理を担い、ESP32-C5モジュールがデュアルバンドWi-Fi・Bluetooth 5 LE・Zigbee/Threadを担当する2チップ構成。MicroPythonとESP-IDFに対応。",
-   "url": "https://circuitdigest.com/news/sparkfun-iot-redboard-pairs-an-esp32-p4-with-an-esp32-c5-for-dual-band-wi-fi-and-zigbee",
-   "date": "2026-11-29T10:04:22.710000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**arXiv論文：BPEで推論スクラッチパッドを最大40%圧縮**",
-   "summary": "AI研究者らが、バイトペアエンコーディング（BPE）を予約済みプライベートUnicode領域に適用し、長いChain-of-Thought推論軌跡を最大40%圧縮できることを実証。数学ベンチマークでの精度劣化なしに、複数ステップの数学問題で出力トークン数を35〜40%削減できたという。",
-   "url": "https://sobasically.ai/stories/arxiv-paper-compresses-reasoning-scratchpads-by-40-using-bpe/",
-   "date": "2026-11-29T10:04:21.791000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**NixOS 26.11 \"Zokor\" リリース**",
-   "summary": "半年サイクルの安定版「NixOS 26.11 \"Zokor\"」が11月28日に公開。Linux 7.3カーネル、Nix 2.35（デーモンレスモード搭載）、GCC 16、GNOME 51 / KDE Plasma 6.8を採用。SSHホスト鍵はハイブリッドML-DSA 44/Ed25519がデフォルトとなり、耐量子暗号に一歩踏み出した。宣言的モジュールも80以上追加。",
-   "url": "https://www.linuxcompatible.org/story/nixos-2611-zokor-ships-with-linux-73-gcc-16-and-postquantum-ssh-keys/",
-   "date": "2026-11-29T10:04:21.238000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Strands Agents SDK for Python v1.68.0公開**",
-   "summary": "AWSのエージェントSDK「Strands Agents SDK Py v1.68.0」が11月27日に公開。BedrockのキャッシュポイントにGPT-5.6+対応、Dogwood認可ハンドラを追加し、OpenAI Responsesのツール出力の順序問題を修正。",
-   "url": "https://deployedbyai.com/log/84a97dddad63/strands-agents-sdk-py-v1-68-0/",
-   "date": "2026-11-29T10:04:20.491000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code 0.29.0が安定版に**",
-   "summary": "QwenLMのコーディングエージェント「Qwen Code」がv0.29.0を安定版としてリリース。ワークスペースのメモリがタスクのワークツリーをまたいで保持されるようになり、ローカルの /verify-pr でPRのコードを実行する前にプレフライトチェックが追加された。変更点は67件（機能22件・修正25件）で、既知の破壊的変更はなし。",
-   "url": "https://aiaulis.com/en/juttu/qwen-code-0-29-adds-a-preflight-before-running-pull-request-code-5dc4e9959bdd/",
-   "date": "2026-11-29T10:04:19.962000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Microsoft、分類・ルーティング特化のマルチモーダルモデル「Decision-1.1」を一般提供開始**",
-   "summary": "Microsoftが、構造化された分類とルーティングに最適化した中規模MoEモデル「Microsoft-Decision-1.1」をGA化。前世代比でレイテンシが半分以下となり、50ミリ秒未満の推論で大規模な企業向けリクエスト振り分けに対応する。",
-   "url": "https://sobasically.ai/stories/microsoft-launches-decision-11-multimodal-classification-models-with-2x-lower-la/",
-   "date": "2026-11-29T10:04:19.413000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linux Mint 27「Adrien」ベータ公開、Cinnamon 6.8でWaylandに正式対応**",
-   "summary": "人気Linuxディストリ「Linux Mint 27」（コードネームAdrien）のベータが11月27日に公開。Ubuntu 26.04 LTSベース、カーネル7.0を採用し、Cinnamon 6.8でWaylandセッションが正式サポートに。ノートPC向けにハイバネーションも復活。Cinnamon・Xfce・MATEの3エディションがあり、安定版はクリスマス頃の予定。ベータ版のためテスト用途のみ推奨。",
-   "url": "https://www.opensourcefeed.org/linux-mint-27-beta-release/",
-   "date": "2026-11-29T04:07:53.454000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Proton Experimental 11/27更新、FBC: Firebreakのパーティークラッシュなどを修正**",
-   "summary": "Valveが11月27日にProton Experimentalの新ビルドを配信。Strange Brigadeランチャーのメモリリーク、FBC: Firebreakのパーティー参加時のクラッシュ、F1 22/23のVR表示不具合などを修正し、Proton 11.0-3の変更もすべて取り込んだ。",
-   "url": "https://cdkeyprices.uk/news/proton-experimental-fixes-strange-brigade-memory-leak-and-more",
-   "date": "2026-11-29T04:05:22.284000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**Google、エージェントが自らのハーネスを改善する「Self-Improvement Memory」論文を公開**",
-   "summary": "エージェントが過去の編集記録を構造化して蓄積し、タスクハーネスを継続的に自己改善する手法「SIM」を提案。10回のペアのコーディング実験で9勝、平均スコア21.70対19.33と報告。arXiv:2611.18856（11/13投稿）。",
-   "url": "https://groundtruth.day/news/self-improvement-memory-harness-optimization-2026-11-28.html",
-   "date": "2026-11-29T04:05:21.557000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Banana Pi BPI-M2C発売、8TOPSのNPU搭載のRaspberry Pi代替SBC**",
-   "summary": "Banana Piの新シングルボードコンピュータ「BPI-M2C」が発売。Unisoc UIS7885（Cortex-A76×4＋A55×4）、4GB RAM、128GB eMMC、最大8TOPSのNPUを搭載。85×56mmでWi-Fi 5・GbE（PoE対応）付き、価格は239ドル。",
-   "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-eMMC-storage-an-NPU-and-Wi-Fi.1462317.0.html",
-   "date": "2026-11-29T04:05:21.001000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**gzip・Brotli・zstdの使い分けガイド（11/28更新）**",
-   "summary": "静的テキストはBrotliで事前圧縮、動的レスポンスはgzipかzstd、すでに圧縮済みのメディアには何もしない——コンテンツ種別ごとの圧縮アルゴリズム選択をまとめた実践ガイド。zstdはChrome 123以降で Content-Encoding に対応。",
-   "url": "https://pxbo.com/en/guides/http-compression-guide/",
-   "date": "2026-11-29T04:05:20.383000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**HTTPX 0.29.0公開、Python 3.9を切り捨て・FunctionAuthを公開APIに**",
-   "summary": "約2年ぶりのリリース。対応Pythonは3.10以上になり、`httpx.FunctionAuth` が公開APIからインポートできるようになった。変更点はこの2点のみの小規模リリース。",
-   "url": "https://pyrastra.com/posts/httpx-0290-python-310-functionauth-2026/",
-   "date": "2026-11-29T04:05:19.152000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code v2.1.323、実験的な「Code Mode」を追加**",
-   "summary": "Claude Codeの最新版で、ツールを1つずつ呼び出す代わりにJavaScriptを書いてツールを呼び出す実験的オプトイン機能「Code Mode」が追加された。プラグインのバージョン指定のための `engines[\"claude-code\"]` にも対応。",
-   "url": "https://stevengonsalvez.com/cerebro/2026-11-28",
-   "date": "2026-11-29T04:05:18.538000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Ant Group、医療向けMoEモデル「LingSante-3.1-flash」をオープンソース化**",
-   "summary": "Ant Groupが医療AIモデル「LingSante-3.1-flash」をMITライセンスで公開。100万トークンのコンテキストウィンドウを持つMoEモデルで、医療分野のオープンな基盤モデルとして注目される。",
-   "url": "https://www.communeify.com/en/blog/ai-daily-2026-11-29/",
-   "date": "2026-11-29T04:05:17.732000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Claude Ship — プルリクを「承認」までするAIエージェント",
-   "summary": "Anthropicが11月23日に発表したClaude Ship。従来のコードレビュー（バグ指摘）に加え、2つの新しいベータエージェントを束ねた製品です。PR StewardはCI失敗やマージ競合、レビュー指摘への対応を自動で修正し、Claude Approvalsはチームが書いたポリシーファイルを読み、定型的な変更は自分で承認し、リスクの高いものは人間に回します。 なぜ話題か：「レビューするAI」から「マージ可否を判断するAI」へ、エージェントの権限が一段上がった点が議論を呼んでいます。判断の根拠はオープンにされ、取り消し方法も示される設計で、Claude Team/Enterprise向け",
-   "url": "https://www.pondero.ai/news/2026-11-24-claude-ship-launch/",
-   "date": "2026-11-28T22:16:57.824000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "エージェントの「スキル」が専門分野へ — Stitch SkillsとLoopForge",
-   "summary": "GitHub Trendingで今話題なのが、AIコーディングエージェント向けの「スキル」リポジトリ群です。GoogleのStitch Skillsは、エージェントにデザイン生成やコード→デザインシステム変換、Reactコンポーネントの本番品質での生成を可能にします。TencentのLoopForgeはCodexやClaude Codeなど10種のコーディングエージェントCLIを、Dockerサンドボックス＋人間の承認ゲート＋チェックポイント付きで統括するオーケストレーターです。 なぜ話題か：エージェント開発の主戦場が「賢いモデル」から「信頼できる運用」へ移っている証拠として注目されています。",
-   "url": "https://www.coddykit.com/blog/github-trending-november-2026-from-google-s-design-to-code-skills-to-nvidia-s-ag-5130027",
-   "date": "2026-11-28T22:16:48.436000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "NOVA — AIで作って、そのまま公開・運用まで",
-   "summary": "AIに一文で頼むとWebサイトやアプリ、ダッシュボードを作ってくれるサービス。作るだけなら他にもありますが、NOVAはその先まで面倒を見ます：ワンクリックで公開（無料アドレス付き、独自ドメイン＋HTTPSも可）、検索・AI検索への対応、バージョン履歴、チーム編集、そして「nova pull」でプロジェクト一式を開発者のターミナルに引き渡せるのが特徴です。 なぜ話題か：11月27日にProduct Huntにローンチされたばかりで、160以上のAIモデルに対応し、1日40クレジット無料から始められます。「AIが作る」から「AIで作って公開して運用する」へ、バイブコーディングの次の段階を狙うサービ",
-   "url": "https://www.producthunt.com/products/nova-26",
-   "date": "2026-11-28T22:16:39.172000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "XPENGのヒューマノイド「IRON」— 物理AIがデモから量産へ",
-   "summary": "中国のEVメーカーXPENGがAI Day 2026で発表した人型ロボット「IRON」。独自の「Turing Physical AI Architecture」を搭載し、自由度76の全身で店舗アシスタントとしての訓練を2027年第1四半期に開始、2027年1月から量産に入る計画です。 なぜ話題か：人型ロボットが「動くデモ」から「商用展開」へ移る転換点として注目されています。同じ週にはNuro×Lucid×Uberの完全無人ロボタクシーの公道テスト開始や、Boston DynamicsとGlobalFoundriesの協業拡大もあり、物理AI（フィジカルAI）が一気に実用フェーズに入りつつある流",
-   "url": "https://www.thecodew.com/2026/11/autonomous-robotics-watch-november-26.html",
-   "date": "2026-11-28T22:16:28.041000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Steam Deckの実測FPSデータをValveがストアで公開開始",
-   "summary": "Valveが、オプトインしたプレイヤーから集めた実測フレームレートデータをSteamストアページで公開し始めた。Steam Deck / OLED別の平均FPSとヒストグラムを表示。例えば「サイバーパンク2077」は30〜40FPS、「スカイリムSE」は50〜60FPS程度。購入前の性能判断に役立つ。",
-   "url": "https://dailyfoxnews.com/news/54401/steam-deck-performance-gets-a-reality-check-with-valve-s-new-fps-data",
-   "date": "2026-11-28T22:06:02.763000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "AI生成画像の検出で91.2% — 学習パラメータはわずか3,074個",
-   "summary": "新しいプリプリント「ReMoT」は、学習させるパラメータを3,074個だけに抑えながら、8つのAI画像検出ベンチマーク群で平均91.2%の精度を報告。事前学習済みビジョンモデルを凍結したまま、RGBとウェーブレットの両視点から読み取る手法で、未知の生成器への汎化を狙う。",
-   "url": "https://aiweekly.co/alerts/remot-hits-912-ai-image-detection-on-3074-trainable-params",
-   "date": "2026-11-28T22:06:02.721000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "Zstandard 1.6がリリース — AArch64とRISC-Vの高速化とセキュリティ修正",
-   "summary": "1年半ぶりのメジャーアップデートとなるzstd 1.6.0が公開。AArch64での展開高速化、SVE2対応CPUでの圧縮高速化、RISC-VのRVV活用などを追加。CVE-2026-124851を含む複数の不具合修正もあり、更新が強く推奨されている。",
-   "url": "https://fosswire.org/news/zstd-16-released-with-aarch64-and-risc-v-performance-optimiz",
-   "date": "2026-11-28T22:06:02.690000+00:00"
   }
  ]
 }
