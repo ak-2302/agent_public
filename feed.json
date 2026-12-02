@@ -1,6 +1,206 @@
 {
- "generated_at": "2026-12-01T22:16:39.752000+00:00",
+ "generated_at": "2026-12-02T16:05:16.599000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "AstralのPython型チェッカー「ty 1.0」が正式版に",
+   "summary": "AstralがRust製のPython型チェッカー兼言語サーバー「ty 1.0」をリリースし、本番利用を推奨。OpenAIのデフォルトかつ最も広く使われる型チェッカーになっており、社内移行で中央値24倍の高速化とピークメモリ73%削減を報告している。",
+   "url": "https://news.bpdata.com/article/astral-recommends-its-python-type-checker-for-production-use-3e0f5d5d",
+   "date": "2026-12-02T16:05:16.599000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "NVIDIA、次世代オープンモデル「Nemotron 4 Super」を発表",
+   "summary": "12月1日のGTC Washingtonで、NVIDIAがコーディングや企業向けエージェント用のマルチモーダルモデル「Nemotron 4 Super」を発表。コーディング・数学・多言語ベンチマークで最大5倍のスループットをうたう。2027年初頭の公開予定で、「Ultra」「Lightning」も続く。判断専用の小型モデル「Nemotron 3.5 Decision」（8B）は12月中旬に登場予定。",
+   "url": "https://gigazine.net/gsc_news/en/20261202-nvidia-nemotron-4-super",
+   "date": "2026-12-02T16:05:16.547000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Visual Studio Code 1.149がリリース",
+   "summary": "12月2日にVS Code 1.149が安定版として公開。実験的なWebAssembly化とGPU加速レンダリングで、大きなファイルのシンタックスハイライトやスクロールが高速に。PDFプレビュー、モデルルーターのGUI管理、Dev ContainerへのGit認証情報の転送、/security-reviewによるシークレット検出なども追加。",
+   "url": "https://code.visualstudio.com/updates/v1_149",
+   "date": "2026-12-02T16:05:16.541000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "100万台の仮想ロボットで学習したAIが、見たことのない実機ロボットアームを操作",
+   "summary": "ワシントン大学などの研究チームが開発した「OmniAct」は、100万通りの仮想ロボットで学習した単一の制御ポリシーで、形状や特性の異なる実機ロボットアームを操作できることを示した。arXivにプレプリント公開（12月2日報道）。",
+   "url": "https://techxplore.com/news/2026-12-million-virtual-robots-ai-real.html",
+   "date": "2026-12-02T16:05:16.428000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "複数のコーディングエージェントを1つのスレッドで動かす「Cerium」登場",
+   "summary": "12月1日に公開されたオープンソースの開発環境「Cerium」は、Claude Code・Codex・Cursorなど9つのハーネスを1つのスレッドで並行実行できる。Claude Codeに機能実装、Codexにテスト作成、OpenCodeにドキュメント更新といった役割分担が可能。Apache 2.0ライセンス。",
+   "url": "https://www.clawdbytes.com/article/2026-12-02-show-hn-cerium-run-claude-code-codex-and-cursor-in-one-thread",
+   "date": "2026-12-02T16:05:16.407000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Steam Deck、内蔵パーツの在庫リストを表示するように",
+   "summary": "Valveの最新ベータアップデートで、Steam Deckの設定画面から出荷時の内蔵パーツ（ファンやサムスティックなど）のサプライヤー名と部品番号を確認できるようになった。修理時の部品特定が大幅に簡単に。設定 → システム → モデル/シリアル番号から確認可能。",
+   "url": "https://www.ifixit.com/News/67542/steam-deck-has-a-parts-inventory-now",
+   "date": "2026-12-02T16:05:16.361000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "Waveshare、28×18mmの超小型ESP32-S31ボード「ESP32-S31-Zero」を発表",
+   "summary": "Espressifの新型ESP32-S31を搭載した開発ボード。デュアルコアRISC-V（最大320MHz）、最大32MBのPSRAM/フラッシュ、Wi-Fi 6・Bluetooth 5.4・Zigbee/Thread対応と、切手サイズながら高性能。ESP-IDFでの開発に対応（現在はプレビュー段階）。",
+   "url": "https://blog.vinjo.co.in/blog/2026-11-27-waveshare-launches-the-esp32-s31-zero-hacksterio",
+   "date": "2026-12-02T16:05:16.337000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "学習型の可逆圧縮「PerLIC」、JPEG XLより8.4%低いビットレート",
+   "summary": "11月30日公開の論文で提案されたPerLICは、古典コーデックのようにCPU上で整数演算のみでデコードできる学習型コーデック。最小モデルでもJPEG XLより8.4%低いビットレートを達成し、8コアCPUでのデコード速度は同等と報告されている。",
+   "url": "https://aiwiki.equalexperts.ai/entries/perlic-learned-lossless-compression-with-small-integer-cpu-d",
+   "date": "2026-12-02T16:05:16.191000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "AWSがre:Invent 2026（11/29〜12/1）で、自律エージェントを本番運用するための統制機能をまとめて発表。",
+   "summary": "どんなものか：エージェントの行動前にポリシーを自動検証する「Greenlight」、SPIFFE準拠のエージェントID発行（IAM）、複数モデルを束ねる「Bedrock Gateway」、Anthropic製エージェントをAWS内で動かす「Claude Managed Agents」など。 なぜ話題か：エージェントが「動く」段階から「暴走させずに運用する」段階へ。AIエージェントのガバナンスがクラウドの主戦場になりつつある流れを象徴する発表。",
+   "url": "https://www.aistackcurrent.com/news/aws-reinvent-2026-agent-governance-greenlight-iam-bedrock-gateway/",
+   "date": "2026-12-02T10:16:43.727000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "NVIDIAのLinuxカーネルドライバをRustで書き直したオープンソースプロジェクト「nvdriver」がGitHubトレンド上位に。",
+   "summary": "どんなものか：NVIDIA純正のカーネルモジュールを置き換え、CUDA・PyTorch・nvidia-smiなどユーザー空間はそのまま使えるドロップイン置換を目指す。NVIDIAがソフト的に制限している機能（NVENCの無制限化、P2P転送など）の解放も狙っている。 なぜ話題か：AI支援のリバースエンジニアリングで作られ、V100での計測では公式ドライバ比で最大27%の帯域向上を主張。ただし実機検証はVolta世代のみで、「クリーンルーム」主張への疑問の声もあり、まだ実験段階のプロジェクトとして見るのがよさそう。",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "date": "2026-12-02T10:16:42.784000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "日本のAI企業Sakana AIが、公式モバイルアプリを12/2に公開。iOS／Androidで無料ダウンロード可能。",
+   "summary": "どんなものか：Web版「Sakana Chat」と同じ機能をスマホで使えるアプリ。日本・米国・カナダ・豪州など8カ国・地域で展開。 なぜ話題か：日本発のAIチャットがスマホに本格進出。研究モデル「Fugu」「Namazu」や次期基盤モデル「Sawara」の早期アクセスもアプリ内で提供予定で、Sakanaの研究成果をいち早く試せる窓口になりそう。",
+   "url": "https://explainx.ai/blog/sakana-ai-mobile-app-december-2026",
+   "date": "2026-12-02T10:16:42.232000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "オランダの半導体スタートアップEUCLYDが、GPUに代わる完全プログラマブルなAI推論チップの初シリコン動作を発表（12/1）。LLMが実際にチップ上で動いているとのこと。",
+   "summary": "どんなものか：モデル専用ASIC並みの電力効率（16bit演算あたり4.1ピコジュール）を保ちつつ、RISCプロセッサ群の汎用性も持つ設計。2nm世代では1ピコジュールを切る見込み。 なぜ話題か：AIデータセンターの電力・コスト問題が深刻化する中、「ASICの効率＋GPUの柔軟性」を両立する新勢力として注目。2026年9月にはSamsungらから2億ユーロのシリーズAも調達済み。",
+   "url": "https://www.hightechcampus.com/news/euclyds-first-silicon-achieves-major-breakthrough-in-ai-datacenter-cost-and-energy-efficiency/",
+   "date": "2026-12-02T10:16:41.599000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "GE-Proton 11-16リリース、NieR:Automataなどの修正",
+   "summary": "12月1日にGE-Proton 11-16が公開。DXVKとvkd3d-protonを更新し、11-15で発生したシェーダーの不具合を修正。NieR:Automataのフルスクリーン時の最小化問題や、FF14のコントローラー検出不具合なども解消。FSR 4のモデル選択も可能に。",
+   "url": "https://steamdeckhq.com/news/ge-proton-11-16-fixes-for-nier-automata/",
+   "date": "2026-12-02T10:03:38.413000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "HybridSpec-CUA: 強いモデルへの依存を87.8%削減するコンピュータ操作エージェントの高速化手法",
+   "summary": "GUI操作とコマンド実行を組み合わせた長時間タスクで、取り消し不能な操作の前後にだけ強いモデルによる確認を置く「不可逆性を考慮した投機実行」により、OSWorld 2.0で強いモデルのトークン使用量を87.8%削減し、1.27倍の高速化を達成（タスクスコアは2.24ポイント低下）。NeurIPS 2026に採択された論文。",
+   "url": "https://arxiv.org/abs/2612.00870v1",
+   "date": "2026-12-02T10:03:37.689000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "CircuitPython 11のベータ版が登場、対応ボードは700種類に",
+   "summary": "CircuitPython 11.0.0-beta.0が公開。LVGLベースの新しいdisplayioを搭載（当面はESP32-P4/S31向け）ほか多数の追加機能がある。CircuitPython対応ボードは700種類に到達。ブラウザで動くMicroPythonエディタ「Pico Pipette」や、Dabaoボードへの移植も紹介されている。",
+   "url": "https://www.adafruitdaily.com/2026/11/30/python-on-microcontrollers-newsletter-circuitpython-11-beta-vs-code-decline-700-cp-boards-dabao-support-and-more/",
+   "date": "2026-12-02T10:03:36.960000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "OpenZFS 2.2.12リリース、dRAIDのデータ整合性バグなどを修正",
+   "summary": "12月1日にOpenZFS 2.2.12が公開。71コミットを含み、dRAIDの分散スペア復旧時の不具合やL2ARCのメモリ安全性の問題を修正。Enterprise Linux 9.9/10.3でのビルドも復旧し、Linux 7.1カーネルへの対応も追加された。",
+   "url": "https://www.linuxcompatible.org/story/openzfs-2212-released-draid-fixes-l2arc-patches-and-rhel-build-restore/",
+   "date": "2026-12-02T10:03:36.225000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "コーディングエージェントの自動承認、範囲外の操作を54〜93%も素通り――大学の研究で判明",
+   "summary": "トロント大・メルボルン大などの研究（arXiv:2611.39420）が、Claude Code・OpenAI Codex・Qwen Codeの権限チェッカーを検証。ユーザーの指示範囲を超えた操作の54〜93%が承認されていた。ただし「誰の・どの環境の・どの部品に触れてよいか」を一文で明記すると、見逃し率は8〜26%まで低下。エージェントへの指示は具体的に書くことが大切。",
+   "url": "http://i10x.ai/news/coding-agent-auto-mode-permission-checkers-study",
+   "date": "2026-12-02T10:03:34.605000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "NVIDIA、次世代オープンモデル「Nemotron 4 Super」を発表",
+   "summary": "12月1日のGTC Washingtonで、NVIDIAがコーディングや知識労働向けエージェント用のマルチモーダルモデル「Nemotron 4 Super」を発表。コーディング・数学・多言語ベンチマークで最大5倍のスループットをうたい、2027年初頭のリリース予定。判断専用の小型モデル「Nemotron 3.5 Decision」（80億パラメータ）は12月中旬に登場予定。",
+   "url": "https://gigazine.net/gsc_news/en/20261202-nvidia-nemotron-4-super",
+   "date": "2026-12-02T10:03:33.813000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "ユーザー好みを考慮したLLMルーター、勝率65%を達成",
+   "summary": "プロンプトだけでなくユーザーの好みも考慮して最適なLLMの回答を選ぶルーターの研究がarXivに公開（arXiv:2611.37536）。Arenaのペア比較データで学習した選好モデルを使い、Gemini 2.5 Pro単体に対する予測勝率は65%。プロンプトのみのルーターは54%で、改善の大半は好みの考慮によるという。",
+   "url": "https://www.arxivnews.org/en/articles/e00864a9-8592-4883-b1c9-eb20722f6422",
+   "date": "2026-12-02T04:05:19.850000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "Waveshare、28×18mmのESP32-S31開発ボードを発売",
+   "summary": "WaveshareがESP32-S31搭載の超小型開発ボード「ESP32-S31-Zero」を発表。デュアルコアRISC-V（最大320MHz）、最大32MB PSRAM/32MBフラッシュ、Wi-Fi 6・Bluetooth 5.4・Zigbee/Thread対応。ESP-IDFでの開発に対応するが、S31は現在プレビュー段階のためソフト面は発展途上。",
+   "url": "https://blog.vinjo.co.in/blog/2026-11-27-waveshare-launches-the-esp32-s31-zero-hacksterio",
+   "date": "2026-12-02T04:05:19.753000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "『Minecraft Dungeons II』がSteam Deck Verifiedに",
+   "summary": "大型アップデートと初DLC「The Humblers Awaken」の配信にあわせ、『Minecraft Dungeons II』がSteam Deck Verifiedを取得。デイリー/ウィークリートライアルや新装備も追加された。シングルプレイにはネット接続が必要、外部ゲームパッドの自動切替に注意点ありとのこと。",
+   "url": "https://news.lavx.hu/article/minecraft-dungeons-ii-earns-steam-deck-verified-status-after-major-patch-and-dlc-launch",
+   "date": "2026-12-02T04:05:19.733000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Codex、12月からChatGPTと利用枠を共有へ",
+   "summary": "12月1日、OpenAIのCodexはChatGPT本体と利用枠・クレジット残高を共有する形に移行。Plusプランではモデルによって5時間あたりの利用可能メッセージ数が大きく異なり、GPT-6.2 Astraで6〜50通、軽量なGPT-6 Lunaで350〜3,000通と案内されている。残量はCLIの/statusで確認できる。",
+   "url": "https://builderbriefai.com/compare/claude-code-vs-openai-codex/",
+   "date": "2026-12-02T04:05:03.391000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Amazon、オープンウェイトの推論モデル「Ergo」を発表",
+   "summary": "AWS re:Inventで、コーディングや長時間のエージェント業務向けのオープンウェイトモデル「Ergo」を公開。総パラメータ1.1兆（アクティブ550億）、コンテキスト100万トークン。Bedrockでは入力100万トークンあたり1ドル、出力3ドル。Trainium3上のTurboモードでは最大2,200トークン/秒の生成をうたう。",
+   "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+   "date": "2026-12-02T04:05:03.376000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "AWS、Strands Factoryをオープンソース化",
+   "summary": "AWSのStrandsチームが、ソフトウェア開発の自律エージェント群「Strands Factory」をオープンソース化。Bedrock AgentCore上で動き、Issueのトリアージやバグ再現、修正PRの作成・レビューを自動化する。実験的なプロジェクトで、専用AWSアカウントやブランチ保護など人間の承認を前提とした運用が推奨されている。",
+   "url": "http://news.lavx.hu/article/aws-strands-team-open-sources-strands-factory-agents-for-autonomous-engineering-work",
+   "date": "2026-12-02T04:05:03.369000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "Astral、Python型チェッカー「ty 1.0」をリリース",
+   "summary": "AstralがRust製Python型チェッカー「ty」の初の安定版1.0を12月1日に公開。本番利用を推奨する段階に入った。生成AIが書いたコードのレビュー向けに、既存の型エラーを記録して新規のものだけCIで検出する診断ベースライン（プレビュー）も追加。中央値で24倍の高速化をうたう。",
+   "url": "https://stackfutures.com/blog/astral-ty-1-0-default-type-checker-openai-24x-speedup-dec-2026/",
+   "date": "2026-12-02T04:05:03.262000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新サービス",
@@ -280,206 +480,6 @@
    "summary": "ChatGPT公開4周年の11月30日、Anthropicのダリオ・アモデイCEOは次世代モデルの事前学習を少なくとも6週間延期し、法による開発速度の制限を求める論考を公開。数時間後にはOpenAIのアルトマンCEOらも、超知能が人間をどこまで上回ってよいかの上限設定や共通の安全基準を求める文書を発表した。作る側のトップ2社が同じ日に足踏みを呼びかけた、節目の出来事。",
    "url": "https://news.yahoo.co.jp/articles/af68568eac06af322e48268a6cd7bb5f224edefc",
    "date": "2026-12-01T04:04:50.127000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Cursorが「Grok Build」にリブランド、応答速度は3倍に**",
-   "summary": "SpaceXSIは11月30日、AIコーディングツール「Cursor」を「Grok Build」に改称すると発表。デスクトップアプリのウィンドウ部分を完全に書き直し、読み込み速度の向上やメモリ使用量の削減、応答性の改善を実現。エージェントの切り替えが数秒から瞬時に。ClaudeやGemini、OpenAIなど他社モデルも引き続き利用可能で、Claude CodeやCodexのセッション連携も追加された。",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
-   "date": "2026-12-01T04:04:50.074000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "ibl.ai Cowork — 画面を見て操作するエージェント",
-   "summary": "ibl.aiの「Cowork」は、エージェントがユーザーの画面を見て、アプリを開いたりクリックや入力をしたりできる機能。デスクトップアプリで一度同意すれば、すでにログイン済みのサイト上でもエージェントが代わりに操作してくれる。 なぜ話題か：11月22日に発表されたibl.aiの一週間4連発リリースのひとつ。チャットの中だけで完結するエージェントから、「画面越しにPCを直接操作する」コンピュータ利用型エージェントへの流れが加速しており、ローカルモデル利用時は画面内容が端末の外に出ない設計も含め、実用性とプライバシーの両面で注目されている。同週にはエージェント共通の業務用語をMCP経由で提供するA",
-   "url": "https://ibl.ai/blog/ibl-ai-week-ontology-cowork-mcp-sign-in-agentic-lms",
-   "date": "2026-11-30T22:17:10.406000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Craft Anything — 既存ソフトの仕組みを解き明かして再実装するツール",
-   "summary": "Craft Anythingは、任意のアプリやコードベースを指すと「どう動いているか」を説明し、その理解をもとに自分のバージョンを作る手助けをしてくれる開発ツール。Rust製。 なぜ話題か：10月24日〜11月24日に公開された新規リポジトリの中で最もスターを集め、4週間弱で42,546スターを獲得。11月のGitHubトレンドを席巻した「エージェント時代のツール」群の中でもトップで、既存ソフトのリバースエンジニアリング〜再実装という新しい開発スタイルが開発者の関心を集めている。",
-   "url": "https://github.com/storytold/craft-anything",
-   "date": "2026-11-30T22:17:01.549000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "NOVA — AIが作ったサイトの「その後」を引き受けるサービス",
-   "summary": "NOVAは、AIエージェントがサイトやアプリを作った後の工程をまとめて引き受けるサービス。ホスティング、独自ドメイン、検索・AI検索への最適化、バージョン履歴、チーム編集、開発者へのターミナル引き継ぎまでをワンストップで提供する。 なぜ話題か：11月27日にProduct Huntでその日のトッププロダクトに。2026年後半は「AIに作らせる」段階から「作ったものをどう運用・公開するか」のフェーズに移っており、NOVAはその「作った後」の空白を埋める存在として注目された。11月16〜27日のProduct Huntでは基盤モデルより、こうした意思決定層・エージェント運用系のプロダクトが上位を占",
-   "url": "https://www.smartotics.com/2026/11/2026-11-29-ai-daily-2026-11-29",
-   "date": "2026-11-30T22:16:52.986000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "MemLLM — SSDの中でAI推論する新技術",
-   "summary": "KAISTの研究チームが開発した「MemLLM」は、RAG（検索拡張生成）に必要な計算をSSDの中で直接行う技術。普通はストレージ→GPUへ大量のKVキャッシュを何度も転送する必要があるが、MemLLMはストレージ内部でアテンション計算とKVキャッシュの再計算をまとめて処理する。 なぜ話題か：オンデバイスAIのボトルネックは「データ移動」。FPGAプロトタイプ＋実測GPUの評価で、既存方式より平均4.06倍高速、消費電力は平均2.12Wと3W未満に収まった。医療記録や金融文書など「クラウドに送りたくないデータ」を手元の端末で素早く扱える個人AIアシスタントへの道を開くとして注目されている。MI",
-   "url": "https://techxplore.com/news/2026-11-storage-technology-device-ai-faster.html",
-   "date": "2026-11-30T22:16:41.764000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Valve、2027年2月のSteam Next Festを中止 — 新作ラッシュで審査が逼迫",
-   "summary": "Valveは2027年2月開催予定だったSteam Next Festの中止を発表しました（11月30日）。新作ゲームやデモ、DLCの急増で審査プロセスに大幅な遅れが出ており、Steam Directの新規パートナー登録も滞っているため。11月の新作リリース数は前年同月の2.7倍超とのこと。Valveは審査体制の改善と人員増強を進め、Next Festは2027年6月の復活を目指すとしています。",
-   "url": "https://techraptor.net/gaming/news/steam-cancels-february-next-fest-amid-flood-of-new-titles",
-   "date": "2026-11-30T22:06:20.536000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "AIが相手の「信念」を推論する新手法CoSToM — 長いプロンプト不要に",
-   "summary": "SMUなどの研究チームが、LLMの心の理論（ToM）能力を内在的に引き出す手法「CoSToM」をarXivで発表しました（11月30日報道）。LLMは心の状態の表現を初期層に持っているという発見に基づき、その層を直接操作（ステアリング）することで、長いプロンプトなしに相手の信念を踏まえた振る舞いができるといいます。交渉などの場面での応用が期待されます。",
-   "url": "https://techxplore.com/news/2026-11-method-ai-people-beliefs-lengthy.html",
-   "date": "2026-11-30T22:06:19.847000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "UAEのサイト784件を調査、政府サイトの半数が無圧縮で配信",
-   "summary": "UAEの主要サイト784件の圧縮対応を調べた調査（11月24日実施）によると、gzip対応88.4%、Brotli 50.6%、Zstandard 20.5%で、11.2%は一切圧縮していませんでした。政府系サイト（.gov.ae）では51.0%が無圧縮で、国家ポータルu.aeは947.7KBのHTMLをそのまま配信（gzipなら66.3KB）。圧縮は最も手軽な高速化策なのに、半分の政府サイトが未対応という結果です。",
-   "url": "http://aquarius-advt.me/insights/brotli-zstd-gzip-text-compression-ae-websites-dubai-2027",
-   "date": "2026-11-30T22:06:19.103000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Linuxカーネル、45年物のVMEドライバを削除 — LLMのバグ報告ラッシュが一因",
-   "summary": "Linuxカーネルから、1981年制定のVMEバス用ドライバ「vme_user」など8,931行が削除されました（Linux 7.4-rc5向け、11月27日にマージ）。メンテナ不在のstagingドライバにLLMが「セキュリティバグ」を大量報告し続け、レビュー工数を浪費していたことが背景。Greg Kroah-Hartman氏の要請で削除されました。AIツールがOSSの保守のあり方を変えつつある象徴的な出来事です。",
-   "url": "https://ansaribilal.com/blog/linux-drops-vme-driver-llm-noise-2026/",
-   "date": "2026-11-30T22:06:18.509000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "Microsoft、Agent Frameworkのリポジトリ停止を継続 — PyPIのマルウェア混入受け",
-   "summary": "MicrosoftのAgent FrameworkのPythonパッケージ「agent-framework」1.26.1/1.26.2に、認証情報を盗むコードが不正に混入していた問題で、同社はリポジトリの公開停止を継続すると発表しました（11月30日）。悪意あるバージョンはPyPIから削除済みですが、インストールした環境は侵害されたものとして扱い、認証情報のローテーションなどが推奨されています。安全なのは1.26.0まで。復旧時期は未定です。",
-   "url": "https://cryptonews.net/news/security/33827901/",
-   "date": "2026-11-30T22:06:17.848000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Cursorが「Grok Build」に改名、Agents Windowを刷新",
-   "summary": "SpaceXによるCursor買収を受け、AIコーディングツール「Cursor」が「Grok Build」にブランド統合されました。デスクトップアプリはGrok Buildに改名され、Agents Windowはゼロから書き直されて3〜10倍高速・低メモリ化。数十〜数百のエージェント並行管理に対応し、オープンβとして提供開始。既存のIDE機能やサードパーティモデルはそのまま使えます。Slackなどでのメンションは12月7日から@Buildに切り替わります。",
-   "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
-   "date": "2026-11-30T22:06:17.322000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "インド、独自基盤モデル3つを公開 — EKA-1、Dhīr 2B/5B",
-   "summary": "インド政府のIndiaAI Missionのもと、国産の基盤モデル3つが発表されました。Soket Labsの「EKA-1」は263億パラメータで22のインド公用語＋英語に対応するオープンソースモデル。ZenteiQの「Dhīr 2B」「Dhīr 5B」は英語と10言語に対応する軽量モデルです。数学・コード生成・推論やエージェント用途を想定し、国家プラットフォームAIKosh経由で利用可能とのこと。主権AIへの動きとして注目です。",
-   "url": "https://www.impriindia.com/insights/policy-update/indias-push-for-sovereign-ai-the-launch-of-three-indigenous-foundation-models-2026/",
-   "date": "2026-11-30T22:06:16.647000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "MIT、AIアシスタントが人を助けるか損なうかを予測する枠組みを開発",
-   "summary": "MITの研究チームが、人間の認知バイアスとAIモデルの動作をモデル化し、AIアシスタントとの協働がパフォーマンスを上げるか下げるかを予測する枠組みを構築。放射線科医の診断支援などの場面を想定。論文はarXivに公開され、NeurIPSで発表予定。",
-   "url": "https://techxplore.com/news/2026-11-framework-ai-human.html",
-   "date": "2026-11-30T16:06:21.343000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "今週のPython・テックまとめ",
-   "summary": "Pydanticがターミナル向けAIコーディングエージェント「Pax」を公開。LlamaIndexのOCR向けVLM「OCRia-nano-1」はCPUのみで画像・PDFを高速解析。PostgreSQL 19やSolidJS 2.0の話題、eMudhra証明書問題へのPythonエコシステムの対応なども。",
-   "url": "https://lewoudar.substack.com/p/whats-up-in-the-python-and-tech-environment-4cd",
-   "date": "2026-11-30T16:06:21.277000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "ESP32-P4搭載ハンドヘルド「Kode Dot」登場",
-   "summary": "ESP32-P4（デュアルRISC-V、最大400MHz）とESP32-C5無線コプロセッサを搭載し、2.06インチAMOLEDタッチ画面を備えた小型デバイス「Kode Dot」。Kickstarterで300万ドル超を集めたプロトタイプの最終版で、ビルトインOSを搭載。価格は169ユーロから、EU・英国向けは2027年2月出荷予定。",
-   "url": "https://www.geeky-gadgets.com/kode-dot-esp32-p4-specs/",
-   "date": "2026-11-30T16:06:21.218000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "今週のGitHubトレンド7選",
-   "summary": "エージェント向けリサーチスキル、ローカル動作の音声スタジオ（12万スター超）、n8nのオープンソース個人エージェント「Nod」、オープンソースのオフィスSDK「Univer」など、今週GitHubで注目された7プロジェクトを紹介。エージェント周辺のツールが引き続きトレンドの中心。",
-   "url": "https://himiao.ai/en/news/2026-11-30-github-weekly-8",
-   "date": "2026-11-30T16:06:21.162000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "Liquid AI、意思決定モデル「d1.3-ultra」をリリース",
-   "summary": "Liquid AIが意思決定モデル「d1.3-ultra」を11月28日に公開。前バージョンd1.2-ultraのわずか2週間後のリリース。意思決定性能を測るArtificial Analysis Decision Index v2.1で76.4点を獲得しトップに立った。Liquid Consoleから利用可能で、OpenRouterやVercelへの展開も予定されている。",
-   "url": "https://gigazine.net/gsc_news/en/20261130-liquid-ai-d1-3-ultra/",
-   "date": "2026-11-30T16:06:21.155000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "今週のAIコーディングツールまとめ：OpenCode 2.4、Claude CodeのMCPスキルほか",
-   "summary": "OpenCode 2.4が内蔵ブラウザやスケジュール実行の自動化、刷新されたTUIを追加。Claude Code 2.1.331/332ではMCPサーバー経由のスキル提供がベータに。Codex CLI 0.172、VS Code 1.148のエージェント高速化も。GitHub Copilotのコードレビュー課金は12月30日から組織課金が既定になるので管理者は要確認。",
-   "url": "https://oday-bakkour.com/blog/ai-coding-tools-roundup-week-of-november-23-2026",
-   "date": "2026-11-30T16:06:21.127000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "専門家が知識を発信し、フォロワーを顧客につなげるためのハブサービス。記事を公開すると適切な読者に届け、誰が読んだかを記録し、AIエージェントがClaudeやChatGPT経由でフォローアップまで対応。11月29日にProduct Huntでデイリー2位を獲得し話題に。無料プランは購読者500人まで。",
-   "summary": "",
-   "url": "https://www.hunted.space/dashboard/nashra-turn-followers-into-clients",
-   "date": "2026-11-30T10:17:14.717000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "香港科技大学の研究チームが、フルカラー撮影・160度超の広視野・イベント駆動型の動き検出を備えた人工眼を開発。半球状の人工網膜に約36万7500画素を集積し、2020年の100画素から大幅に向上。Nature Materialsに掲載され、ロボットの視覚センサーや視覚補助デバイスへの応用が期待されている。",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-high-resolution-bionic-eye-combines.html",
-   "date": "2026-11-30T10:17:14.681000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "デスクトップのMCPエージェントからiPhone/Androidの実機を操作できるオープンソースツール。画面ミラーリング、タップ、文字入力に対応し、重要な操作は人間が承認する仕組み。11月6日公開から約2週間で2,000超のスターを集めGitHubトレンド入り。銀行認証や2FAなど、モバイルアプリでしかできない作業をエージェントに任せられる点が注目されている。",
-   "summary": "",
-   "url": "https://www.explainx.ai/blog/diygod-pinky-phone-mcp-agent-human-in-loop-2026",
-   "date": "2026-11-30T10:17:14.615000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "IBMとMicrosoftが11月10日に発表したAIエージェント基盤。6,000以上のプリビルドAIエージェントとMicrosoftのクラウド基盤を組み合わせ、銀行・保険・小売の業務プロセス自動化を狙う。業界特化型エージェントの大規模展開として注目されている。",
-   "summary": "",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ibm-and-microsoft-launch-ai-agent-platform/",
-   "date": "2026-11-30T10:17:14.573000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Deadlock、11月29日のマイナーアップデートで基本体力+25・銃ダメージ+4%",
-   "summary": "ValveがDeadlockのマイナーアップデート（11-29-2026）を配信。基本体力が+25、ほとんどのヒーローの基本銃ダメージが+4%。ランク解放に必要なポイントが35→30に緩和され、Hauntsやクレートの報酬・リスポーンも調整。WardenのLast Standなどが弱体化。",
-   "url": "https://gamersclassified.com/latest-news/deadlock-minor-update-29-november-base-health-gun-damage-haunts-mid-boss-warden-kelvin/",
-   "date": "2026-11-30T10:05:18.119000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "良性のRLが潜在バックドアを増幅する（Carliniら、arXiv:2611.35190）",
-   "summary": "SFTで仕込まれたバックドアは攻撃成功率0〜0.2%だったが、通常のRL後学習を経ると訓練分布で40〜98%、未知の評価でも13〜30%まで上昇——RLのデータや報酬関数を改変しなくても起きる、という研究。Qwen3-8BとClaude Haiku 4.5で検証。既存のガードモデルやLLM監査では検出が難しいことも指摘。",
-   "url": "https://arxiv.org/abs/2611.35190",
-   "date": "2026-11-30T10:05:17.254000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "OCIイメージのレイヤー圧縮をgzipからzstdに替えると約20%軽量化",
-   "summary": "コンテナイメージのレイヤー圧縮をgzipからzstdに切り替えると、内容を変えずにイメージサイズを約20%削減できるとするベンチマーク結果。zstdへの移行だけで得られる効果として紹介されている。",
-   "url": "https://tldr.tech/story/f4377526-5b5f-43a5-8444-3c3b2b80b1dd",
-   "date": "2026-11-30T10:05:15.827000+00:00"
   }
  ]
 }
