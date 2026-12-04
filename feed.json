@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-04T10:16:51.748000+00:00",
+ "generated_at": "2026-12-04T16:06:02.300000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**フォートナイトがLinuxでプレイ可能に（ベータ）— ただしSteam Deckはまだ対象外**",
+   "summary": "Epic Gamesが12月2日、フォートナイトのLinuxベータを開始。ValveのProton経由でWindows版が動作し、新しいEasy Anti-Cheat for Linux v2に対応。ただしSteam DeckとSteam Machineは、Secure Bootまわりの要件を満たしていないため対象外。Deckで遊べるようになるにはValve側の対応待ちで、時期は未定。Linuxデスクトップ勢は今すぐプレイ可能。",
+   "url": "https://www.gamereactor.eu/fortnite-linux-beta-eac-v2-not-steam-deck/",
+   "date": "2026-12-04T16:06:02.300000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**ChatGPT後のAI研究はどう変わったか：arXiv 5年分の分析が学術誌に掲載**",
+   "summary": "Nature系のnpj Complexityに12月4日掲載の論文が、2021〜2025年のarXiv cs.AIを分析。ChatGPT登場後に論文数が急増し、量では学術機関が依然として最大の発信源。一方で産学連携の割合は相対的に低下し、産業界と学術界で研究の進め方が分かれつつあることが定量的に示された。論文を追う人にとって、情報源の地図が変わったことを示す一報。",
+   "url": "https://www.nature.com/articles/s44260-026-00105-y",
+   "date": "2026-12-04T16:06:01.778000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**M5Stack CoreP4X発売：59ドルでタッチ画面＋有線LAN付きESP32-P4開発ボード**",
+   "summary": "M5StackがESP32-P4搭載の開発ボード「CoreP4X」を59ドルで発売。デュアルコアRISC-V 400MHz、フラッシュ16MB、PSRAM 32MBに、2.64インチ480×480タッチ画面と有線イーサネット、オーディオを一体化。画面付きIoT機器や制御パネルの試作が、ディスプレイ配線なしでこの1台から始められる。",
+   "url": "https://wisevoter.com/world/2026/12/04/m5stack-coreP4x-esp32-p4-development-platform",
+   "date": "2026-12-04T16:06:01.179000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**YouTubeが2027年初頭からAV2配信へ：画質そのまま通信量約30%削減**",
+   "summary": "YouTubeが2027年初頭からWeb向けに次世代コーデックAV2での配信を始める。AV2はAV1より約30%圧縮効率が高く、同じ画質でもデータ量が減るため、モバイル回線や低速回線でも高画質動画が止まりにくくなる見込み。まずはWebから開始で、他プラットフォームへの展開時期は未発表。",
+   "url": "https://nexusbroadcast.com/news/youtube-to-start-av2-streaming-on-web-in-early-2027",
+   "date": "2026-12-04T16:06:00.134000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**今週の注目オープンソース：AI開発環境をコードで管理するツール群**",
+   "summary": "12月4日時点の新着オープンソースツールまとめ。`manifest.yaml`ひとつでClaude CodeやCopilot、Codexなど複数エージェントの設定を生成するOpenLune（Apache-2.0）、コーディングエージェントにインタビュー→仕様→実装→レビュー→マージの流れを任せるimp（MIT）など、AIエージェント時代の開発環境を整えるツールが続々登場。いずれも無料で試せる。",
+   "url": "https://www.my2cents.ai/news/2026-12-04-open-source-agents/",
+   "date": "2026-12-04T16:05:59.140000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python 12月まとめ：型チェッカーty 1.0、新演算子「??」、JITの行方**",
+   "summary": "AstralのRust製型チェッカー「ty」が12月1日に1.0に到達。OpenAI社内では中央値で24倍高速・ピークメモリ73%削減とされ、型チェックの待ち時間が大幅に短縮。Python 3.16では新しい`??`演算子が採用され、3.14.11と3.15.3は12月8日に延期。JITコンパイラの今後も議論中。",
+   "url": "https://pythilo.com/blog/python-news-december-2026/",
+   "date": "2026-12-04T16:05:57.993000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Codex CLI 0.174.0：ターミナルからクラウドのCodexを操作可能に**",
+   "summary": "OpenAIのCodex CLIが0.174.0に。`codex --cloud`でクラウドチャットを開始・再開でき、ローカルとクラウドのタスクを一覧で並べて管理できるように。`/diff`で変更内容をチャット横で確認でき、`/status`では利用量やレート制限をタブ表示でチェック可能に。ターミナルを離れずにクラウド実行の進捗確認や使用量管理ができる。",
+   "url": "https://newruntime.com/tools/codex/",
+   "date": "2026-12-04T16:05:57.255000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Qwen4-35B-A3B公開：高性能AIを手元のPCで動かせる時代に**",
+   "summary": "AlibabaのQwenチームが次世代モデル「Qwen4-35B-A3B」をApache-2.0で公開。テキスト・画像・動画を扱えるマルチモーダルで、コンテキストは100万トークン。35Bパラメータのうち1トークンあたり約3.8Bだけが動くMoE設計で、量子化版ならRAM 18GBのPCでも動作。transformersやllama.cpp、MLXに初日から対応し、MacのApple Siliconでも動く。クラウド料金を気にせず高性能モデルをローカルで試せる。",
+   "url": "https://huggingface.co/blog/qwen4",
+   "date": "2026-12-04T16:05:56.461000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "定番のネットワーク解析ツールWiresharkがメジャーバージョンアップ。キャプチャファイルをZstandardで圧縮保存できるようになり（`--compress zstd`対応、高速シーク用に4MiBごとの独立フレーム）、パケットを送受信したプロセスと紐づけて表示する機能やHTTP/3の改善も追加。",
    "url": "https://linuxiac.com/wireshark-5-0-packet-analyzer-released-with-process-aware-packet-capturing/",
    "date": "2026-12-03T04:04:59.101000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Ai2、オープンな視覚Webエージェント「MolmoWeb 2」を公開**",
-   "summary": "12月2日、Allen Institute for AIがブラウザを操作するオープンなWebエージェントMolmoWeb 2を発表。4B／9B／27Bの3サイズで、重み・学習データ・学習コード・評価ハーネスまで公開。実サイトでの強化学習により、27BモデルはOnline-Mind2Webで75.3%を達成し、Claude Opus 4.6を上回ったとしている。",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "date": "2026-12-03T04:04:58.411000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Djangoがセキュリティリリース 6.1.4 / 6.0.11 / 5.2.20 を公開——「Django4Shell」に注意**",
-   "summary": "12月2日、7件のセキュリティ修正を含むリリース。GeoDjangoのRasterFieldに細工したラスタ定義を渡すとサーバー上の任意パスにファイルが書き込め、RCEにつながる恐れがある脆弱性（CVE-2026-124827、通称Django4Shell）などを修正。SQLインジェクション（CVE-2026-132092）も含まれるため、対象バージョンの利用者は早めの更新を。",
-   "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
-   "date": "2026-12-03T04:04:55.086000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Google Antigravityの規約改定で、Claude Code・Codexからの呼び出しが正式にOKに**",
-   "summary": "12月1日の追加利用規約の改定で、改造していないAntigravityを他のエージェントからツール／サブエージェントとして呼ぶことが明示的に許可された。CLIのheadlessモード（`agy -p`）をClaude CodeやCodexから実行する使い方が対象。一方、OAuthトークンの抜き出しやプロキシ利用、利用枠の共有・転売は引き続き禁止。",
-   "url": "https://lifrell-tech.com/3217/",
-   "date": "2026-12-03T04:04:54.336000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**OpenAI、サイバーセキュリティ特化モデル「GPT-6.2 Cyber」を発表**",
-   "summary": "AWS re:Inventで発表された、脆弱性の発見や防御テストに特化した新モデル。従来より少ないトークンで動作するのが特徴で、対象顧客向けにOpenAI API・Codex・Amazon Bedrockで早期アクセスを提供。あわせて重要インフラ分野向けに最大2500万ドルのAWSクレジット支援も発表された。",
-   "url": "https://www.computelabs.ai/research/2026-12-01/openai-gpt-6-2-cyber-early-access-eligible-customers-openai-api-codex-amazon",
-   "date": "2026-12-03T04:04:53.784000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "AIエージェントを「境界内」で動かす自動推論サービス",
-   "summary": "AWSがre:Invent 2026で「AWS Greenlight」をプレビュー発表。自動推論（automated reasoning）を使い、AIエージェントが定められた範囲やルールから外れずにタスクをこなせるよう制御する、初のサービスです。 エージェントが勝手に暴走しないか、コストやセキュリティは大丈夫か——企業がエージェントを本番の複雑な仕事に任せるうえでの最大の懸念に正面から取り組むもので、re:Inventの目玉発表の一つとして注目されています。 あわせて発表された「Amazon Ergo」（ソフトウェア開発向けオープンウェイトのフロンティアモデル）や、エージェント向けデータ基盤「",
-   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-   "date": "2026-12-02T22:16:33.258000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "メルカリがAI前提の新サービスを試せる場を始動",
-   "summary": "メルカリが12月2日、AIを前提にゼロから作る新しいサービスをいち早く体験できる場「mercari0（メルカリゼロ）」を始めました。第一弾として2つのベータサービスを公開しています。 「Q by mercari0」は利用履歴をもとに好みに合った商品を提案し、AIとの会話で比較や詳細確認ができるサービス。「T by mercari0」はトレカを撮影するだけで、実際に売れた価格をもとにコレクション全体の現在価値が分かるサービスです。 今後は買い物をAIエージェントに任せる「A」や、毎日のコーデを提案する「L」なども構想中。利用者の声をもとに正式サービス化を判断する、実験場としての位置づけが新しい試",
-   "url": "https://about.mercari.com/press/news/articles/20261202_mercari0/",
-   "date": "2026-12-02T22:16:33.188000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "AIコーディングの「AIっぽさ」を防ぐデザインルール集",
-   "summary": "AIコーディングエージェント向けのオープンソースツール「unprompted」が公開2日で約500スターを集め、GitHubトレンドで話題になっています。 AIが作るWebページにありがちな紫グラデーション、✨絵文字の多用、同じカードの繰り返しといった「AI look」を防ぐための約40のデザインルールと、違反を自動検出するリンター（slop-audit）、コントラストチェッカー、MCPサーバーをセットにしたもの。Claude Code、Codex、Cursorなど19のエージェントに対応し、MITライセンスで無料です。 バイブコーディングの仕上がりに物足りなさを感じていた人には刺さるツールで",
-   "url": "https://github.com/mocasus/unprompted",
-   "date": "2026-12-02T22:16:33.165000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "AIエージェント時代の基盤を6層で強化",
-   "summary": "AWSが年次イベントre:Invent 2026で、AIエージェントのためのプラットフォーム構想を発表。半導体からデータ基盤、推論、実行環境、アプリ、セキュリティ制御まで6層にわたる新製品を一挙公開しました。 注目ポイントは新インフラ群。ネットワークアダプター「Nitro v7」は1.6Tbpsで従来世代の4倍、カスタムArm CPU「Graviton5」の新インスタンス、AIアクセラレーター「Trainium4」はFP4演算で約10倍の性能目標。さらに今後2年でGPUを200万基追加する計画も。エージェントを本番で動かすための土台作りが本格化しています。",
-   "url": "https://cloud.watch.impress.co.jp/docs/event/2161150.html",
-   "date": "2026-12-02T22:16:33.143000+00:00"
   }
  ]
 }
