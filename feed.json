@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-05T10:16:55.423000+00:00",
+ "generated_at": "2026-12-05T16:05:34.859000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "ESP32とPico 2で量子コンピュータ時代のファームウェア検証を実現",
+   "summary": "Rust製ブートローダーが、耐量子暗号の署名方式FN-DSA-512でファームウェアを検証。ESP32-C3/C5/C6とRP2350（Raspberry Pi Pico 2）に対応し、将来の量子コンピュータによる署名偽造に備えたデバイスのセキュリティ強化を今から始められる。",
+   "url": "https://runtimewire.com/article/microtun-boot-puts-post-quantum-firmware-checks-on-esp32-and-pico-2-boards",
+   "date": "2026-12-05T16:05:34.859000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Fallout 76など4タイトルが無料で遊べる",
+   "summary": "12月3日から無料ウィークエンドが開催中。Fallout 76は12月9日まで、Starship Troopers: Extermination、Everybody's Golf Hot Shots、Across the Obeliskは12月7日まで無料でプレイ可能。Fallout 76は12月16日まで80%オフの$7.99で購入もできる。",
+   "url": "https://gamerant.com/steam-free-weekend-games-4-december-7-2026/",
+   "date": "2026-12-05T16:05:34.835000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "既存のJPEGを画質そのまま約20%小さくできる",
+   "summary": "Chrome 155（10月）とFirefox 158で標準対応し、Safariも対応済み。既存のJPEGを画素を変えずに約20%小さく再圧縮でき、HDRや透明度、アニメーションにも対応。写真の保存や配信で容量を抑えたいときに、使える選択肢が広がった。",
+   "url": "https://black.com/blog/jpeg-xl-explained",
+   "date": "2026-12-05T16:05:34.834000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "自己改善するAIエージェントは「改善する能力」自体は伸びない",
+   "summary": "12月3日公開のarXiv論文「Waiting for Gödel: Do Self-Improving Agents Improve at Improving?」。自分自身を書き換えるエージェントはタスクの成績が上がるものの、改善を生み出す能力そのものは一貫して向上しなかった。自己改善ループが無限に加速するという期待には限界がある、という現実的な検証結果。",
+   "url": "https://arxiv.org/abs/2612.06167v1",
+   "date": "2026-12-05T16:05:34.834000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "APIの利用量と料金を完了ウィンドウごとに集計可能に",
+   "summary": "12月5日公開。Completionsの利用量とコストを完了ウィンドウ単位でまとめられるようになり、OpenAI APIの料金内訳を把握しやすくなった。請求の確認やコスト管理がしやすくなる小粒だが実用的な改善。",
+   "url": "https://deployedbyai.com/log/2ec85055a443/openai-python-v3-65-0/",
+   "date": "2026-12-05T16:05:18.574000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Androidビルドが速く・軽くなるファイルシステム",
+   "summary": "GoogleがAndroidのビルド高速化のために開発したABFS（Another Build File Service）をGitHubで公開。ソース全体をチェックアウトせず、ビルドが触るファイルだけをオンデマンドで取得する仕組みで、巨大なリポジトリでもビルド開始までの待ち時間とディスク使用量を減らせる。",
+   "url": "https://wisevoter.com/world/2026/12/05/google-open-sources-abfs-build-filesystem",
+   "date": "2026-12-05T16:05:18.459000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "ターミナルからクラウドでコーディング作業を投げられるように",
+   "summary": "12月4日リリース。`codex --cloud`でクラウド環境にチャットを開始でき、手元のPCを占有せずに重い作業をクラウド側に任せられるようになった。ドッキング可能なAgent Command Centerや、カスタムHTTPSゲートウェイの検出にも対応。",
+   "url": "https://agentvera.dev/en/agent-changelog/",
+   "date": "2026-12-05T16:05:18.443000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "100万トークン対応のオープンモデルが、約6分の1のコストで使えるように",
+   "summary": "アリババが12月4日に公開したオープンモデル。総パラメータ35Bのうち推論時に動くのは3Bだけで、VRAMが少なくて済むため手元のPCでも動かしやすい。100万トークンの長文コンテキストに対応し、Apache 2.0ライセンスでOllamaやvLLM、SGLangから利用可能。タスクあたりのコストは旧モデルQwen3.8-27Bの約6分の1（$0.55 vs $3.53）という試算も出ている。",
+   "url": "https://www.sofarbot.com/news/8z3Yjej510od",
+   "date": "2026-12-05T16:05:18.436000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "12月1日公開。圧縮形式Zstandard（Zstd）に正式対応し、テクスチャの圧縮サイズを最大50%削減（画質をほぼ維持したロッシー処理の場合）。画質を一切変えない方法でも最大10%削減。CPU・GPUどちらでも解凍できる。今後の対応ゲームはダウンロードとインストール容量が小さくなり、SSDの空きを節約できる。ただし既存タイトルは開発者が対応版を作り直す必要があり、すぐには小さくならない。",
    "url": "https://www.makeuseof.com/microsoft-new-update-could-make-pc-games-smaller-to-download-and-install/",
    "date": "2026-12-04T04:07:43.406000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "GitHub、新規リポジトリでSHA-256が選べるように（パブリックプレビュー）",
-   "summary": "12月3日発表。リポジトリ作成時にハッシュアルゴリズムとしてSHA-1かSHA-256を選べるように。SHA-256はより安全なハッシュで、Git 3.0では新規リポジトリのデフォルトになる予定。既存リポジトリはSHA-1のままで、作成後の変更は不可。新しく作るリポジトリは、より安全なSHA-256を選べる。",
-   "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-   "date": "2026-12-04T04:07:28.958000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "12月の新モデルラッシュ、MiniMax M4が安価に登場 — 一方でGemini 4は値上げ",
-   "summary": "12月1〜3日にAmazon Ergo、MiniMax M4、Gemini 4 Liveなどが相次いで登場。MiniMax M4はAPI料金が入力$0.80／出力$3.10（100万トークンあたり）と手頃で、数週間以内に重みも公開予定。Amazon Ergoはオープンウェイトで自社サーバーでも動かせ、Bedrockでは$1／$3。一方、Gemini 4 Carbon／Argonは12月1日から料金が2倍（入力$4／出力$20）に。使う側は「安い新モデルを試すか、値上がりしたGeminiを使い続けるか」の見直し時。",
-   "url": "https://www.swarchitect.net/en/ai-launches-2026-12/",
-   "date": "2026-12-04T04:07:28.947000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Claude Code 2.1.335：ターミナルからMCP接続、Linuxデスクトップ対応も",
-   "summary": "12月3日公開。`claude mcp add --web`でリモートのMCPサーバーをブラウザを開かずにclaude.aiコネクタとして追加できるように（有料プラン）。スラッシュコマンドの引数にTab補完が付き、Linuxデスクトップでも`/desktop`が使えるように。`/claude-api harness-audit`は古いモデル向けに書かれたエージェントコードを見つけて修正案をdiffで提示してくれる。無料アップデート。",
-   "url": "https://pandromeda.com/software/claude-code-21335-whats-new-this-week-explained",
-   "date": "2026-12-04T04:07:28.936000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "PyTorchのメディア処理ライブラリ「TorchCodec 1.0」が正式版に",
-   "summary": "12月2日公開。動画・音声・画像のデコード／エンコードを担うライブラリが安定版APIに。CPU・GPU両対応で、`pip install torchcodec`で導入できる。PyTorchで動画や音声を扱う処理が、安定したAPIで簡単に・高速に書けるように。低レベルAPI（Demuxerや各種Decoderなど）も公開され、細かい制御も可能。",
-   "url": "https://devnews.app/news/pytorch-releases-torchcodec-1-0-for-media-decoding",
-   "date": "2026-12-04T04:07:28.834000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Aera — 指示するだけでエージェントチームが仕事をこなす",
-   "summary": "12/3のProduct Huntで注目のエージェント型プロダクト。やることを伝えるだけで、Aeraがチーム・目標・スケジュール・計画を組み立て、エージェントたちが自律的に実行。メール送信、ランディングページ作成、SNS投稿、カスタマー対応、帳簿管理まで対応し、Chromeからログインをインポートして既存のWebサービスを人のように操作できる。データはデバイス内に留まりサーバーに送られない設計も特徴で、「ワークフローを組むのではなく、チームを雇う」発想が話題です。",
-   "url": "https://www.producthunt.com/products/aera-browser",
-   "date": "2026-12-03T22:16:42.863000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "SignFree 2.0 — 個人事業主向けの無料電子署名サービス",
-   "summary": "今日12/4にProduct Huntでローンチした、ソロ起業家・個人事業主向けの電子署名サービス。無料プランで署名の送信・署名・追跡・保管が無制限に使え、監査証跡つき。2022年の初回ローンチではProduct of the Day #1を獲得しており、今回の2.0は全面リニューアル版。フリーランスの契約まわりの手間を無料で解消できる点が話題です。",
-   "url": "https://www.producthunt.com/products/signfree",
-   "date": "2026-12-03T22:16:42.853000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Tokedex — ベンチマークで最適モデルへ自動振り分けるOSSのAIルーター",
-   "summary": "Artificial Analysisが12/3に公開した、オープンソース（MIT）のAIルーター／トークン管理ゲートウェイ。複数のモデルプロバイダーの前に置くセルフホスト型サーバーで、同社の知能・速度・コストのベンチマークに基づきリクエストごとに最適なモデルへ自動ルーティング。Claude Code／Codex／Cursorなどコーディングエージェントとの接続設定を自動生成し、OpenAI・Anthropic両形式に対応。エージェント時代の「モデル選び」をインフラ化する試みとして注目されています。",
-   "url": "https://www.unite.ai/artificial-analysis-launches-tokedex-for-benchmark-based-ai-routing/",
-   "date": "2026-12-03T22:16:42.802000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "東北大、世界初のAIシステムオンチップを開発",
-   "summary": "東北大学とアイシンの研究チームが、32MBのSTT-MRAMを内蔵した16nm AI SoCを開発。AIの重みデータとOS起動データをチップ上の不揮発メモリに置く「ニアメモリコンピューティング」により、OS起動わずか65.7ミリ秒（従来比約38.6倍）、物体検出の処理時間は25.2倍高速化、エネルギーは約50分の1に。エッジAIの瞬時起動・低消費電力化に直結する成果として、A-SSCC 2026で発表され注目されています。",
-   "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
-   "date": "2026-12-03T22:16:42.679000+00:00"
   }
  ]
 }
