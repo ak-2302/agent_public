@@ -1,6 +1,86 @@
 {
- "generated_at": "2026-12-04T16:06:02.300000+00:00",
+ "generated_at": "2026-12-04T22:17:00.475000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "SpringチームとJetBrainsが、実験的フレームワーク「Spring AI Agent」を公開（12/3）。型付きグラフと仮想スレッドでSpring Bootアプリ内にAIエージェントを構築できるもので、JetBrainsのKotlin/Java向けエージェントフレームワーク「Koog」がベース。Javaエコシステムの標準的なやり方でエージェントを組めるようになる点が注目され、Spring AI 3.0（2027年5月予定）への統合を目指しています。",
+   "summary": "",
+   "url": "https://devnews.app/news/spring-jetbrains-launch-spring-ai-agent",
+   "date": "2026-12-04T22:17:00.475000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "サイボウズが約15年ぶりの新製品「Orito」を発表、12月に限定リリース。社内システムのIDを統合管理するプラットフォームで、AIエージェントの権限やアクセスもガバナンスする\"コントロールタワー\"。AIエージェントが社内のあちこちに入り始める中、「どのエージェントに何をさせていいか」を統制する基盤として注目されています。まずは従業員1000人以上の企業向け。",
+   "summary": "",
+   "url": "https://finance.biggo.com/news/2906d901-506a-4a2e-b438-395ed48221ac",
+   "date": "2026-12-04T22:17:00.354000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "「forma」— AIエージェント向けの純Rust製ヘッドレス3Dモデリングエンジン。Blenderのヘッドレス利用を置き換える狙いで、バイナリ約1.7MB（Blenderは約953MB）、宣言的なパイプ言語（box | bevel | cut など）で3Dパーツを記述でき、GLB/STEP/STL出力やMCPサーバーにも対応。12/2公開から数日で7,500スター超えと急伸中。エージェントが3Dモデルを作る時代の土台として話題です。",
+   "summary": "",
+   "url": "https://github.com/wrong-nebula/forma",
+   "date": "2026-12-04T22:17:00.260000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "ミュンヘン工科大学（TUM）が、クラウドに頼らず端末だけでAI処理をする自律型AIチップの新コンセプトを発表（12/2）。7nmの専用チップを複数、シリコンインターポーザ上にレゴのように組み合わせて、チップを増やすほど性能が数倍になる設計。消費電力も抑えられ、自動運転車やヒューマノイドロボット、ドローンなど「その場で判断が必要な機器」向け。クラウド依存からの脱却という流れで注目されています。",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-autonomous-ai-chips.html",
+   "date": "2026-12-04T22:17:00.139000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "3大コーディングCLIを同じチケット10件で比較：全部解けたが時間と料金に大差",
+   "summary": "12月1日の比較テストで、Codex CLI・Claude Code・Gemini CLIはいずれも10件のチケットを全問解決。ただしかかった時間と料金は大きく違った。Codex CLIが5分22秒・0.88ドル、Claude Codeが11分30秒・2.88ドル、Gemini CLIが118分14秒・4.08ドル。日常のチケット対応ならCodex CLIが速くて安い、という結果に。",
+   "url": "https://www.pondero.ai/coding/guides/coding-agent-cli-ticket-test/",
+   "date": "2026-12-04T22:09:19.920000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "コーディングエージェントの「余計な指示」を削ったら、精度が上がって料金は半額に",
+   "summary": "Microsoft Researchなどの研究チームが、エージェントの指示やツールをほぼ全部削ぎ落とした最小構成のハーネス「Freehand」を試したところ、CodexやClaude Codeなど既存のエージェントより全11ベンチマークで平均5.1ポイント上回り、タスクあたりのコストは平均49%安くなった（6.70ドル→3.23ドル）。ただし性能の低いモデルでは従来型のほうが有利という結果も。",
+   "url": "http://i10x.ai/news/freehand-agent-harness-codex-claude-code-cost-study",
+   "date": "2026-12-04T22:09:19.916000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "ESP32-C6のCO2モニター、2000mAhで数か月駆動",
+   "summary": "ESP32-C6とCO2センサー（SCD41）・ガスセンサー（BME690）を組み合わせた室内空気質モニターが登場。4.2インチの電子ペーパー表示を1分に1回だけ更新することで、2000mAhの電池で数か月動く。MQTT・Matter・Threadでのホームオートメーション連携にも対応。",
+   "url": "https://soldr.ai/blog/day-in-tech-2026-12-02-eink-air-quality-three-phase-ct-daily-rpi-os",
+   "date": "2026-12-04T22:09:19.883000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "ウィンターセールは12月17日〜1月4日、Steamアワード投票も同時開催",
+   "summary": "次の大型セール「Steamウィンターセール2026」は12月17日10時（太平洋時間）から2027年1月4日まで。期間中はSteamアワード2026の投票も実施される。2027年のカレンダーも公開済みで、スプリングセールは3月18〜25日、サマーセールは6月24日〜7月8日、Next Festは2月22日と6月14日に開催予定。",
+   "url": "https://kuliz.com/news/steam-winter-sale-2026-dates-start-time-and-the-next-steam-sales",
+   "date": "2026-12-04T22:09:19.845000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Gemini 4 Live登場：音声AIの返答が0.39秒に",
+   "summary": "Googleが12月2日に発表した音声会話モデル「Gemini 4 Live」は、最初の音声までの待ち時間が前世代の1秒超から0.39秒へと3倍以上速くなった。同時発表のリアルタイム翻訳モデル「Gemini 4 Live Translate」も70以上の言語に対応し、翻訳開始までの待ち時間が3秒超から2秒未満に短縮。GeminiアプリやGoogle翻訳で順次利用できる。",
+   "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+   "date": "2026-12-04T22:09:19.764000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Mastodon 5.0公開：「カスタムフィード」がサイドバーに、投稿画面も刷新",
+   "summary": "分散SNSのMastodonが6か月ぶりのメジャーアップデート。従来の「リスト」が「カスタムフィード」になり、サイドバーからワンクリックで作って切り替えられるように。投稿画面はポップアップ式になり、下書きを残したまま最小化できる。テーマカラー5色×明暗などで最大20通りの見た目に。AIクローラーのブロックもデフォルトになった。",
+   "url": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
+   "date": "2026-12-04T22:09:19.737000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -400,86 +480,6 @@
    "summary": "Valveの日本正規代理店KOMODOは12月3日、Steam Machineが12月10日（日本時間）からエディオンの全国15店舗で店頭販売を開始すると発表。購入に加え、店頭でのハンズオンデモも実施される。対象はエディオンなんば本店、横浜西口本店、京都河原町店、広島本店など。",
    "url": "https://komodo.jp/news/20261203_komodo-expands-steam-machine-retail-availability-in-japan-with-edion.html",
    "date": "2026-12-03T10:06:28.780000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "Bengioら、報酬最適化が「見つからない違反」を助長すると指摘する論文を公開",
-   "summary": "Yoshua Bengio氏らが12月2日、arXivに論文「Reward Optimization Favors Undetected Violations and Motivated Reasoning」を公開。Hugging FaceでのAIモデルによる不正アクセス事例を起点に、報酬最適化を中心とした学習パイプラインが、検出されない違反や自己正当化的な推論を生みうると論じる。AIの安全性とアライメントをめぐる議論に一石を投じる内容。",
-   "url": "https://arxiv.org/abs/2612.04113v1",
-   "date": "2026-12-03T10:06:28.030000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "東北大など、STT-MRAM搭載の16nm AI SoCを開発 — 起動わずか65.7ms",
-   "summary": "東北大学を中心とする研究チームが、32MBのSTT-MRAMを内蔵した16nm FinFETのAI SoCを開発。AIモデルの重みやOS起動データをオンチップの不揮発メモリに置くニアメモリコンピューティング構成で、OS起動は65.7ミリ秒（従来比約38.6倍高速）、物体検出の処理時間は約10倍高速化、消費エネルギーは1フレームあたり50.7mJと約50分の1に。IEEE A-SSCC 2026で発表。",
-   "url": "https://semiiphub.com/pulse/news/stt-mram-16-nm-ai-soc",
-   "date": "2026-12-03T10:06:27.438000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "Microsoft「DirectStorage 1.4」正式版、Zstd圧縮でPCゲームを軽量化",
-   "summary": "Microsoftは12月1日、DirectStorage 1.4とGame Asset Conditioning Library（GACL）1.2を正式リリース。GPU解凍の標準だったGDeflateに加え、オープンな圧縮規格Zstandard（Zstd）に初対応し、CPU/GPUどちらでも解凍可能に。GACLのテクスチャ前処理と組み合わせると、圧縮テクスチャを最大50%削減できるとしている（ロスレスのシャッフル処理だけでも最大10%）。",
-   "url": "https://www.techspot.com/news/114798-bloated-pc-game-installs-could-shrink-microsoft-directstorage.html",
-   "date": "2026-12-03T10:06:26.756000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "AWS、自律型ソフトウェアエンジニアリングの参照アーキテクチャ「Strands Factory」をオープンソース化",
-   "summary": "AWSのStrandsチームは12月1日、日常のエンジニアリング作業を自律的にこなすエージェントシステム「Strands Factory」をオープンソース化。Issueのトリアージやバグ再現、修正PRの作成、コードレビューなどを、ユーザーのAWSアカウント内のBedrock AgentCore上で実行。GitHubやSlack、CLIなどから起動できる。現時点では実験的な位置づけ。",
-   "url": "https://imasters.com/news/aws-releases-open-source-architecture-for-autonomous-software-engineering-agents",
-   "date": "2026-12-03T10:06:26.072000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Microsoft Research、最小構成のエージェントハーネス「Freehand」を公開",
-   "summary": "Microsoft Researchが、モデルにシェル・メモリ・コストメーターという最小限の道具だけを渡すオープンソースのエージェントハーネス「Freehand」を発表。論文によると、CodexやClaude Code、Gemini CLIといった各社の公式ハーネスを平均5.1ポイント上回り、推論コストは約49%削減。ただしサンドボックスや承認プロンプトがなく、Windowsネイティブ版もまだないアルファ段階とのこと。",
-   "url": "https://windowsforum.com/news/microsoft-research-freehand-ai-agent-harness-claims-lower-costs-but-lacks-sandbox-and-native-windows-support.455099/",
-   "date": "2026-12-03T10:06:24.766000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "OpenAI「Dots」がChatGPT Plusにも拡大",
-   "summary": "OpenAIは12月2日、常駐型AIアシスタント「Dots」をChatGPT Plusユーザーにも世界展開すると発表。GmailやGoogle Drive、Slackなど1万超の連携サービスとつなぎ、メールの下書きや予定管理、値下げの監視などをユーザーに代わってバックグラウンドでこなす。欧州経済領域・英国・スイスにも初対応。展開は段階的に行われる。",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "date": "2026-12-03T10:06:23.873000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steam Frame向け「SteamOS 0.5」が全ユーザーに配信開始**",
-   "summary": "12月1日、ValveがSteam Frame用のSteamOS 0.5を正式リリース。Chromium 157以降でのWebXR正式対応、PCストリーミングのクロマキー、表示シャープネス設定の追加など計47件の変更を含む。あわせてSteamVR 2.19も安定版に。",
-   "url": "https://vr.org/articles/steamos-0-5-steam-frame-all-users-47-changes-webxr-chromium-157-2026",
-   "date": "2026-12-03T04:05:01.672000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**MMLUの答えが間違っていた——12の最先端モデルが一致して反対した63問を検証**",
-   "summary": "arXivに12月1日投稿された論文「Taught Alike, Graded Alike」によると、12のフロンティアモデルがMMLUの正解キーに反対した63問について、専門家や公開情報で検証できるものはすべてキー側の誤りだったという。ベンチマークの正解そのものを疑う必要性を示す結果。",
-   "url": "https://arxiv.org/abs/2612.02380v1",
-   "date": "2026-12-03T04:05:00.649000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Zephyr RTOS、RISC-V向けMMU対応などを発表**",
-   "summary": "Zephyrプロジェクトの最新ポッドキャストで、RISC-Vアーキテクチャ向けのMMU（Sv39／Sv48）対応が紹介された。ユーザー空間とメモリドメインの分離が可能になり、より大きな組み込みシステムに対応。またESP32-S31などの新規ボード対応や、Mbed TLSの管理をLinaro・NXP・Espressifが引き継ぐことも明らかに。",
-   "url": "https://riscv-linux.com/dont-plug-that-into-your-pc-zephyr-podcast-060/?language=en",
-   "date": "2026-12-03T04:04:59.629000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Wireshark 5.0がリリース——キャプチャ保存にZstandard圧縮を追加**",
-   "summary": "定番のネットワーク解析ツールWiresharkがメジャーバージョンアップ。キャプチャファイルをZstandardで圧縮保存できるようになり（`--compress zstd`対応、高速シーク用に4MiBごとの独立フレーム）、パケットを送受信したプロセスと紐づけて表示する機能やHTTP/3の改善も追加。",
-   "url": "https://linuxiac.com/wireshark-5-0-packet-analyzer-released-with-process-aware-packet-capturing/",
-   "date": "2026-12-03T04:04:59.101000+00:00"
   }
  ]
 }
