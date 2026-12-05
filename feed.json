@@ -1,6 +1,150 @@
 {
- "generated_at": "2026-12-04T22:17:00.475000+00:00",
+ "generated_at": "2026-12-05T10:16:55.423000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Amazonが12月1日に初の自社開発オープンモデル「Ergo」を発表しました。",
+   "summary": "1.1兆パラメータのMixture-of-Expertsモデル（トークンあたり有効550億）で、ソフトウェア開発や自律型AIエージェントのマルチステップタスクに特化しています。AWS Bedrockで使えるほか、ダウンロードして自前環境で運用することも可能で、商用利用を含む改変・再配布を認めるオープンモデルライセンスで提供されます。Bedrock料金は入力100万トークンあたり1ドル、出力3ドル。企業がエージェントを自社管理下に置きたい流れの中で、AWSの本格参入として注目されています。",
+   "url": "https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html",
+   "date": "2026-12-05T10:16:55.423000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Googleが12月2日に「Gemini 4 Live」と「Gemini 4 Live Translate」を発表しました。",
+   "summary": "リアルタイム音声対話モデルで、最初の音声までの遅延が従来の1秒超から0.39秒に短縮、音声ベンチマーク（Tau Voice v2）は79.6%に向上。翻訳版は70以上の言語に対応し、翻訳開始までの待ち時間は2秒未満です。カメラや画面の変化を先回りして検知して話しかける「プロアクティブ動画」機能も搭載され、GeminiアプリやSearch Live、開発者向けLive APIで利用できます。音声AIの「待たされる感」が一段と減った点が話題です。",
+   "url": "https://explainx.ai/blog/google-gemini-4-live-live-translate-december-2026",
+   "date": "2026-12-05T10:16:55.394000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "GitHubトレンドで再び注目されている「minimind」は、約6400万パラメータの小さな言語モデルをゼロから2時間で学習できるオープンソースプロジェクトです。",
+   "summary": "トークナイザー、事前学習、SFT、LoRA、DPOやPPO/GRPOによる強化学習、ツール呼び出しまで、LLM構築の全工程を素のPyTorchだけで実装。GPUはRTX 3090が1枚あればOKで、費用は約3元とのこと。学習済みモデルを「動かす」のではなく「作る側」を体験できる教材として、12月に入って約7.5万スターまで伸びています。",
+   "url": "https://github.com/jingyaogong/minimind",
+   "date": "2026-12-05T10:16:55.350000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "MITとカーネギーメロン大学が開発したロボット向けの軽量メモリ技術「Workspace Models」が話題です。",
+   "summary": "大きな視覚言語モデル（VLM）に動きながら問い合わせるのではなく、学習時にだけVLMの知識を軽量モジュールに蒸留し、実行時はローカルでミリ秒単位の視覚-運動ループとして動かす仕組みです。ロボットアームが立方体を拾って引き出しにしまう実験で成功率約92%を記録し、従来のエージェント型手法より約25ポイント上回りました。推論の遅延がボトルネックだったロボット操作を「筋肉記憶」のように高速化する発想が注目されています。",
+   "url": "https://firat.rw/articles/mit-and-carnegie-mellon-researchers-build-lightweight-robot-memory-that-lifts-manipulation-success-to-92-percent",
+   "date": "2026-12-05T10:16:46.563000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "VKD3D-Proton 3.2公開、新作DX12ゲームが発売日に動きやすく",
+   "summary": "12月4日にVKD3D-Proton 3.2がリリースされました。シェーダーの変換部分を全面的に書き換え、デスクリプタヒープも既定で有効化。フレームレート向上ではなく「発売直後の新作ゲームがSteam DeckやLinuxで動かない問題」を減らすのが目的で、ゲームごとの個別修正なしで動く確率が上がります。Protonの今後の更新経由でSteam Deckにも届く予定です。",
+   "url": "https://sffgeek.com/2026/12/05/vkd3d-proton-3-2-released/",
+   "date": "2026-12-05T10:06:10.187000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "コーディングエージェントが「作るもの」を予測して成功率アップ — PreVision",
+   "summary": "12月3日公開の論文で、コーディングエージェント向けの世界モデル「PreVision」が提案されました。エージェントの行動結果そのものではなく、最終的に出来上がるプロダクト（コード）を予測して計画する手法で、実リポジトリのタスクでの成功率がエージェント単体より10.4ポイント向上。AIにコードを書かせる際の失敗や手戻りが減り、実用的なコーディング支援に一歩近づく成果です。",
+   "url": "https://arxiv.org/abs/2612.04946v1",
+   "date": "2026-12-05T10:06:09.582000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "9.90ドルの小型モジュール「SPI2HDMI」、マイコンからHDMI出力が可能に",
+   "summary": "SipeedのSPI2HDMIは、FPGAとフレームバッファを内蔵した約9.90ドルのモジュールです。マイコン側は従来の小型LCDと同じSPIコマンドを送るだけでHDMIディスプレイに表示でき、CH32V003（RAM 2KB）やESP32-S3、8ピン8051でも動作確認済み。640×480出力に対応しています。安価なマイコンでもテレビやモニターに画面を出せるようになり、レトロゲームや計測器の表示など作れるものの幅が広がります。",
+   "url": "https://pinoutfeed.com/article/sipeed-spi2hdmi-fpga-module-spi-microcontroller-hdmi-december-2026",
+   "date": "2026-12-05T10:06:08.875000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」を公開",
+   "summary": "12月1日、Amazonがコーディング・エージェント向けのオープンウェイトモデルErgoを公開しました。総パラメータ1.1兆（1トークンあたり55Bが有効）、コンテキスト100万トークンで、重みはHugging Faceからダウンロードでき、自分のハードウェアでもBedrockでも動かせます。商用利用やファインチューニングも可能で、手元で動かせる高性能モデルの選択肢が広がりました。ライセンスはApache/MITではなく独自のオープンウェイトライセンスなので、利用条件の確認は必要です。",
+   "url": "https://www.thecodew.com/2026/12/open-source-watch-december-3.html",
+   "date": "2026-12-05T10:06:08.297000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Claude Code・Codex・OpenCode・Gemini CLIが12月初めにそろって更新",
+   "summary": "12月1〜3日に主要なコーディングCLIが一斉に新バージョンを出しました。Claude Code v2.1.335ではターミナルから `claude mcp add --web` でリモートMCPサーバーを登録できるようになり、外部ツールとの連携設定がコマンド一発で済みます。Codex 0.173.0はMCP接続の共有が既定になり、セットアップの手間が減りました。日々の開発フローが少しずつ楽になる更新です。",
+   "url": "https://digintoai.com/en/articles/four-ai-coding-clis-ship-early-december-updates-claude-code-v2-1-335-opencode-v2-c75f24001d99",
+   "date": "2026-12-05T10:06:07.553000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "オープンウェイトモデルが今週まとめて登場 — MiniMax M4、Qwen4など",
+   "summary": "12月3日にMiniMaxの旗艦モデルM4がAPIで公開されました。100万トークンのコンテキストに対応し、料金は入力100万トークンあたり0.80ドル、出力3.10ドル。重みも数週間以内に公開予定です。12月4日にはAlibabaのQwen4-35B-A3Bも登場し、量子化すればGPU 1枚で動きます。オープンな高性能モデルを、手元でもAPIでも安く使える選択肢が一気に増えました。",
+   "url": "https://thedailytoken.news/brief",
+   "date": "2026-12-05T10:06:06.818000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Steam FrameにSteamOS 0.5が全ユーザーへ——画面がくっきり、WebXRも正式対応",
+   "summary": "Valveが12月1日、Steam Frame向けSteamOS 0.5を全ユーザーに公開。画面のシャープネス調整が追加され既定でオン、PCからのVRストリーミングはSteamVR 2.19と合わせて既定の解像度が1152→1280に上がり、文字や色がくっきり。WebXRがChromium 157以上で正式対応し、ブラウザから直接VRコンテンツが開けるように。クロマキーで部屋の様子をVR内に映す機能や、複視向けのプリズム補正も追加。Steam Frameは256GB 1,059ドル／1TB 1,299ドル。",
+   "url": "https://gamecodestoday.com/steamos-0-5-steam-frame",
+   "date": "2026-12-05T04:07:21.748000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "LLMの推論、検証の予算を「間違いやすい主張」に集中させるとトークン14%削減——論文CAIR",
+   "summary": "推論時に検証の計算資源をどこに使うかを最適化する手法「CAIR」がarXivに登場（12月3日）。草稿を主張のグラフとして捉え、「間違っている確率」と「下流への影響」が大きい主張から検証することで、追加学習なしにQwen2.5-14Bで4つの推論ベンチマーク平均76.4%を達成し、トークン生成量は14%削減。同じ精度をより少ないトークンで出せるため、推論APIのコストと待ち時間が下がる方向の研究です。",
+   "url": "https://arxiv.org/abs/2612.05356v1",
+   "date": "2026-12-05T04:07:21.140000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "M5Stack CoreP4X登場——ESP32-P4搭載のIoTコントローラが59ドル、タッチ画面＋有線LAN付き",
+   "summary": "M5StackがESP32-P4X搭載のIoTコントローラ「CoreP4X」を発売。デュアルコアRISC-V 400MHz、32MB PSRAM、16MBフラッシュ、2.64インチ・480×480タッチ画面、有線LAN、1Wスピーカーを備えて59ドル。従来のCoreS3と比べCPUが速くPSRAMは4倍、画面も大きく高解像度に。ESP-IDFやArduino IDE、UIFlow2で開発でき、Wi-Fi 6は拡張モジュールで追加可能。タッチ付きの制御パネルやIoT端末の試作が1台で完結します。",
+   "url": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/",
+   "date": "2026-12-05T04:07:20.592000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "Webの圧縮、結論は「静的なものはBrotli、動的なものはzstd」——Cloudflare無料プランもzstdが既定に",
+   "summary": "gzip・Brotli・zstdのHTTP圧縮を実測比較したガイドが公開。静的ファイルはBrotli品質11が最も小さくgzipより11〜26%削減。動的レスポンスはzstdが速く、レベル12でgzipより9〜11%小さく、解凍も最速。ブラウザのzstd対応率は86.45%で、Cloudflareの無料プランではzstd圧縮が既定に。自分のサイトやAPIの転送量を減らしたいなら、まずzstd対応を確認するのが手軽です。",
+   "url": "https://techloghub.com/blog/gzip-vs-brotli-vs-zstd",
+   "date": "2026-12-05T04:07:20.044000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Home Assistant 2026.12公開——ブラインド操作が直感的に、音声も賢く",
+   "summary": "オープンソースのスマートホーム基盤Home Assistantが12月2日に2026.12を公開（今年最後のリリース）。ブラインドやガレージの操作画面が実際の見た目を描いたものになり、ドラッグで直感的に操作可能に。物理ボタンはダブル・トリプルプレスや長押しをブランドを問わず共通のトリガーで扱え、カメラ再生も統一。太陽光＋蓄電池の家では、バッテリーの電力の流れが推測ではなく実測で表示されるように。音声アシスタントはウェイクワードをローカルで二重チェックする次世代版をLabsで試せます。",
+   "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612",
+   "date": "2026-12-05T04:07:19.334000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "Astralの型チェッカーty、1.0に続き12月3日に1.1.0へ——mypy・Pyrightとの比較も",
+   "summary": "12月1日に正式版となったAstralのPython型チェッカー「ty」は、早くも12月3日に1.1.0がPyPIに登場。Rust製で、OpenAIでの移行では中央値24倍の高速化とピークメモリ73%削減を記録。Pydantic・Django・pytest・attrsへの対応が組み込みで、プラグイン設定なしで使えます。mypyはプラグインの豊富さ、PyrightはVS Code連携が強みで、新規プロジェクトや大きなモノレポではtyの速さが光ります。uvx ty checkでインストールなしに試せます。",
+   "url": "http://dev.to/hassann/ty-vs-mypy-vs-pyright-which-python-type-checker-should-you-use-1c40",
+   "date": "2026-12-05T04:07:18.543000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "12月1日時点の最強コーディングエージェントはGitHub Copilot Fusion——Terminal-Bench 4.1で71.2%",
+   "summary": "12月1日時点のTerminal-Bench 4.1で、GitHub CopilotのCopilot Fusion（最大設定）が71.2%で首位。Claude Code（Opus 5.5）が65.8%で2位、Codex（GPT-6.2 Astra）が62.1%。ただしコスパではCodex＋GPT-6.2 Solが61.5%を約300ドルの実行コストで達成し、Copilotの約2,000ドル・Claude Codeの約4,700ドルと比べて圧倒的に安い。日常のチケット修正ならCodex、精度重視ならCopilot Fusionという使い分けが見えてきます。",
+   "url": "https://ai.vi.ki/best-ai-coding-agent-as-of-dec-1-2026",
+   "date": "2026-12-05T04:07:17.963000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "MiniMax、旗艦モデル「M4」を公開——100万トークン対応、APIは入力$0.80／出力$3.10",
+   "summary": "中国MiniMaxが12月3日に旗艦モデルM4を発表。2.74兆パラメータ（1トークンあたり66Bが動作）、100万トークンのコンテキストに対応し、APIは入力100万トークンあたり0.80ドル・出力3.10ドル。GPT-6.2 Solの出力料金と比べると約3分の1で、長い資料やコードを丸ごと渡して使う用途がぐっと安くなります。オープンウェイト版は安全性評価の後に公開予定。",
+   "url": "https://aimagazine.com/artificial-intelligence-ai/articles/china-minimax-introduces-274tn-parameter-model-m4",
+   "date": "2026-12-05T04:07:17.307000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -336,150 +480,6 @@
    "summary": "東北大学とアイシンの研究チームが、32MBのSTT-MRAMを内蔵した16nm AI SoCを開発。AIの重みデータとOS起動データをチップ上の不揮発メモリに置く「ニアメモリコンピューティング」により、OS起動わずか65.7ミリ秒（従来比約38.6倍）、物体検出の処理時間は25.2倍高速化、エネルギーは約50分の1に。エッジAIの瞬時起動・低消費電力化に直結する成果として、A-SSCC 2026で発表され注目されています。",
    "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
    "date": "2026-12-03T22:16:42.679000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Steamベータ、オフライン時に「オフラインモード」ボタンが使えるように",
-   "summary": "12月2日付のSteamクライアントベータで、インターネット接続がない状態でも「オフラインモードへ」ボタンが表示されるよう修正されました。これまでは接続断時にボタン自体が出ず、オフラインに切り替えられないタイミングの問題がありました。ベータ版の変更のため、安定版への反映時期は未定です。",
-   "url": "https://poptopic.com.au/news/steams-beta-stops-hiding-offline-button/",
-   "date": "2026-12-03T22:04:02.396000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "MITなど、脳波から病気や薬効を直接読み取るAIモデル「CLEF」を発表",
-   "summary": "MIT CSAILなどの研究チームが、EEG（脳波）から疾患や薬の効果を直接学習する基盤モデル「CLEF」を発表しました。論文はarXivで公開され、NeurIPS 2026で発表予定です。脳波を「脳独自の言語」として扱い、臨床的な意味を学習するのが特徴です。",
-   "url": "https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html",
-   "date": "2026-12-03T22:04:01.665000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "新圧縮プロジェクト「misa77」、zstd比で最大3倍の高速展開をうたう",
-   "summary": "オープンソースの実験的LZ系コーデック「misa77」が登場しました。一度書いて何度も読む用途を想定し、圧縮に時間をかける代わりに展開を高速化する設計で、開発者によるとzstdと比べて最大3倍速い展開と同等以上の圧縮率を実現するとのこと。なお性能値は開発者自身のベンチマークによるものです。",
-   "url": "https://www.iodigest.com/article/show-hn-misa77-up-to-3x-faster-decompression-than-zstd-with-better-ratios-50742379",
-   "date": "2026-12-03T22:04:01.121000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "HoloViz Panelにセキュリティリリース、Jupyter利用者は要対応",
-   "summary": "HoloVizが12月3日、Panel 1.11.2 / 1.10.2 / 1.9.6とLumen 1.4.1のセキュリティリリースを公開しました。Jupyter環境でのコード実行につながる高深刻度の脆弱性など計10件を修正しており、PanelをJupyterと併用している環境は早めの更新が推奨されています。",
-   "url": "https://blog.holoviz.org/posts/panel_security_releases/",
-   "date": "2026-12-03T22:03:59.711000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Meta、ローカル向けコーディングモデル「Muse Glimmer」を発表",
-   "summary": "Meta Superintelligence Labsが12月1日、30Bパラメータのモデル「Muse Glimmer」を発表しました。チャットではなくエージェント型ワークフロー向けに設計され、ローカルでのコーディングやツール利用、LLM-as-a-judge評価に最適化されています。",
-   "url": "https://techgig.com/news/ai/meta-releases-30b-parameter-muse-glimmer-model-for-local-agentic-coding/136396458?utm_source=latest_news&utm_medium=latestNews",
-   "date": "2026-12-03T22:03:59.216000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "Ai2、オープンウェイトのMolmo 3を発表",
-   "summary": "Allen Institute for AI（Ai2）が12月3日、3D知覚・空間推論に特化したオープンウェイトのビジョン言語モデル「Molmo 3」を公開しました。4Bと8Bの2サイズで、Apache 2.0ライセンスで提供されます。ロボットへの応用も視野に入れた空間理解が強みです。",
-   "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/",
-   "date": "2026-12-03T22:03:58.595000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "Meta、組み込み向け「Muse Gadgets SDK」を公開：ESP32やRaspberry PiでAIアシスタントと連携",
-   "summary": "Metaが12月3日、AIアシスタント「Muse」を組み込みハードウェアとつなぐオープンソースのMuse Gadgets SDKを公開しました。ESP32向けとLinux SBC向けの2系統があり、音声・ディスプレイ・センサー連携やHome Assistantとの統合に対応。Apache 2.0ライセンスでGitHubに公開されています。",
-   "url": "https://blog.vinjo.co.in/blog/2026-10-17-facebook-releases-muse-gadgets-sdk-for-esp32-and-raspberry-pi-linux-based-devices-cnx-software",
-   "date": "2026-12-03T16:07:05.677000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "VLMが「見えていないもの」を探す——能動知覚の新論文がarXivに",
-   "summary": "12月2日にarXivに投稿された論文「Rethinking Active Perception with Passive VLMs」は、視覚言語モデルが質問に必要な証拠が見えていない場合に、どう探索すべきかを検証。17タスク・2,420問のベンチマークで、Qwen3.8-27Bが平均72.8%の精度を達成し、最強の探索ベースラインを11.2ポイント上回りました。",
-   "url": "https://arxiv.org/abs/2612.03306v1",
-   "date": "2026-12-03T16:07:05.034000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Mastodon 5.0リリース、10周年で大幅リデザイン",
-   "summary": "分散型SNSのMastodonが12月2日にバージョン5.0を公開しました。従来の「リスト」を「カスタムフィード」として前面に出し、最小化できるポップアウト式の投稿エディタや折りたたみ可能なサイドバーを導入。5色のテーマカラーや新フォント、新アイコンなど、半年かけて進められたUI刷新です。",
-   "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-   "date": "2026-12-03T16:07:04.261000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "SteamVR 2.19とSteamOS 0.5 for Steam Frameが安定版に",
-   "summary": "Valveが12月1日、SteamVR 2.19とSteam Frame向けSteamOS 0.5を安定版として公開しました。ストリーミング画質の向上や既定レンダリング解像度の引き上げ、ディスプレイシャープネス設定の追加、充電問題の修正などを含みます。アイトラッキング情報の共有前には同意確認も追加されました。",
-   "url": "https://www.gamescreed.com/news/steam-frame-update-vr-quality",
-   "date": "2026-12-03T16:04:12.059000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "PyPy 8.1.1リリース、Python 3.12対応に",
-   "summary": "PyPyチームが12月3日にバージョン8.1.1をリリースしました。Python 2.7とPython 3.12（CPython 3.12.16相当）の2系統を提供。CPythonのC APIとの互換性向上や、ファジングで見つかったエッジケースの修正が多数含まれています。",
-   "url": "https://doc.pypy.org/release-v8.1.1.html",
-   "date": "2026-12-03T16:04:08.603000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Anthropicの研究：コーディングエージェントによるコードレビューが論理バグ発見でファジングを圧倒",
-   "summary": "Anthropicが12月2日に公開した研究によると、Claude Code流のエージェント型コードレビューが、過去の論理バグ21件のうち11件をヒントなしで再発見しました。LLM誘導ファジングや記号実行は0件。CalipraやmacOSなどで新たに4件のバグも見つけたそうです。",
-   "url": "https://explainx.ai/blog/anthropic-finding-logic-bugs-agentic-code-review-beats-fuzzing-symbolic-execution-december-2026",
-   "date": "2026-12-03T16:04:07.766000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "MiniMax、3兆パラメータの旗艦モデル「M4」を展開開始",
-   "summary": "中国MiniMaxが新モデル「M4」の提供を開始しました。3兆パラメータ級のオープンモデルで、100万トークンのコンテキストに対応。MiniMax APIやMiniMax Codeの有料プランで利用でき、モデルの重みは後日公開予定です。料金は入力100万トークンあたり0.80ドル。",
-   "url": "https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/",
-   "date": "2026-12-03T16:04:06.887000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "香港大学の研究チームによる「CLI-Anything」がGitHub Trendingで話題になっています。",
-   "summary": "あらゆるソフトウェアをAIエージェントが使えるコマンドライン化するツールで、コードベースを解析してGUI操作をAPIに対応付け、ClickベースのCLIを自動生成します。画面操作ではなくコマンドでアプリを扱えるようにすることで、エージェントによるコンピュータ操作を現実的にする試みとして、公開から約9か月で約7万スターを集めています。",
-   "url": "https://github.com/HKUDS/CLI-Anything",
-   "date": "2026-12-03T10:16:37.726000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "ミュンヘン工科大学（TUM）が、複数の専用7nm AIチップをチップレットとして組み合わせる新しいAIチップ構想を発表しました。",
-   "summary": "レゴのようにチップを組み合わせることで性能を数倍に高めつつ消費電力を抑え、クラウドに頼らず端末側でAI処理ができるのが特徴。自動運転やロボット、ドローンなど現場で即判断が求められる用途が想定されており、欧州発のエッジAIチップとして注目されています。",
-   "url": "https://techxplore.com/news/2026-12-autonomous-ai-chips.html",
-   "date": "2026-12-03T10:16:37.557000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Zapierが12月1日、AIエージェントがZap（自動化ワークフロー）を構築・デプロイできる「Next Gen Zaps」をパブリックベータで公開しました。",
-   "summary": "ClaudeやChatGPT、Cursorの中から自然言語で指示するだけでワークフローが作られ、チャットが終わった後も動き続けます。MCP経由で1万以上のアプリと連携し、エージェントが「作るだけ」でなく「運用まで任せられる」自動化へ進む動きとして注目されています。",
-   "url": "https://wisevoter.com/world/2026/12/02/zapier-next-gen-zaps-ai-agent-beta",
-   "date": "2026-12-03T10:16:37.499000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "DigitalRouteが、AIネイティブに作り直した課金・収益管理プラットフォーム「UsageCloud」を12月2日に発表しました。",
-   "summary": "AIエージェントが料金の動的調整や請求前の異常検知、導入作業まで担う3つの内蔵エージェントを搭載し、MCP経由でエージェントが人間の代わりに業務を遂行できるのが売り。AI時代の料金体系が複雑化する中で、「自律型ファイナンス」への転換として注目されています。",
-   "url": "https://ffnews.com/news/digitalroute-usagecloud-goes-agentic-new-ai-native-foundation-for-autonomous-fin-5f725701",
-   "date": "2026-12-03T10:16:37.461000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Steam Machine、日本で12月10日から店頭販売へ — エディオン15店舗で",
-   "summary": "Valveの日本正規代理店KOMODOは12月3日、Steam Machineが12月10日（日本時間）からエディオンの全国15店舗で店頭販売を開始すると発表。購入に加え、店頭でのハンズオンデモも実施される。対象はエディオンなんば本店、横浜西口本店、京都河原町店、広島本店など。",
-   "url": "https://komodo.jp/news/20261203_komodo-expands-steam-machine-retail-availability-in-japan-with-edion.html",
-   "date": "2026-12-03T10:06:28.780000+00:00"
   }
  ]
 }
