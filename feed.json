@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-06T10:17:19.515000+00:00",
+ "generated_at": "2026-12-06T16:06:07.569000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Slack/Discordからコーディングエージェントを動かせるOSS「Serra」など登場",
+   "summary": "MITライセンスのSerraは、Slack・Telegram・Discord・ClickUpからメッセージを送るだけで、Mac上のコーディングエージェントが作業してPR草案を返してくれる。ほかにもClaude CodeやCodexを横断管理するMaity、自分のサーバーで動くAI同僚weemuuなど、エージェントを手元で動かすOSSがまとめて登場。自前で動かせるので月額課金なしで試せるのが利点。",
+   "url": "https://www.my2cents.ai/news/2026-12-05-open-source-agents/",
+   "date": "2026-12-06T16:06:07.569000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "今週Steam Deckで遊べるようになった新作11本",
+   "summary": "11月28日〜12月5日に発売され、Steam Deckで「確認済み」または「プレイ可能」と評価された新作11本を紹介。注目はのんびり本棚ジオラマ作り『Book Nook』（7.99ドル）と、ステルスゲーの原点『Thief: The Dark Project Remastered』（29.99ドル）。買う前にDeckでの動作確認が取れているので安心して選べる。",
+   "url": "https://boilingsteam.com/new-steam-games-playable-on-the-steam-deck-2026-12-05-edition/",
+   "date": "2026-12-06T16:06:07.569000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Codex CLI 0.174.0、ターミナルからクラウドチャットを開始可能に",
+   "summary": "`codex --cloud` でクラウド上のCodexチャットをターミナルから直接開始・再開できるようになった。重い処理を自分のPCではなくクラウド側で動かせるので、手元のマシンを軽いまま長時間タスクを回せる。ローカルとクラウドのタスクを一覧できるAgent Command Centerや、使用量・レート制限をタブ表示する `/status` も追加。",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+   "date": "2026-12-06T16:06:07.562000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Microsoft、自社AIモデル「MAI」7種を発表",
+   "summary": "画像・音声・文字起こし・コーディング・推論まで、自社製モデルを一挙に公開。コーディング用「MAI-Code-1-Flash」は有効パラメータ50億の軽量設計で、API経由で安く・速く使える方向に。音声書き起こし「MAI Transcribe-1.5」や画像生成「MAI-Image-2.5」も加わり、Azure経由で選べるモデルが大幅に増加。料金競争も進みそう。",
+   "url": "https://ai.dosa.dev/blog/today-in-ai-2026-12-06/",
+   "date": "2026-12-06T16:06:07.561000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "論文：少ないデータで賢く学習する「TRIP」、学習コスト削減へ",
+   "summary": "言語モデルの事前学習で、少ないデータからより多く学ぶ手法「TRIP」が提案された。機械学習論文のコーパスでの実験では、通常の学習の約1.94倍のトークン量に相当する性能を、より少ないデータで達成。学習データの量がボトルネックになる中で、モデルの学習コストを下げ、より安く・速くモデルを作れるようになる可能性。",
+   "url": "https://arxiv.org/abs/2612.05253v1",
+   "date": "2026-12-06T16:06:07.553000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "PyGObject 3.59.0、Free-Threading Pythonに対応",
+   "summary": "GNOMEアプリのPythonバインディングが、GILなしPython（free-threading）に正式対応。マルチスレッドのPythonアプリがCPUコアをフルに使えるようになり、並列処理の多いアプリが速くなる。長年の不具合だった `connect_object` のオブジェクト解放漏れも修正され、メモリ周りが安定。",
+   "url": "https://thisweek.gnome.org/posts/2026/12/twig-277/",
+   "date": "2026-12-06T16:06:07.493000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "Seeed、ESP32搭載の3Dプリント製ロボットキット「XIAO Robot Kit」を発売",
+   "summary": "ESP32-S3搭載の小型ボードを核に、3Dプリント部品と組み合わせて自分だけのロボットが作れるキットが59.90ドルで登場。モーター2ch分のドライバ基板付きで、車輪型ロボットの自作がすぐに始められる。基板だけなら29.90ドル。手持ちのモーターや3Dプリンタがあれば、低コストでロボット工作に入門できる。",
+   "url": "https://www.hackster.io/news/seeed-studio-launches-the-espressif-esp32-powered-xiao-robot-kit-for-3d-printable-diy-robots-1c7c5494646d",
+   "date": "2026-12-06T16:06:07.420000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -424,62 +480,6 @@
    "summary": "12月1日時点のTerminal-Bench 4.1で、GitHub CopilotのCopilot Fusion（最大設定）が71.2%で首位。Claude Code（Opus 5.5）が65.8%で2位、Codex（GPT-6.2 Astra）が62.1%。ただしコスパではCodex＋GPT-6.2 Solが61.5%を約300ドルの実行コストで達成し、Copilotの約2,000ドル・Claude Codeの約4,700ドルと比べて圧倒的に安い。日常のチケット修正ならCodex、精度重視ならCopilot Fusionという使い分けが見えてきます。",
    "url": "https://ai.vi.ki/best-ai-coding-agent-as-of-dec-1-2026",
    "date": "2026-12-05T04:07:17.963000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "MiniMax、旗艦モデル「M4」を公開——100万トークン対応、APIは入力$0.80／出力$3.10",
-   "summary": "中国MiniMaxが12月3日に旗艦モデルM4を発表。2.74兆パラメータ（1トークンあたり66Bが動作）、100万トークンのコンテキストに対応し、APIは入力100万トークンあたり0.80ドル・出力3.10ドル。GPT-6.2 Solの出力料金と比べると約3分の1で、長い資料やコードを丸ごと渡して使う用途がぐっと安くなります。オープンウェイト版は安全性評価の後に公開予定。",
-   "url": "https://aimagazine.com/artificial-intelligence-ai/articles/china-minimax-introduces-274tn-parameter-model-m4",
-   "date": "2026-12-05T04:07:17.307000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "SpringチームとJetBrainsが、実験的フレームワーク「Spring AI Agent」を公開（12/3）。型付きグラフと仮想スレッドでSpring Bootアプリ内にAIエージェントを構築できるもので、JetBrainsのKotlin/Java向けエージェントフレームワーク「Koog」がベース。Javaエコシステムの標準的なやり方でエージェントを組めるようになる点が注目され、Spring AI 3.0（2027年5月予定）への統合を目指しています。",
-   "summary": "",
-   "url": "https://devnews.app/news/spring-jetbrains-launch-spring-ai-agent",
-   "date": "2026-12-04T22:17:00.475000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "サイボウズが約15年ぶりの新製品「Orito」を発表、12月に限定リリース。社内システムのIDを統合管理するプラットフォームで、AIエージェントの権限やアクセスもガバナンスする\"コントロールタワー\"。AIエージェントが社内のあちこちに入り始める中、「どのエージェントに何をさせていいか」を統制する基盤として注目されています。まずは従業員1000人以上の企業向け。",
-   "summary": "",
-   "url": "https://finance.biggo.com/news/2906d901-506a-4a2e-b438-395ed48221ac",
-   "date": "2026-12-04T22:17:00.354000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "「forma」— AIエージェント向けの純Rust製ヘッドレス3Dモデリングエンジン。Blenderのヘッドレス利用を置き換える狙いで、バイナリ約1.7MB（Blenderは約953MB）、宣言的なパイプ言語（box | bevel | cut など）で3Dパーツを記述でき、GLB/STEP/STL出力やMCPサーバーにも対応。12/2公開から数日で7,500スター超えと急伸中。エージェントが3Dモデルを作る時代の土台として話題です。",
-   "summary": "",
-   "url": "https://github.com/wrong-nebula/forma",
-   "date": "2026-12-04T22:17:00.260000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "ミュンヘン工科大学（TUM）が、クラウドに頼らず端末だけでAI処理をする自律型AIチップの新コンセプトを発表（12/2）。7nmの専用チップを複数、シリコンインターポーザ上にレゴのように組み合わせて、チップを増やすほど性能が数倍になる設計。消費電力も抑えられ、自動運転車やヒューマノイドロボット、ドローンなど「その場で判断が必要な機器」向け。クラウド依存からの脱却という流れで注目されています。",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-autonomous-ai-chips.html",
-   "date": "2026-12-04T22:17:00.139000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "3大コーディングCLIを同じチケット10件で比較：全部解けたが時間と料金に大差",
-   "summary": "12月1日の比較テストで、Codex CLI・Claude Code・Gemini CLIはいずれも10件のチケットを全問解決。ただしかかった時間と料金は大きく違った。Codex CLIが5分22秒・0.88ドル、Claude Codeが11分30秒・2.88ドル、Gemini CLIが118分14秒・4.08ドル。日常のチケット対応ならCodex CLIが速くて安い、という結果に。",
-   "url": "https://www.pondero.ai/coding/guides/coding-agent-cli-ticket-test/",
-   "date": "2026-12-04T22:09:19.920000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "コーディングエージェントの「余計な指示」を削ったら、精度が上がって料金は半額に",
-   "summary": "Microsoft Researchなどの研究チームが、エージェントの指示やツールをほぼ全部削ぎ落とした最小構成のハーネス「Freehand」を試したところ、CodexやClaude Codeなど既存のエージェントより全11ベンチマークで平均5.1ポイント上回り、タスクあたりのコストは平均49%安くなった（6.70ドル→3.23ドル）。ただし性能の低いモデルでは従来型のほうが有利という結果も。",
-   "url": "http://i10x.ai/news/freehand-agent-harness-codex-claude-code-cost-study",
-   "date": "2026-12-04T22:09:19.916000+00:00"
   }
  ]
 }
