@@ -1,6 +1,86 @@
 {
- "generated_at": "2026-12-05T16:05:34.859000+00:00",
+ "generated_at": "2026-12-05T22:16:59.117000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "🤖 Andrew NgチームのオープンソースAIコワーカー「OpenWorker」がGitHubで急伸中",
+   "summary": "デスクトップアプリとして動き、ファイル・GitHub・Slack・カレンダーなど25以上のツールと連携して、調査や資料作成、コードレビューなどを「チャット返信」ではなく完成品として返してくれる。自分のモデルキーかOllamaのローカルモデルで動き、会話や認証情報はローカルに保存されるローカルファースト設計。承認ゲートや監査ログをアーキテクチャに組み込んでいるのが特徴。MITライセンスで、開発者向けにRust製のHarness SDKも同梱。",
+   "url": "https://github.com/andrewyng/openworker",
+   "date": "2026-12-05T22:16:59.117000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "🌊 CloudflareがAIエージェント向けブラウザエンジン「Kitesurf」をオープンソース化（Apache 2.0、11/13発表）",
+   "summary": "Chromiumコンテナを使わずCloudflare Workers上で動く軽量エンジン。HTML/CSS/JSを実行してスクリーンショットも撮れ、Chrome DevTools Protocol対応なのでPuppeteerなど既存ツールがそのまま接続できる。Rust製コンポーネントをWebAssemblyにコンパイルした構成で、フルブラウザよりCPU・メモリが軽いのが売り。ローカルでWrangler経由で動かすことも可能。エージェントのWeb操作インフラとして注目。",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/",
+   "date": "2026-12-05T22:16:58.509000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "📝 Notionに会議メモ機能「Notion Notetaker」が登場（12/1発表、12/5にProduct Huntデイリー1位）",
+   "summary": "通話や音声メモを文字起こし→要約＋アクションアイテム化し、Notion内のドキュメントやプロジェクトにそのまま落とし込める。ボットが会議に参加しない録音方式で、Zoom/Meetでは話者ラベル付き。Granolaからのインポーターもあり、OtterやFireflies、Granolaといった単体ノートツールの置き換えを狙っている。会議の記録がNotion MCP経由でAIエージェントの文脈にもなるのが新しいところ。Business/Enterpriseプラン対象。",
+   "url": "https://dev.to/paullovelace/notion-notetaker-is-here-meeting-notes-that-live-where-your-work-does-3jg6",
+   "date": "2026-12-05T22:16:57.831000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "🧬 Google DeepMindが公開したオープンな細胞応答予測モデル「CellGemma」",
+   "summary": "人間の細胞が薬・免疫シグナル・CRISPR編集にどう反応するかを予測する基盤モデル。5億6400万超の細胞状態で学習し、Gemma 4 E4Bベース・Apache 2.0ライセンス。クラスター不要でワークステーションのGPU 1台で動くのがポイント。実証実験では、CAR T療法に抵抗性だった甲状腺がん細胞を薬剤で感受性化し、腫瘍細胞を除去できたとのこと。創薬の一次スクリーニングを手元のPCで回せる時代に。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "date": "2026-12-05T22:16:57.153000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "ESPHome 2026.12ベータ、圧縮OTAが約5倍速く",
+   "summary": "12月3日にベータ公開。ESP32のビルドがESP-IDF 6.1.1とArduino 4.0.0を標準採用。圧縮OTAアップデートが約5倍速くなり、ESP8266のファームも5〜7KB軽量化。nRF54LM20などNordicの新しいチップへの対応も広がった。ベータ版のため、正式版は12月16日予定。",
+   "url": "https://pinoutfeed.com/article/esphome-2026-12-beta-esp-idf-6-nrf54lm20-december-2026",
+   "date": "2026-12-05T22:05:38.182000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Mastodon 5.0公開、カスタムフィードが前面に",
+   "summary": "12月2日にメジャー版が公開。カスタムフィードが目立つ位置になり、見たい話題だけを集めやすくなった。モデレーション機能も強化され、AIクローラーをデフォルトでブロックする設定も追加。自分のサーバーで動かすSNSとして、好みのタイムライン作りがしやすくなった。",
+   "url": "https://approachableopensource.com/news/2026-12-03/",
+   "date": "2026-12-05T22:05:38.115000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Cursorが「Grok Build」に改名、Codexはクラウドチャットをターミナルから",
+   "summary": "12月7日からCursorはGrok Buildに名前が変わり、エディタ内では @Cursor の代わりに @Build を使うように。OpenAIのCodex CLI 0.174.0では codex --cloud でクラウドチャットをターミナルから開始・再開でき、作っているアプリをブラウザやデスクトップで開いて自分で動作確認もできるように。Claude CodeもプラグインをGitアドレスから直接インストール可能に。",
+   "url": "https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-november-28-december-4-2026",
+   "date": "2026-12-05T22:05:38.109000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "AIエージェントの「成功したつもり」を事前に見抜く手法「TURF」",
+   "summary": "12月2日のarXiv論文。ツールを使うAIエージェントが、DB更新や購入に失敗したのに「完了」と報告してしまう問題に対し、失敗リスクを順位付けする学習不要の手法を提案。6,854件の評価で既存手法より失敗検出の精度が向上。エージェントに仕事を任せるときの「本当に終わった？」の確認がしやすくなる方向の研究。",
+   "url": "https://www.thewkly.com/story/turf-ranks-failure-risk-in-repeated-ai-tool-use-attempts",
+   "date": "2026-12-05T22:05:38.098000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "DirectStorage 1.4でPCゲームが最大50%小さく",
+   "summary": "Microsoftが12月1日に正式版を公開。Zstd圧縮に対応し、GPUでも解凍できるように。テクスチャ調整ツールGACL 1.2と組み合わせると、画質をほぼ保ったままテクスチャを最大50%小さくできる。ただし既存ゲームが自動で小さくなるわけではなく、開発側が対応した新作・更新からの恩恵になる。",
+   "url": "https://forgepc.co.uk/news/microsoft-directstorage-1-4-zstd-release",
+   "date": "2026-12-05T22:05:38.075000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Google、医療向けオープンモデル「MedGemma 2」を公開",
+   "summary": "12月3日に公開。電子カルテの検索や臨床計算、診療ガイドラインの引用まで、外部ツールを使いこなす医療AIに進化。軽量版のE4Bは約4〜5GBでスマホやタブレットで完全オフライン動作し、患者データが端末の外に出ない。病院サーバー向けの26B版もあり、開発者は自分の環境でホストできる。",
+   "url": "https://gigazine.net/gsc_news/en/20261204-google-deepmind-medgemma-2",
+   "date": "2026-12-05T22:05:38.066000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "組込",
@@ -400,86 +480,6 @@
    "summary": "Valveが12月1日、2027年2月のSteam Next Festの中止を発表。参加ゲームとデモの急増で審査が追いつかなくなったのが理由。次回は2027年6月14〜21日の開催を目指すとのこと。2月に無料デモをまとめて試す楽しみはお預けになるが、6月に向けた改善に期待。",
    "url": "https://digialps.com/steam-next-fest-february-2027-cancelled/",
    "date": "2026-12-04T10:05:04.361000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "LLMのメモリ使用量を約90%削減する新アーキテクチャ",
-   "summary": "12月3日にarXivで公開された論文。トークンごとに最適なアテンション計算を選び分ける「Ark」により、Transformerと同等の性能を保ちながらメモリを約90%削減（ハイブリッド手法比では25〜53%削減）。実用化されれば、LLMの推論に必要なメモリとコストが大幅に下がり、低スペックなGPUでも長い文章を扱いやすくなる。まだ研究段階の成果。",
-   "url": "https://arxiv.org/abs/2612.06276v1",
-   "date": "2026-12-04T10:05:04.291000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "9 TOPSのNPUを積んだラズパイ代替ボード",
-   "summary": "DebixがMediaTek MT8391搭載のシングルボードコンピュータを発表。9 TOPSのNPU、最大16GB RAM、M.2スロット、Wi-Fi 6を備える。画像認識などのAI処理をボード単体でこなせるので、エッジAIやIoTの試作がラズパイより手軽にできる選択肢が増えた。価格は未公表。",
-   "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-offers-a-9-TOPS-NPU-up-to-16-GB-of-RAM-M-2-and-Wi-Fi-6.1464569.0.html",
-   "date": "2026-12-04T10:05:04.259000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "約1/3のサイズで上位モデル並みの性能に",
-   "summary": "Alibaba Cloudが12月4日、新モデル「Qwen4-35B-A3B」の重みをApache 2.0で公開。約3倍のサイズの「Qwen3.8-Flash-Next」と同等の性能をうたう。モデルが小さくなる分、手元のPCやGPUでも動かしやすくなり、推論コストも下がる。ローカルで高性能な生成AIを使いたい人にうれしい更新。",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
-   "date": "2026-12-04T10:04:54.656000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "ツール呼び出しの遅延が79.7%削減",
-   "summary": "12月2日リリース。独立したツール呼び出しのフックを並列実行するようにし、ベンチマークの中央値で遅延が1,897.54ms→385.31msに。エージェントの作業中の待ち時間が約5分の1になり、長いタスクも体感でかなり速くなる。Session Skills APIの追加とアラビア語対応も。",
-   "url": "https://vibecoding.inc/articles/qwen-code-0-29-2-cuts-tool-call-latency-by-79-7-percent",
-   "date": "2026-12-04T10:04:54.579000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "Rust製Python型チェッカーが正式版に",
-   "summary": "Astralが12月1日、型チェッカー「ty」の1.0を公開し本番利用を推奨。OpenAIへの導入では中央値で24倍の高速化、ピークメモリ73%削減を報告（※Astral発表の数値）。エディタやCIでの型チェックの待ち時間が大幅に短くなり、大規模プロジェクトほど恩恵が大きい。",
-   "url": "https://vibefix.work/en/explore/astral-ty-1-0-python-type-checker-december-2026",
-   "date": "2026-12-04T10:04:54.496000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "ブラウザ操作AIエージェントを完全オープンに",
-   "summary": "Ai2が12月2日、視覚でブラウザを操作するエージェント「MolmoWeb 2」を公開。4B/9B/27Bの3サイズで、重み・学習データ・学習コード・評価用ハーネスまでApache 2.0で公開。27BモデルはWebタスクのベンチマークで75.3%を記録。自前のGPUで動かして改造できるので、API料金を気にせず自分専用のブラウザ操作エージェントを作れる。",
-   "url": "https://allenai.org/blog/molmoweb2",
-   "date": "2026-12-04T10:04:54.478000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Steam Frameがくっきりに：SteamOS 0.5＋SteamVR 2.19が安定版に",
-   "summary": "12月1日公開。Steam Frame向けSteamOS 0.5で画面のシャープネス調整がデフォルトでオンになり、PC VRストリーミング時の解像度も1152→1280に向上。SteamVR 2.19では文字や色のディテールがくっきりし、Intel Arc／Iris／UHD 700番台以降のグラフィックスにも対応。ベータ参加なしで全員が使える。Steam FrameでPC VRを遊ぶときの画質と文字の読みやすさが上がる。",
-   "url": "https://sffgeek.com/2026/12/02/steam-frame-update-steamos-0-5-stable/",
-   "date": "2026-12-04T04:07:43.577000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "CircuitPython 11ベータ：画面描画が大幅に高速化、対応ボード700枚に",
-   "summary": "12月1日公開。画面表示の仕組み（displayio）がLVGLベースに刷新され、ESP32-P4／S31では1ピクセルの更新が約177ms→2ms未満に。コンパイル済みプログラム（.mpy）をRAMにコピーせず直接読み込むようになり、メモリの少ないマイコンでも大きなプログラムが動かしやすくなった。対応ボードは700枚に到達。",
-   "url": "http://fosswire.org/news/circuitpython-11-beta-brings-lvgl-based-displayio-in-place-m",
-   "date": "2026-12-04T04:07:43.472000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "動画生成AIが「物理のおかしさ」を自分で直す — PhysVideo",
-   "summary": "12月2日にarXivで公開。動画生成エージェントが、生成した動画のボールの跳ね方など（加速度・周期・反発率）を自分で測り、物理シミュレーションと照らし合わせて修正する仕組み。300タスクのテストで86.3%が合格し、従来のテキスト→動画生成（1.6%）を大きく上回った。ボールが変に跳ねるような物理的におかしい動画が減り、思い通りの動きの動画が作れるようになる期待。",
-   "url": "https://arxiv.org/abs/2612.03471v1",
-   "date": "2026-12-04T04:07:43.429000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "PCゲームが小さくなる？Microsoft「DirectStorage 1.4」正式版",
-   "summary": "12月1日公開。圧縮形式Zstandard（Zstd）に正式対応し、テクスチャの圧縮サイズを最大50%削減（画質をほぼ維持したロッシー処理の場合）。画質を一切変えない方法でも最大10%削減。CPU・GPUどちらでも解凍できる。今後の対応ゲームはダウンロードとインストール容量が小さくなり、SSDの空きを節約できる。ただし既存タイトルは開発者が対応版を作り直す必要があり、すぐには小さくならない。",
-   "url": "https://www.makeuseof.com/microsoft-new-update-could-make-pc-games-smaller-to-download-and-install/",
-   "date": "2026-12-04T04:07:43.406000+00:00"
   }
  ]
 }
