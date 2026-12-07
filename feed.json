@@ -1,6 +1,126 @@
 {
- "generated_at": "2026-12-06T22:16:22.576000+00:00",
+ "generated_at": "2026-12-07T10:16:43.159000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Arcの後継を狙うAIエージェントブラウザ「Dew」が登場",
+   "summary": "Arcの終了が報じられたのと同じ週、Mac向けの新しいAIエージェントブラウザ「Dew」が12月3日ごろにローンチしました。開発はSigmaOSの共同創業者が手がけています。 ・ワークスペースや分割タブなどArcの使い勝手を受け継ぎつつ、MCP連携のエージェントがブラウザを操作して調査や設定変更を代行 ・AIによるタブ整理やダウンロード振り分け、リサーチエージェントを搭載 ・月500クレジット無料、2,000クレジットで月20ドルの有料プランあり 「ブラウザそのものがエージェントになる」流れの新しい顔として、Arc難民の受け皿になるか注目されています。",
+   "url": "https://explainx.ai/blog/dew-browser-arc-alternative-mcp-agents-december-2026",
+   "date": "2026-12-07T10:16:43.159000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "OpenAI、MCPサーバーをファイルシステム化する「mcpfs」を公開",
+   "summary": "OpenAIが12月1日に公開した「mcpfs」は、MCPサーバーを読み取り専用のファイルシステムとしてマウントできるRust製ツール（Apache 2.0）です。 ・MCPのツールは実行可能なシェルスクリプト、リソースはファイル、スキルはSKILL.md入りのディレクトリとして現れる ・lsやcat、ripgrepといったUnixの道具でAIツールを扱える ・FUSEによるローカルマウントと、VMに渡すvirtio-fsに対応 エージェントが毎回ツール定義を読み直して文脈を消費する問題への新しいアプローチとして、Hacker Newsでも話題に。READMEでは「開発者デモで本番向きではない",
+   "url": "https://github.com/openai/mcpfs",
+   "date": "2026-12-07T10:16:39.414000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "メルカリ、実験的AIサービス「mercari0」を開始",
+   "summary": "メルカリが12月2日、AI活用を前提にした新サービスの実験枠「mercari0」をスタート。第1弾は2つのベータ版です。 ・Q by mercari0: 閲覧・購入履歴をもとにAIと会話しながら商品を探せる。キーワードが思い浮かばなくても、好みを伝えて絞り込みや比較ができる ・T by mercari0: カードを撮影・アップロードすると過去の売買価格や現在の出品状況が分かる。ポケモンカードとONE PIECEカードゲームに対応し、コレクションの総額管理や相場ウォッチも可能 利用状況を見て正式展開・作り直し・終了を決める実験的な取り組みで、今後は「売る・買う・払うをAIに任せるA」やコーデ提案",
+   "url": "https://ascii.jp/en/elem/000/004/457/4457194/",
+   "date": "2026-12-07T10:16:33.955000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "量子コンピュータに高速メモリ「QRAM」を実装",
+   "summary": "浙江大学の研究チームが、超伝導量子チップ「Tianmu-2」で世界初のQRAM（量子ランダムアクセスメモリ）の物理実装に成功し、Nature Physicsに掲載されました。 QRAMは量子コンピュータが古典データに高速アクセスするための仕組みで、いわば量子コンピュータに高速メモリを載せたようなもの。今回の試作では4ビット/8ビットデータの読み出し精度が80.9%/60.4%を記録。量子コンピュータ実用化のボトルネックの一つが解消に向かうとして注目されています。",
+   "url": "https://www.asiaone.com/paid-media-releases/hangzhou-investment-promotion-bureau-worlds-first-physical-implementation-qram",
+   "date": "2026-12-07T10:16:29.256000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Datadog、PostgreSQLプロキシ「PG Proxy」をオープンソース化",
+   "summary": "Datadogが自社で使っているPostgreSQL用プロキシ「PG Proxy」をApache 2.0で公開しました。コネクションプーリングとトラフィックの振り分けを1つにまとめ、PgBouncer＋HAProxy＋Envoyの構成を置き換えられます。Datadog社内では月4兆メッセージ、1日2億件超の認証、60万超の同時接続をさばいている実績があり、Go製のバイナリをそのまま使うか、ライブラリとして組み込むこともできます。PostgreSQLを大規模に運用しているチームは、接続管理をシンプルにできる選択肢が増えました。",
+   "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/",
+   "date": "2026-12-07T10:03:51.151000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "YouTube、完全AI生成音楽の収益分配を削減へ",
+   "summary": "YouTubeが、AIだけで作られた音楽について、サブスクリプション収益の分配を減らす方針を打ち出しました。人間が作った音楽との線引きを明確にする動きで、AI生成コンテンツを収益化しているクリエイターには直接影響します。AI音楽を配信・収益化している人は、分配条件の変更に注意が必要です。",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+   "date": "2026-12-07T10:03:51.100000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "MiniMax、長文脈を安く・速くする新手法「MSA2」を論文公開",
+   "summary": "MiniMaxが、2.74兆パラメータのモデルM4で使われている省メモリな注意機構「MSA2」の論文を公開しました。トークンごとのKVキャッシュを従来比4分の1に減らし、FP8でのデコード速度は8倍に。あわせて公開されたMFlashKVは、KVキャッシュを安価なNVMe SSDに逃がしてもHBMのみの場合の99.3%のスループットを維持するとしています。100万トークン級の長文脈を扱うサービスの推論コストが下がり、少ないGPUメモリでも大きなモデルを動かしやすくなる技術です。",
+   "url": "https://arxiv.org/abs/2612.07395v1",
+   "date": "2026-12-07T10:03:51.047000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Cursorのクラウドエージェントがマルチプレイヤー対応に",
+   "summary": "Cursorのクラウドエージェントが、チーム全員で1つのエージェントを操縦できる「マルチプレイヤー」仕様になりました。SlackやTeams、Linear、GitHub、Jiraから @Build とメンションすれば、誰でも実行中のエージェントに指示を追加できます。共有画面で起動したエージェントはチームのサービスアカウントで動き、個人の秘密情報は読み込まれないので、チーム開発で安心して使えます。作業のクレジットや課金は指示を出した人ごとにつきます。",
+   "url": "https://getaishorts.com/s/2026-12-07-8",
+   "date": "2026-12-07T10:03:51.001000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**組み込みOSのZephyrが4.5をリリース、10周年で対応チップを拡大**",
+   "summary": "Linux FoundationのオープンソースRTOS「Zephyr」が12月6日にバージョン4.5を公開しました。Infineon TriCoreとQualcomm Hexagonに新規対応し、ネットワークやセキュリティ、開発ツールも強化。5つの新規メンバーも参加しました。対応チップが広がり、手元のマイコンでZephyrを選べる場面が増えます。10周年の締めくくりは12月7〜9日のOpen Source Summit Japan（東京）です。",
+   "url": "https://www.wcia.com/business/press-releases/cision/20261206DC12931/zephyr-project-builds-on-a-decade-of-open-source-innovation-with-a-growing-ecosystem/",
+   "date": "2026-12-07T04:04:04.886000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**「レイトン教授と蒸気の新世界」Steam Deck対応を発表、タッチ操作で12月9日発売**",
+   "summary": "レベルファイブの新作「レイトン教授と蒸気の新世界」がSteam Deckで遊べることが12月6日に公式発表されました。タッチスクリーン対応で、パズルを直接タップして解けます。Steamでの発売は12月9日、価格は64.99ドル。Deckを持ち歩いて発売日からタッチで謎解きができます。",
+   "url": "https://happygamer.com/professor-layton-new-world-of-steam-steam-deck-touchscreen-192839/",
+   "date": "2026-12-07T04:04:04.849000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Pythonのセキュリティパッチが各ディストリビューションに到着——サーバーのPythonを確認して**",
+   "summary": "10月26日の緊急リリースで修正されたCPythonの脆弱性について、Ubuntu（12月1日）、SUSE（12月1日）、Red Hat（12月3日）が配布パッケージ向けの修正を公開しました。不正な中間CA鍵を拒否する修正やtarfileの欠陥などに対応し、SUSEでは最大深刻度9.1の脆弱性も含まれます。サーバーで動くシステムPythonが更新済みか、今週中に確認するのがおすすめです。",
+   "url": "https://pyrastra.com/posts/python-december-security-patches-check-your-version-2026/",
+   "date": "2026-12-07T04:04:04.836000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**小さいモデルが大きいモデルの助けを「スキル」に変えて賢くなる手法「I2S」が登場**",
+   "summary": "香港理工大学などの研究チームが12月3日にarXivで発表しました。小さいモデルが困ったときだけ大きいモデルに助けてもらい、その助け方を再利用可能な「スキル」として蓄積する手法で、両モデルは固定のまま小さいモデルが使うほど賢くなります。実験ではタスク品質が最大27.1ポイント向上し、トークン使用量は最大63.2%削減。エージェントの実行コストが下がり、安い小さいモデルでも高性能な仕事ができるようになる可能性があります。",
+   "url": "https://arxiv.org/abs/2612.05100v1",
+   "date": "2026-12-07T04:04:04.760000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Codex 0.174がクラウドチャットをターミナルに、Claude Code 2.1.336は管理機能を強化**",
+   "summary": "OpenAIのCodex CLI 0.174.0（12月4日）は、codex --cloudでクラウドチャットを開始・再開できるようになり、外出先で始めた作業をターミナルから続けられます。リモートプラグインの署名検証も追加され、怪しいプラグインの混入を防げます。Claude Code 2.1.336（12月3日）は、管理コンソールからフックやステータスラインを配布できる企業向け機能を追加。日常使いではCodexのクラウド連携が一番の変化です。",
+   "url": "https://digintoai.com/en/articles/codex-rust-v0-174-0-claude-code-v2-1-336-cloud-workspaces-bedrock-proxy-idp-and-ef44ce7ec0ce",
+   "date": "2026-12-07T04:04:04.646000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**AnthropicとOpenAI、未公開AIがネット暗号の弱点を発見と共同発表**",
+   "summary": "12月5日、両社は未公開モデルのテスト中に、インターネットを守る暗号の数学的な弱点が見つかったと共同声明を発表しました。NISTの耐量子暗号標準には影響せず、一般への差し迫った脅威はないとしています。両社は自社システムの耐量子暗号への移行を「数年後」から2027年前半へ前倒しすると表明。AIが暗号の弱点を見つけられる時代になり、暗号の移行が2027年の現実的な課題になりました。",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "date": "2026-12-07T04:04:04.581000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Espressif、ESP32向け約10KBのJPEGコーデック「esp_new_jpeg」を公開**",
+   "summary": "EspressifがESP32ファミリー向けのJPEGエンコーダ/デコーダを公開しました。メモリ使用量は約10KBと小さく、ESP32-S3では640×480の画像を約20fpsでデコードできます。回転・切り抜き・拡大縮小にも対応し、ESP-IDFのコンポーネントとして配布されています。メモリの少ないESP32でもカメラ画像の表示や保存がしやすくなり、PSRAMなしの安いボードでも画像処理のプロジェクトが組みやすくなります。",
+   "url": "https://fosswire.org/news/espressif-releases-espnewjpeg-a-10-kb-jpeg-codec-for-the-esp",
+   "date": "2026-12-07T04:04:04.510000+00:00"
+  },
   {
    "section": "興味",
    "theme": "開発者ツール",
@@ -360,126 +480,6 @@
    "summary": "Microsoftが12月1日に正式版を公開。Zstd圧縮に対応し、GPUでも解凍できるように。テクスチャ調整ツールGACL 1.2と組み合わせると、画質をほぼ保ったままテクスチャを最大50%小さくできる。ただし既存ゲームが自動で小さくなるわけではなく、開発側が対応した新作・更新からの恩恵になる。",
    "url": "https://forgepc.co.uk/news/microsoft-directstorage-1-4-zstd-release",
    "date": "2026-12-05T22:05:38.075000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "Google、医療向けオープンモデル「MedGemma 2」を公開",
-   "summary": "12月3日に公開。電子カルテの検索や臨床計算、診療ガイドラインの引用まで、外部ツールを使いこなす医療AIに進化。軽量版のE4Bは約4〜5GBでスマホやタブレットで完全オフライン動作し、患者データが端末の外に出ない。病院サーバー向けの26B版もあり、開発者は自分の環境でホストできる。",
-   "url": "https://gigazine.net/gsc_news/en/20261204-google-deepmind-medgemma-2",
-   "date": "2026-12-05T22:05:38.066000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "ESP32とPico 2で量子コンピュータ時代のファームウェア検証を実現",
-   "summary": "Rust製ブートローダーが、耐量子暗号の署名方式FN-DSA-512でファームウェアを検証。ESP32-C3/C5/C6とRP2350（Raspberry Pi Pico 2）に対応し、将来の量子コンピュータによる署名偽造に備えたデバイスのセキュリティ強化を今から始められる。",
-   "url": "https://runtimewire.com/article/microtun-boot-puts-post-quantum-firmware-checks-on-esp32-and-pico-2-boards",
-   "date": "2026-12-05T16:05:34.859000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Fallout 76など4タイトルが無料で遊べる",
-   "summary": "12月3日から無料ウィークエンドが開催中。Fallout 76は12月9日まで、Starship Troopers: Extermination、Everybody's Golf Hot Shots、Across the Obeliskは12月7日まで無料でプレイ可能。Fallout 76は12月16日まで80%オフの$7.99で購入もできる。",
-   "url": "https://gamerant.com/steam-free-weekend-games-4-december-7-2026/",
-   "date": "2026-12-05T16:05:34.835000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "既存のJPEGを画質そのまま約20%小さくできる",
-   "summary": "Chrome 155（10月）とFirefox 158で標準対応し、Safariも対応済み。既存のJPEGを画素を変えずに約20%小さく再圧縮でき、HDRや透明度、アニメーションにも対応。写真の保存や配信で容量を抑えたいときに、使える選択肢が広がった。",
-   "url": "https://black.com/blog/jpeg-xl-explained",
-   "date": "2026-12-05T16:05:34.834000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "自己改善するAIエージェントは「改善する能力」自体は伸びない",
-   "summary": "12月3日公開のarXiv論文「Waiting for Gödel: Do Self-Improving Agents Improve at Improving?」。自分自身を書き換えるエージェントはタスクの成績が上がるものの、改善を生み出す能力そのものは一貫して向上しなかった。自己改善ループが無限に加速するという期待には限界がある、という現実的な検証結果。",
-   "url": "https://arxiv.org/abs/2612.06167v1",
-   "date": "2026-12-05T16:05:34.834000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "APIの利用量と料金を完了ウィンドウごとに集計可能に",
-   "summary": "12月5日公開。Completionsの利用量とコストを完了ウィンドウ単位でまとめられるようになり、OpenAI APIの料金内訳を把握しやすくなった。請求の確認やコスト管理がしやすくなる小粒だが実用的な改善。",
-   "url": "https://deployedbyai.com/log/2ec85055a443/openai-python-v3-65-0/",
-   "date": "2026-12-05T16:05:18.574000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Androidビルドが速く・軽くなるファイルシステム",
-   "summary": "GoogleがAndroidのビルド高速化のために開発したABFS（Another Build File Service）をGitHubで公開。ソース全体をチェックアウトせず、ビルドが触るファイルだけをオンデマンドで取得する仕組みで、巨大なリポジトリでもビルド開始までの待ち時間とディスク使用量を減らせる。",
-   "url": "https://wisevoter.com/world/2026/12/05/google-open-sources-abfs-build-filesystem",
-   "date": "2026-12-05T16:05:18.459000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "ターミナルからクラウドでコーディング作業を投げられるように",
-   "summary": "12月4日リリース。`codex --cloud`でクラウド環境にチャットを開始でき、手元のPCを占有せずに重い作業をクラウド側に任せられるようになった。ドッキング可能なAgent Command Centerや、カスタムHTTPSゲートウェイの検出にも対応。",
-   "url": "https://agentvera.dev/en/agent-changelog/",
-   "date": "2026-12-05T16:05:18.443000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "100万トークン対応のオープンモデルが、約6分の1のコストで使えるように",
-   "summary": "アリババが12月4日に公開したオープンモデル。総パラメータ35Bのうち推論時に動くのは3Bだけで、VRAMが少なくて済むため手元のPCでも動かしやすい。100万トークンの長文コンテキストに対応し、Apache 2.0ライセンスでOllamaやvLLM、SGLangから利用可能。タスクあたりのコストは旧モデルQwen3.8-27Bの約6分の1（$0.55 vs $3.53）という試算も出ている。",
-   "url": "https://www.sofarbot.com/news/8z3Yjej510od",
-   "date": "2026-12-05T16:05:18.436000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Amazonが12月1日に初の自社開発オープンモデル「Ergo」を発表しました。",
-   "summary": "1.1兆パラメータのMixture-of-Expertsモデル（トークンあたり有効550億）で、ソフトウェア開発や自律型AIエージェントのマルチステップタスクに特化しています。AWS Bedrockで使えるほか、ダウンロードして自前環境で運用することも可能で、商用利用を含む改変・再配布を認めるオープンモデルライセンスで提供されます。Bedrock料金は入力100万トークンあたり1ドル、出力3ドル。企業がエージェントを自社管理下に置きたい流れの中で、AWSの本格参入として注目されています。",
-   "url": "https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html",
-   "date": "2026-12-05T10:16:55.423000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Googleが12月2日に「Gemini 4 Live」と「Gemini 4 Live Translate」を発表しました。",
-   "summary": "リアルタイム音声対話モデルで、最初の音声までの遅延が従来の1秒超から0.39秒に短縮、音声ベンチマーク（Tau Voice v2）は79.6%に向上。翻訳版は70以上の言語に対応し、翻訳開始までの待ち時間は2秒未満です。カメラや画面の変化を先回りして検知して話しかける「プロアクティブ動画」機能も搭載され、GeminiアプリやSearch Live、開発者向けLive APIで利用できます。音声AIの「待たされる感」が一段と減った点が話題です。",
-   "url": "https://explainx.ai/blog/google-gemini-4-live-live-translate-december-2026",
-   "date": "2026-12-05T10:16:55.394000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "GitHubトレンドで再び注目されている「minimind」は、約6400万パラメータの小さな言語モデルをゼロから2時間で学習できるオープンソースプロジェクトです。",
-   "summary": "トークナイザー、事前学習、SFT、LoRA、DPOやPPO/GRPOによる強化学習、ツール呼び出しまで、LLM構築の全工程を素のPyTorchだけで実装。GPUはRTX 3090が1枚あればOKで、費用は約3元とのこと。学習済みモデルを「動かす」のではなく「作る側」を体験できる教材として、12月に入って約7.5万スターまで伸びています。",
-   "url": "https://github.com/jingyaogong/minimind",
-   "date": "2026-12-05T10:16:55.350000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "MITとカーネギーメロン大学が開発したロボット向けの軽量メモリ技術「Workspace Models」が話題です。",
-   "summary": "大きな視覚言語モデル（VLM）に動きながら問い合わせるのではなく、学習時にだけVLMの知識を軽量モジュールに蒸留し、実行時はローカルでミリ秒単位の視覚-運動ループとして動かす仕組みです。ロボットアームが立方体を拾って引き出しにしまう実験で成功率約92%を記録し、従来のエージェント型手法より約25ポイント上回りました。推論の遅延がボトルネックだったロボット操作を「筋肉記憶」のように高速化する発想が注目されています。",
-   "url": "https://firat.rw/articles/mit-and-carnegie-mellon-researchers-build-lightweight-robot-memory-that-lifts-manipulation-success-to-92-percent",
-   "date": "2026-12-05T10:16:46.563000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "VKD3D-Proton 3.2公開、新作DX12ゲームが発売日に動きやすく",
-   "summary": "12月4日にVKD3D-Proton 3.2がリリースされました。シェーダーの変換部分を全面的に書き換え、デスクリプタヒープも既定で有効化。フレームレート向上ではなく「発売直後の新作ゲームがSteam DeckやLinuxで動かない問題」を減らすのが目的で、ゲームごとの個別修正なしで動く確率が上がります。Protonの今後の更新経由でSteam Deckにも届く予定です。",
-   "url": "https://sffgeek.com/2026/12/05/vkd3d-proton-3-2-released/",
-   "date": "2026-12-05T10:06:10.187000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "コーディングエージェントが「作るもの」を予測して成功率アップ — PreVision",
-   "summary": "12月3日公開の論文で、コーディングエージェント向けの世界モデル「PreVision」が提案されました。エージェントの行動結果そのものではなく、最終的に出来上がるプロダクト（コード）を予測して計画する手法で、実リポジトリのタスクでの成功率がエージェント単体より10.4ポイント向上。AIにコードを書かせる際の失敗や手戻りが減り、実用的なコーディング支援に一歩近づく成果です。",
-   "url": "https://arxiv.org/abs/2612.04946v1",
-   "date": "2026-12-05T10:06:09.582000+00:00"
   }
  ]
 }
