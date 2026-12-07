@@ -1,6 +1,94 @@
 {
- "generated_at": "2026-12-06T16:06:07.569000+00:00",
+ "generated_at": "2026-12-06T22:16:22.576000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "OpenUI — モデル生成UIをコンパクトにストリーミングするフレームワーク",
+   "summary": "AIモデルが生成したUIを専用のコンパクトな言語でストリーミングするオープンソースフレームワーク（thesysdev/OpenUI）。JSONと比べてトークン使用量を最大67%削減できるとされ、6日間で約3,000スターを獲得し計18,500スターを超えました。AIコーディングエージェントがUIを吐き出すコストを下げる技術として注目されています。",
+   "url": "https://draftship.dev/topics/ai-assisted-development",
+   "date": "2026-12-06T22:16:22.576000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "量子ランダムアクセスメモリ（QRAM）の世界初実装",
+   "summary": "浙江大学の研究チームが、超伝導量子チップ「Tianmu-2」を使ってQRAMのプロトタイプを世界で初めて物理的に実現し、Nature Physicsに発表しました。4ビット／8ビットのデータ読み出しに成功（精度はそれぞれ80.9%／60.4%）。 量子コンピュータが大量のデータを効率よく扱うための鍵となるメモリ技術で、実用化への大きな一歩として注目されています。",
+   "url": "https://stardrive.org/index.php/sd-science-news/75473-worlds-first-physical-implementation-of-qram-marks-quantum-computing-breakthrough-in-hangzhou",
+   "date": "2026-12-06T22:16:22.557000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Spring AI Agent — Spring BootでAIエージェントを作る実験的フレームワーク",
+   "summary": "SpringチームとJetBrainsが12月3日に公開。型付きグラフと仮想スレッドを使い、Spring Bootアプリ内でAIエージェントを構築できます。JetBrainsのオープンソースエージェントフレームワーク「Koog」の発想を共有しており、2027年5月のSpring AI 3.0への統合が計画されています。Java／Kotlin圏のエージェント開発の標準になりうると話題です。",
+   "url": "https://devnews.app/news/spring-jetbrains-launch-spring-ai-agent",
+   "date": "2026-12-06T22:16:22.555000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Obvious — ソフトウェア開発の「工場」を作るサービス",
+   "summary": "12月1日のProduct Huntで1位（346票）を獲得。チームが基準や計画を決め、AIエージェントが開発とQAを回す「ソフトウェアファクトリー」を構築できるサービスです。すべての変更に録画・テスト結果・リスク評価などの「証拠」が付くため、エージェントの仕事を安心してレビューできる仕組みが評価されています。",
+   "url": "https://makeaieverywhere.com/startups/ph/2026-12-01",
+   "date": "2026-12-06T22:16:22.456000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "1.3BパラメータのRecurloop Transformer、2Bモデルを上回る性能を報告",
+   "summary": "パラメータを増やすのではなく、同じ重みを複数回使い回す「Recurloop Transformer」がarXivに登場しました。1.3BパラメータでQwen3.5-2B-Baseを10タスクの平均で上回り、数学・コーディングのベンチマーク4つすべてで勝利したと報告されています。モデル・学習データ・コードは公開済み。小さいモデルでも賢くなる方向の研究が進めば、手元のPCで動く軽量モデルの性能向上につながります。",
+   "url": "https://arxiv.org/abs/2612.03907",
+   "date": "2026-12-06T22:04:51.045000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Steamウィンターセール2026は12月17日〜1月4日、18日間の大型セールに",
+   "summary": "ValveがSteamworksで確認したところ、Steamウィンターセール2026は12月17日（木）10時（太平洋時間）〜2027年1月4日（月）まで18日間。日本時間では12月18日（金）午前3時スタートです。セール中はSteamアワード2026の投票も実施されます。今年のブラックフライデーはセールではなく割引ハブだったため、年末の本格セールを待っていた人はこの期間が買い時です。",
+   "url": "https://gamingroute.com/steam-winter-sale-2026/",
+   "date": "2026-12-06T22:04:51.034000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "今週のAIモデルまとめ：Qwen4が100万トークン対応で登場、Amazon Ergoもオープンウェイトに",
+   "summary": "AlibabaのQwen4-35B-A3Bはオープンウェイト（Apache 2.0）で、テキスト・画像・動画に対応し、100万トークンのコンテキストを搭載。APIは入力100万トークンあたり0.06ドルと安く、手元の環境でも動かしやすい設計です。Amazon初のオープンウェイトモデルErgo（1.1兆パラメータ）も登場し、GoogleのGemini 4 Liveは0.39秒で音声応答を始めるリアルタイム音声モデルになりました。11月30日〜12月6日だけで19モデルがリリースされ、うち15モデルが重み付きで公開されています。",
+   "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/",
+   "date": "2026-12-06T22:04:51.029000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "Radxa CM-A7：ラズパイCM5のキャリアボードに挿せる8コアモジュール、約85ドルから",
+   "summary": "RadxaがAllwinner A733搭載のコンピュートモジュールCM-A7を発表しました。Raspberry Pi CM5用キャリアボードにそのまま挿せて、2×Cortex-A76＋6×Cortex-A55の8コア、3 TOPSのNPU、最大16GB LPDDR5、Wi-Fi 6／Bluetooth 5.4を搭載。手持ちのCM5用ボードを流用しながら、エッジAIやロボット用途に使えます。AliExpressで6GB RAM／16GB eMMC版が85.19ドルで販売中。2036年までの供給予定です。",
+   "url": "https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/",
+   "date": "2026-12-06T22:04:51.017000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Cursorが今日から「Grok Build」に改名、@Cursorは@Buildへ",
+   "summary": "11月30日の発表のとおり、CursorはGrok Buildデスクトップアプリに改名されました。エディタやセッション、料金プランはそのまま使えます。エージェントを管理するAgents Windowは作り直され、3倍高速になったとのこと。SlackやGitHub、Linear、Jiraで使っていた@Cursorのメンションは、今日12月7日から@Buildに切り替わるので、テンプレートや自動化を使っている人は見直しを。",
+   "url": "https://grokmag.com/news/cursor-is-now-grok-build/",
+   "date": "2026-12-06T22:04:51.007000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Kubernetes 1.38のRCを検証したら、予告されていた破壊的変更が入っていなかった",
+   "summary": "12月3日に出たKubernetes 1.38の最初のリリース候補（rc.0）をソースから検証したところ、事前発表で「1.38で廃止」とされていたkubeletのcgroupDriverフォールバック削除は、実はまだ入っていませんでした。最終版は12月16日予定です。アップグレード計画を立てる際は、発表内容をうのみにせずRCの実物を確認するのが安全、という注意喚起の記事です。",
+   "url": "https://nitrix-reloaded.com/2026/12/05/kubernetes-1-38-cgroup-driver-fallback-release-candidate-node-check/",
+   "date": "2026-12-06T22:04:50.954000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "Intel、エッジ向け意味的画像圧縮ツールボックスを初公開",
+   "summary": "IntelがOpen Edge Platformで「Semantic Compression Toolbox with Adaptive Rate」v2026.3.0を12月7日に初公開しました。画像を意味のある物体と背景に分けて、それぞれに最適なコーデック（AVIFなど）で圧縮し、通信量の予算に合わせて自動で画質とサイズを調整します。帯域の細いエッジデバイスでも画像を送りやすくなる仕組みです。",
+   "url": "https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/star/release-notes.html",
+   "date": "2026-12-06T22:04:50.890000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "OSS",
@@ -392,94 +480,6 @@
    "summary": "12月3日公開の論文で、コーディングエージェント向けの世界モデル「PreVision」が提案されました。エージェントの行動結果そのものではなく、最終的に出来上がるプロダクト（コード）を予測して計画する手法で、実リポジトリのタスクでの成功率がエージェント単体より10.4ポイント向上。AIにコードを書かせる際の失敗や手戻りが減り、実用的なコーディング支援に一歩近づく成果です。",
    "url": "https://arxiv.org/abs/2612.04946v1",
    "date": "2026-12-05T10:06:09.582000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "9.90ドルの小型モジュール「SPI2HDMI」、マイコンからHDMI出力が可能に",
-   "summary": "SipeedのSPI2HDMIは、FPGAとフレームバッファを内蔵した約9.90ドルのモジュールです。マイコン側は従来の小型LCDと同じSPIコマンドを送るだけでHDMIディスプレイに表示でき、CH32V003（RAM 2KB）やESP32-S3、8ピン8051でも動作確認済み。640×480出力に対応しています。安価なマイコンでもテレビやモニターに画面を出せるようになり、レトロゲームや計測器の表示など作れるものの幅が広がります。",
-   "url": "https://pinoutfeed.com/article/sipeed-spi2hdmi-fpga-module-spi-microcontroller-hdmi-december-2026",
-   "date": "2026-12-05T10:06:08.875000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」を公開",
-   "summary": "12月1日、Amazonがコーディング・エージェント向けのオープンウェイトモデルErgoを公開しました。総パラメータ1.1兆（1トークンあたり55Bが有効）、コンテキスト100万トークンで、重みはHugging Faceからダウンロードでき、自分のハードウェアでもBedrockでも動かせます。商用利用やファインチューニングも可能で、手元で動かせる高性能モデルの選択肢が広がりました。ライセンスはApache/MITではなく独自のオープンウェイトライセンスなので、利用条件の確認は必要です。",
-   "url": "https://www.thecodew.com/2026/12/open-source-watch-december-3.html",
-   "date": "2026-12-05T10:06:08.297000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Claude Code・Codex・OpenCode・Gemini CLIが12月初めにそろって更新",
-   "summary": "12月1〜3日に主要なコーディングCLIが一斉に新バージョンを出しました。Claude Code v2.1.335ではターミナルから `claude mcp add --web` でリモートMCPサーバーを登録できるようになり、外部ツールとの連携設定がコマンド一発で済みます。Codex 0.173.0はMCP接続の共有が既定になり、セットアップの手間が減りました。日々の開発フローが少しずつ楽になる更新です。",
-   "url": "https://digintoai.com/en/articles/four-ai-coding-clis-ship-early-december-updates-claude-code-v2-1-335-opencode-v2-c75f24001d99",
-   "date": "2026-12-05T10:06:07.553000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "オープンウェイトモデルが今週まとめて登場 — MiniMax M4、Qwen4など",
-   "summary": "12月3日にMiniMaxの旗艦モデルM4がAPIで公開されました。100万トークンのコンテキストに対応し、料金は入力100万トークンあたり0.80ドル、出力3.10ドル。重みも数週間以内に公開予定です。12月4日にはAlibabaのQwen4-35B-A3Bも登場し、量子化すればGPU 1枚で動きます。オープンな高性能モデルを、手元でもAPIでも安く使える選択肢が一気に増えました。",
-   "url": "https://thedailytoken.news/brief",
-   "date": "2026-12-05T10:06:06.818000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Steam FrameにSteamOS 0.5が全ユーザーへ——画面がくっきり、WebXRも正式対応",
-   "summary": "Valveが12月1日、Steam Frame向けSteamOS 0.5を全ユーザーに公開。画面のシャープネス調整が追加され既定でオン、PCからのVRストリーミングはSteamVR 2.19と合わせて既定の解像度が1152→1280に上がり、文字や色がくっきり。WebXRがChromium 157以上で正式対応し、ブラウザから直接VRコンテンツが開けるように。クロマキーで部屋の様子をVR内に映す機能や、複視向けのプリズム補正も追加。Steam Frameは256GB 1,059ドル／1TB 1,299ドル。",
-   "url": "https://gamecodestoday.com/steamos-0-5-steam-frame",
-   "date": "2026-12-05T04:07:21.748000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "LLMの推論、検証の予算を「間違いやすい主張」に集中させるとトークン14%削減——論文CAIR",
-   "summary": "推論時に検証の計算資源をどこに使うかを最適化する手法「CAIR」がarXivに登場（12月3日）。草稿を主張のグラフとして捉え、「間違っている確率」と「下流への影響」が大きい主張から検証することで、追加学習なしにQwen2.5-14Bで4つの推論ベンチマーク平均76.4%を達成し、トークン生成量は14%削減。同じ精度をより少ないトークンで出せるため、推論APIのコストと待ち時間が下がる方向の研究です。",
-   "url": "https://arxiv.org/abs/2612.05356v1",
-   "date": "2026-12-05T04:07:21.140000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "M5Stack CoreP4X登場——ESP32-P4搭載のIoTコントローラが59ドル、タッチ画面＋有線LAN付き",
-   "summary": "M5StackがESP32-P4X搭載のIoTコントローラ「CoreP4X」を発売。デュアルコアRISC-V 400MHz、32MB PSRAM、16MBフラッシュ、2.64インチ・480×480タッチ画面、有線LAN、1Wスピーカーを備えて59ドル。従来のCoreS3と比べCPUが速くPSRAMは4倍、画面も大きく高解像度に。ESP-IDFやArduino IDE、UIFlow2で開発でき、Wi-Fi 6は拡張モジュールで追加可能。タッチ付きの制御パネルやIoT端末の試作が1台で完結します。",
-   "url": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/",
-   "date": "2026-12-05T04:07:20.592000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "Webの圧縮、結論は「静的なものはBrotli、動的なものはzstd」——Cloudflare無料プランもzstdが既定に",
-   "summary": "gzip・Brotli・zstdのHTTP圧縮を実測比較したガイドが公開。静的ファイルはBrotli品質11が最も小さくgzipより11〜26%削減。動的レスポンスはzstdが速く、レベル12でgzipより9〜11%小さく、解凍も最速。ブラウザのzstd対応率は86.45%で、Cloudflareの無料プランではzstd圧縮が既定に。自分のサイトやAPIの転送量を減らしたいなら、まずzstd対応を確認するのが手軽です。",
-   "url": "https://techloghub.com/blog/gzip-vs-brotli-vs-zstd",
-   "date": "2026-12-05T04:07:20.044000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Home Assistant 2026.12公開——ブラインド操作が直感的に、音声も賢く",
-   "summary": "オープンソースのスマートホーム基盤Home Assistantが12月2日に2026.12を公開（今年最後のリリース）。ブラインドやガレージの操作画面が実際の見た目を描いたものになり、ドラッグで直感的に操作可能に。物理ボタンはダブル・トリプルプレスや長押しをブランドを問わず共通のトリガーで扱え、カメラ再生も統一。太陽光＋蓄電池の家では、バッテリーの電力の流れが推測ではなく実測で表示されるように。音声アシスタントはウェイクワードをローカルで二重チェックする次世代版をLabsで試せます。",
-   "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612",
-   "date": "2026-12-05T04:07:19.334000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "Astralの型チェッカーty、1.0に続き12月3日に1.1.0へ——mypy・Pyrightとの比較も",
-   "summary": "12月1日に正式版となったAstralのPython型チェッカー「ty」は、早くも12月3日に1.1.0がPyPIに登場。Rust製で、OpenAIでの移行では中央値24倍の高速化とピークメモリ73%削減を記録。Pydantic・Django・pytest・attrsへの対応が組み込みで、プラグイン設定なしで使えます。mypyはプラグインの豊富さ、PyrightはVS Code連携が強みで、新規プロジェクトや大きなモノレポではtyの速さが光ります。uvx ty checkでインストールなしに試せます。",
-   "url": "http://dev.to/hassann/ty-vs-mypy-vs-pyright-which-python-type-checker-should-you-use-1c40",
-   "date": "2026-12-05T04:07:18.543000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "12月1日時点の最強コーディングエージェントはGitHub Copilot Fusion——Terminal-Bench 4.1で71.2%",
-   "summary": "12月1日時点のTerminal-Bench 4.1で、GitHub CopilotのCopilot Fusion（最大設定）が71.2%で首位。Claude Code（Opus 5.5）が65.8%で2位、Codex（GPT-6.2 Astra）が62.1%。ただしコスパではCodex＋GPT-6.2 Solが61.5%を約300ドルの実行コストで達成し、Copilotの約2,000ドル・Claude Codeの約4,700ドルと比べて圧倒的に安い。日常のチケット修正ならCodex、精度重視ならCopilot Fusionという使い分けが見えてきます。",
-   "url": "https://ai.vi.ki/best-ai-coding-agent-as-of-dec-1-2026",
-   "date": "2026-12-05T04:07:17.963000+00:00"
   }
  ]
 }
