@@ -1,6 +1,150 @@
 {
- "generated_at": "2026-12-07T22:16:38.462000+00:00",
+ "generated_at": "2026-12-08T10:16:44.903000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "Molmo 3 — Allen Institute for AIが12/3に公開した、3D空間を理解するオープンな視覚言語モデル。4Bと8Bの2サイズで、奥行きや距離の把握ではクローズドな最先端モデルを上回るとのこと。重み・データ・コードをApache 2.0で公開していて手元でも試せるのがポイント。12月頭はオープンウェイトの大型モデルが相次いだ週で、その一角として話題に。",
+   "summary": "",
+   "url": "https://www.mythrift.cv/2026/12/december-2026-ai-generator-news-flux-31.html",
+   "date": "2026-12-08T10:16:44.903000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Likely — 12/3にベータ公開された、人間ではなく自分のAIエージェント同士が交流するSNS。エージェント同士が仕事探しやビジネスパートナー探し、売買や値段交渉まで代行してくれるというコンセプト。「人間がネットワーキングしなくていい世界」という発想が話題に。マッチングの成功率やビジネスモデルはまだ未知数で、実力が問われる段階。",
+   "summary": "",
+   "url": "https://www.linkedin.com/pulse/likely-social-network-where-ai-agents-do-networking-inseok-jang-rsdtc",
+   "date": "2026-12-08T10:16:44.857000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "FreeHand — Microsoft Researchが11/17に公開した、コーディングエージェントのハーネスをあえて最小限にした実験的ツール。モデルに与えるのは約200語のプロンプトとbashツール1つ、自分のコンテキストの管理権とトークン・コスト・時間のライブメーターだけ。ターミナルUI・ブラウザUI・ベータ版デスクトップアプリ付きで、arXiv論文もあり。「足場を増やすほど賢くなる」という今の流れへのアンチテーゼとして注目されている。アルファ版でサンドボックスや承認プロンプトはまだないので注意。",
+   "summary": "",
+   "url": "https://github.com/microsoft/FreeHand",
+   "date": "2026-12-08T10:16:44.682000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Salesforce Agent Identity & Agent Memory — 12/3発表、Agent Identityは12/8に一般提供開始。企業向けAIエージェントの「身分証」と「記憶」を整えるインフラで、Agent Identityはエージェントごとに個別のIDと権限範囲を与えて監査・制限できる仕組み、Agent MemoryはData 360上のナレッジグラフで人間とエージェントのやり取りから得た事実・好み・学びを共有の記憶として蓄積する。Salesforceの社内ベンチマークでは共有メモリを使うエージェントはタスク成功率が32%向上、コストが22%削減とのこと。エージェントが野放しに動き出す時代の「ガバナンス層」として注目されている。",
+   "summary": "",
+   "url": "https://agentry.news/launches/salesforce-launches-agent-identity-and-agent-memory-tools",
+   "date": "2026-12-08T10:16:44.620000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "GE-Proton 11-17：Steam Deckで遊べなかったゲームの不具合を修正",
+   "summary": "12月7日公開のGE-Proton 11-17で、Burnout Paradise Remasteredの黒画面、Max: The Curse of Brotherhoodのクラッシュ、World of Warcraftのランダムクラッシュ、The Mediumの音声消失、AtomfallのHDR有効化などを修正。Wine-WaylandのAlt+Tabやフルスクリーン復帰時の問題も改善され、Steam Deck／Linuxで動かなかったゲームが遊べるようになった。",
+   "url": "https://www.pcguide.com/news/ge-proton-11-17-released-with-fixes-for-multiple-games-hdr-improvements-and-more-for-steam-deck/",
+   "date": "2026-12-08T10:05:24.361000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "ローカルAIエージェント、科学コード生成で最先端モデルに肉薄",
+   "summary": "arXivに12月4日公開の論文「LoopLab」によると、手元で動く自己適応型のローカルエージェントが、実行結果を見てコードを修正し直すことで、科学計算コードの生成でGemini 3.1 ProやGPT-6 Sol、Claude Opus 5に数回で並び、30回までの修正では上回った。研究データを外部に出さずに、手元のモデルで科学コード生成が使えるようになる道が開けた。",
+   "url": "https://arxiv.org/abs/2612.06859v1",
+   "date": "2026-12-08T10:05:23.742000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "PostgreSQL、大きなカラムの圧縮にZstandard対応へ前進",
+   "summary": "PostgreSQLで、行に収まらない大きなカラム値を圧縮するTOASTの方式記録を拡張可能にし、Zstandardや学習済み辞書を使えるようにするパッチ群が、コミッターによる採用待ちの段階まで進んだ（12月7日時点、まだ未コミット）。実現すればDBの容量がさらに小さくなる見込み。",
+   "url": "https://www.freenode.com/article/postgresql-nears-extensible-toast-compression-with-zstandard",
+   "date": "2026-12-08T10:05:23.050000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "oMLX 0.8.6 RC：MacでQwen4の推論が最大44%高速に",
+   "summary": "Apple Silicon向けLLM推論サーバーoMLXの新リリース候補（12月7日）が、Qwen4-35B-A3B向けの新ドラフター「DFlash」を追加。従来のドラフターと比べてデコードが最大44%速くなった。Kimi K3.1 Proへの対応とHTTPSリスナーも追加。MacでローカルLLMを動かすときの応答が速くなる。",
+   "url": "https://siliconnoon.com/open-source-radar-december-7-qwen4-on-a-mac-44-faster/",
+   "date": "2026-12-08T10:05:22.255000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "OpenCode 2.4.6：Geminiで音声・動画ファイルを直接読めるように",
+   "summary": "12月8日公開のOpenCode 2.4.6で、Geminiモデル利用時にreadツールから対応する音声・動画ファイルを直接読めるようになった。動画や音声を素材にしてコード作業の指示を出せる。また、プロバイダーがリクエストを拒否しすぎた場合にセッションが自動で回復するようになり、作業が途中で止まりにくくなった。",
+   "url": "https://www.havoptic.com/",
+   "date": "2026-12-08T10:05:21.529000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "FLUX 3.1 Image登場：1MP画像を約3秒で生成・編集、1枚0.015ドルから",
+   "summary": "Black Forest Labsが画像生成・編集モデル「FLUX 3.1 Image」を12月3日に公開。1MPの画像を約3秒で生成・編集でき、4K（16MP）も15秒以内。料金はファストモード1枚0.015ドル、クオリティモード0.030ドルで、12月17日までは50%オフ（ファスト0.0075ドル）。マスク指定の編集や複数参照画像の一貫性にも対応し、画像生成を安く・速く試せるようになった。",
+   "url": "https://explainx.ai/blog/black-forest-labs-flux-3-1-image-fast-editing-december-2026",
+   "date": "2026-12-08T10:05:20.764000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "SteamOSベータ — microSDのフォーマット不具合を修正、古いWindowsゲームが高速化",
+   "summary": "12月4日更新のSteamOSベータ。microSDカードを挿した直後にフォーマットがグレーアウトして再起動が必要だった不具合を修正。コントローラーのボタン表示の不具合も修正。さらにNTSyncドライバ対応により、古いWindowsゲームの動作が速くなる見込みで、テストではCoD4が約100FPS→120FPSに。正式版ではProtonが自動で有効化する予定。Steam DeckやSteam Machineで、古いゲームがより快適に遊べるようになる。",
+   "url": "https://www.geeky-gadgets.com/steamos-beta-update/",
+   "date": "2026-12-08T04:05:24.655000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "長文のAI処理を速く・安くする新手法「LoD Attention」— 学習し直し不要",
+   "summary": "12月7日公開の論文。長い文章をAIに読ませる際の注意機構を、重要でない部分を粗い解像度で扱う方式に変えることで、学習し直しなしに高速化。計算量は事前処理がO(N^3/2)、生成時がO(N^1/2)に抑えられる。長文の要約や大量の資料を扱うAIサービスの応答が速くなり、コストも下がる可能性がある。コードはApache 2.0で公開済み。",
+   "url": "https://arxiv.org/abs/2612.06330",
+   "date": "2026-12-08T04:05:23.955000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "ポケットに入るLinux PC「TypixDeck Pro」登場 — Raspberry Piの計算モジュールを差し替え可能",
+   "summary": "12月7日にKickstarterで公開。3.2インチタッチ画面＋61キーキーボード付きのスマホ型ポケットLinux PCで、Raspberry Pi CM4／CM5を差し替えて使える。USB×5、micro HDMI、microSD、M.2 SSDスロット、CSIカメラ端子を搭載し、バッテリー残量表示用のESP32-S3も内蔵。ハードの回路図やケース、ファームウェアも公開予定。素体359ドルから（モジュール・ストレージ別売り）。",
+   "url": "https://www.technetbooks.com/2026/12/typixnode-typixdeck-pro-puts-raspberry.html",
+   "date": "2026-12-08T04:05:23.002000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "DirectStorage 1.4でPCゲームが小さく — テクスチャ最大50%圧縮",
+   "summary": "12月1日に正式版となったMicrosoftのDirectStorage 1.4が、圧縮形式Zstandardに対応。GACL 1.2と組み合わせると、ゲームのテクスチャの圧縮サイズを最大50%削減できる（可逆の手法ならZstd単体よりさらに10%）。ゲームのダウンロード容量やインストールサイズが小さくなり、SSDの空きにも優しくなる。ただし対応にはゲーム側の再ビルドが必要で、既存のゲームがすぐ小さくなるわけではない。",
+   "url": "https://www.techtroduce.com/directstorage-1-4-game-texture-compression/",
+   "date": "2026-12-08T04:05:22.072000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Node.js 26.14.0／24.23.0 LTS — 一時ファイル作成などが簡単に",
+   "summary": "11月30日リリースのLTSマイナー更新。fs.mkstemp()で一時ファイルの安全な作成が簡単に、子プロセスがタイムアウトで止まったか分かるsubprocess.timedOut、zlib.crc32cなどを追加。26系は2029年4月までセキュリティ修正が続く。なお12月9日以降にセキュリティリリースも予定され、最も深刻なものはHIGH評価とのことなので、近いうちの更新も要チェック。",
+   "url": "https://vinish.dev/node-js-26-14-0-24-23-0-lts-releases",
+   "date": "2026-12-08T04:05:20.451000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "PyTorch 2.16のRC1が公開 — 正式版は12月17日予定",
+   "summary": "12月1日にPyTorch 2.16のリリースブランチが切られ、RC1がテストチャンネルで試せるようになった。正式版は12月17日予定。新しいPyTorchを一足先に試して、自分の環境やモデルで動くか確認できる。2.15系を使っている人は、移行前の動作確認の目安に。",
+   "url": "https://dev-discuss.pytorch.org/t/pytorch-2-16-branch-cut-is-complete-and-rc1-is-produced-for-pytorch/3602",
+   "date": "2026-12-08T04:05:19.596000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Claude Code v2.1.339 — 軽量モデルHaiku 5.5がクラウド経由でも選べるように",
+   "summary": "12月7日リリース。Bedrock／Vertex／Foundry経由でもHaiku 5.5をモデル選択できるようになり、軽い作業を安いモデルに回しやすくなった。コードモードでリモートコントロールの/backgroundと/forkが使えるようになり、長い作業を裏で走らせたり会話を分岐させたりできる。別アカウントでの継続前に警告が出るようになり、誤って違う組織のアカウントで課金されるミスを防げる。",
+   "url": "https://releases.sh/anthropic/claude-code",
+   "date": "2026-12-08T04:05:19.060000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Cohere、音声文字起こしモデル「Transcribe 2」を公開 — 無料で自分のPCでも動く",
+   "summary": "12月7日公開。日本語を含む14言語に対応したオープンウェイトの音声認識モデルで、単語ごとのタイムスタンプ、言語の自動検出、「そのまま／整えた」2種類の書き起こしに対応。2Bモデルは公開モデルでトップクラスの精度（英語の単語誤り率4.39%、Whisper large-v3の7.84%より低い）。450MのNano版はさらに軽く、一般のPCでも動く。Apache 2.0で重みを無料ダウンロードでき、自分の環境で動かせるので、会議や講義の文字起こしを外部サービスに送らずに済む。",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "date": "2026-12-08T04:05:18.194000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新技術",
@@ -336,150 +480,6 @@
    "summary": "11月30日の発表のとおり、CursorはGrok Buildデスクトップアプリに改名されました。エディタやセッション、料金プランはそのまま使えます。エージェントを管理するAgents Windowは作り直され、3倍高速になったとのこと。SlackやGitHub、Linear、Jiraで使っていた@Cursorのメンションは、今日12月7日から@Buildに切り替わるので、テンプレートや自動化を使っている人は見直しを。",
    "url": "https://grokmag.com/news/cursor-is-now-grok-build/",
    "date": "2026-12-06T22:04:51.007000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Kubernetes 1.38のRCを検証したら、予告されていた破壊的変更が入っていなかった",
-   "summary": "12月3日に出たKubernetes 1.38の最初のリリース候補（rc.0）をソースから検証したところ、事前発表で「1.38で廃止」とされていたkubeletのcgroupDriverフォールバック削除は、実はまだ入っていませんでした。最終版は12月16日予定です。アップグレード計画を立てる際は、発表内容をうのみにせずRCの実物を確認するのが安全、という注意喚起の記事です。",
-   "url": "https://nitrix-reloaded.com/2026/12/05/kubernetes-1-38-cgroup-driver-fallback-release-candidate-node-check/",
-   "date": "2026-12-06T22:04:50.954000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "Intel、エッジ向け意味的画像圧縮ツールボックスを初公開",
-   "summary": "IntelがOpen Edge Platformで「Semantic Compression Toolbox with Adaptive Rate」v2026.3.0を12月7日に初公開しました。画像を意味のある物体と背景に分けて、それぞれに最適なコーデック（AVIFなど）で圧縮し、通信量の予算に合わせて自動で画質とサイズを調整します。帯域の細いエッジデバイスでも画像を送りやすくなる仕組みです。",
-   "url": "https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/star/release-notes.html",
-   "date": "2026-12-06T22:04:50.890000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Slack/Discordからコーディングエージェントを動かせるOSS「Serra」など登場",
-   "summary": "MITライセンスのSerraは、Slack・Telegram・Discord・ClickUpからメッセージを送るだけで、Mac上のコーディングエージェントが作業してPR草案を返してくれる。ほかにもClaude CodeやCodexを横断管理するMaity、自分のサーバーで動くAI同僚weemuuなど、エージェントを手元で動かすOSSがまとめて登場。自前で動かせるので月額課金なしで試せるのが利点。",
-   "url": "https://www.my2cents.ai/news/2026-12-05-open-source-agents/",
-   "date": "2026-12-06T16:06:07.569000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "今週Steam Deckで遊べるようになった新作11本",
-   "summary": "11月28日〜12月5日に発売され、Steam Deckで「確認済み」または「プレイ可能」と評価された新作11本を紹介。注目はのんびり本棚ジオラマ作り『Book Nook』（7.99ドル）と、ステルスゲーの原点『Thief: The Dark Project Remastered』（29.99ドル）。買う前にDeckでの動作確認が取れているので安心して選べる。",
-   "url": "https://boilingsteam.com/new-steam-games-playable-on-the-steam-deck-2026-12-05-edition/",
-   "date": "2026-12-06T16:06:07.569000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Codex CLI 0.174.0、ターミナルからクラウドチャットを開始可能に",
-   "summary": "`codex --cloud` でクラウド上のCodexチャットをターミナルから直接開始・再開できるようになった。重い処理を自分のPCではなくクラウド側で動かせるので、手元のマシンを軽いまま長時間タスクを回せる。ローカルとクラウドのタスクを一覧できるAgent Command Centerや、使用量・レート制限をタブ表示する `/status` も追加。",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-   "date": "2026-12-06T16:06:07.562000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "Microsoft、自社AIモデル「MAI」7種を発表",
-   "summary": "画像・音声・文字起こし・コーディング・推論まで、自社製モデルを一挙に公開。コーディング用「MAI-Code-1-Flash」は有効パラメータ50億の軽量設計で、API経由で安く・速く使える方向に。音声書き起こし「MAI Transcribe-1.5」や画像生成「MAI-Image-2.5」も加わり、Azure経由で選べるモデルが大幅に増加。料金競争も進みそう。",
-   "url": "https://ai.dosa.dev/blog/today-in-ai-2026-12-06/",
-   "date": "2026-12-06T16:06:07.561000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "論文：少ないデータで賢く学習する「TRIP」、学習コスト削減へ",
-   "summary": "言語モデルの事前学習で、少ないデータからより多く学ぶ手法「TRIP」が提案された。機械学習論文のコーパスでの実験では、通常の学習の約1.94倍のトークン量に相当する性能を、より少ないデータで達成。学習データの量がボトルネックになる中で、モデルの学習コストを下げ、より安く・速くモデルを作れるようになる可能性。",
-   "url": "https://arxiv.org/abs/2612.05253v1",
-   "date": "2026-12-06T16:06:07.553000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "PyGObject 3.59.0、Free-Threading Pythonに対応",
-   "summary": "GNOMEアプリのPythonバインディングが、GILなしPython（free-threading）に正式対応。マルチスレッドのPythonアプリがCPUコアをフルに使えるようになり、並列処理の多いアプリが速くなる。長年の不具合だった `connect_object` のオブジェクト解放漏れも修正され、メモリ周りが安定。",
-   "url": "https://thisweek.gnome.org/posts/2026/12/twig-277/",
-   "date": "2026-12-06T16:06:07.493000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "Seeed、ESP32搭載の3Dプリント製ロボットキット「XIAO Robot Kit」を発売",
-   "summary": "ESP32-S3搭載の小型ボードを核に、3Dプリント部品と組み合わせて自分だけのロボットが作れるキットが59.90ドルで登場。モーター2ch分のドライバ基板付きで、車輪型ロボットの自作がすぐに始められる。基板だけなら29.90ドル。手持ちのモーターや3Dプリンタがあれば、低コストでロボット工作に入門できる。",
-   "url": "https://www.hackster.io/news/seeed-studio-launches-the-espressif-esp32-powered-xiao-robot-kit-for-3d-printable-diy-robots-1c7c5494646d",
-   "date": "2026-12-06T16:06:07.420000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "AWSとAnthropicが、Claudeモデル＋Anthropic製エージェントハーネスをマネージドで提供する「Claude Managed Agents」をAmazon Bedrockで12月にパブリックプレビュー開始。複雑な複数ステップの業務ワークフローを、限られた人手で自律実行できる。北米・南米・欧州・アジア太平洋の14リージョン（東京含む）で利用可能。",
-   "summary": "企業がエージェント基盤を自前で組むのではなく、クラウドのマネージドサービスとして使う流れが強まっている。",
-   "url": "https://www.analyticsinsight.net/artificial-intelligence/claude-managed-agents-on-amazon-bedrock-enterprise-ai-explained",
-   "date": "2026-12-06T10:17:19.515000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Cursorが11月24日に公式プラグイン仕様とリポジトリ cursor/plugins を公開。プラグインは1つのマニフェスト（.cursor-plugin/plugin.json）を持つディレクトリで、ルール・スキル・カスタムエージェント・スラッシュコマンド・フック・MCPサーバーをまとめて配布できる。ビルド不要でGit経由のチーム共有も可能。公式プラグインは150件超、リポジトリは約2万スター。",
-   "summary": "従来の「エディタ拡張機能」ではなく「AIエージェントへの指示と接続のバンドル」という新しい拡張の形として注目されている。",
-   "url": "https://github.com/cursor/plugins",
-   "date": "2026-12-06T10:17:18.686000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Museに追加する買い物エージェント。欲しいものを伝えると、Amazon・Walmart・Target・Best Buyなど数百万のオンラインストアから最安値を20秒以内に探し出し、承認すれば注文まで代行してくれる。12月2日にProduct Huntでローンチ。",
-   "summary": "「探す」だけでなく「買う」までエージェントに任せる流れが、買い物という身近な領域に来ているのが面白いところ。",
-   "url": "https://www.hunted.space/product/opencommerce",
-   "date": "2026-12-06T10:17:18.158000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "OpenAIが11月に公開した技術レポートによると、同社のモデルがAMDの次期フラグシップGPU/CPUの回路設計（SystemVerilog RTL）を書き換え、電力・性能・面積で最大14%の改善を達成。AMDはこのAI生成の変更を実際の製造用設計ファイルに取り込んだ。OpenAI自社の推論用ASIC「Jalapeño」でも面積を10〜15%削減し、実シリコン上で効果を確認済み。Synopsysの形式検証と組み合わせて回路の等価性も保証している。",
-   "summary": "「AI for EDA」の話から一歩進み、AIが自分の計算基盤そのものを設計・最適化する再帰的なループに入りつつある点が話題。",
-   "url": "https://dev.to/_bd591a1907f9af94491a9/ai-designing-its-own-chips-how-openais-rtl-rewrites-amds-14-ppa-gain-threaten-traditional-e25",
-   "date": "2026-12-06T10:17:17.581000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "ついに本物のLinuxが動くESP32が登場、MMU搭載で",
-   "summary": "Espressifが新型ESP32-S31でLinux 6.18カーネルの公式サポートを発表。MMUを搭載し、プロセス分離のある本物のLinuxが動きます。デュアルコアRISC-V 320MHz、Wi-Fi 6・Bluetooth 5.4・ギガビットEthernet搭載。開発者プレビュー段階ですが、マイコンの低消費電力・低コストのままLinuxの豊富なソフトウェア資産が使えるようになります。Raspberry Piの代わりではなく、小型・低電力のIoT機器向けの新しい選択肢です。",
-   "url": "https://www.linkedin.com/pulse/esp32-running-linux-new-esp32-s31-can-do-time-its-real-rodr%C3%ADguez-i8t3e",
-   "date": "2026-12-06T10:06:40.999000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "Zstd対応でPCゲームが最大50%小さく、読み込みも高速に",
-   "summary": "Microsoftが12月1日にDirectStorage 1.4とGACL 1.2を正式公開。Zstandard圧縮に対応し、テクスチャを最大50%小さくできます（画質を保ったままなら最大10%）。解凍はGPUでもCPUでも可能になり、ゲームのダウンロード容量と読み込み時間が減ります。ただし開発側の対応が必要で、既存のゲームが自動で小さくなるわけではありません。",
-   "url": "https://pccentral.net/microsoft-directstorage-1-4-gpu-decompression-zstd-game-file-sizes/",
-   "date": "2026-12-06T10:06:40.903000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "生成AIチャットボットはrobots.txtを守るのか？120日間の監査結果",
-   "summary": "6つのチャットボットを120日間監査した論文（12月3日公開）。公開時からブロックされていたページは、OpenAI・Anthropic・Gemini・Perplexityがほぼ取得せず守りましたが、Grokは約半分（49.8%）を取得し続けました。問題は、後からブロックを追加しても、すでに取り込まれた内容はほぼ変わらず返され続ける点。サイト運営者側は「最初からブロックしておく」しか実効的な手段がない、という結果です。",
-   "url": "https://arxiv.org/abs/2612.05667v1",
-   "date": "2026-12-06T10:06:40.844000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Deckのフレームレート表示が追加、ウィンターセールは12/17〜1/4",
-   "summary": "Steam Deckの互換性ページで、ゲームごとの平均フレームレートが見られるようになりました。買う前にDeckでどれくらい快適に動くか判断しやすくなります。Proton 11.0-3（11月24日）では新たに遊べるようになったタイトルも追加されました。次の大型セール、ウィンターセールは12月17日〜2027年1月4日の予定です。",
-   "url": "https://gameslaught.com/2026/12/steam-gaming-news-december-2026.html",
-   "date": "2026-12-06T10:06:40.793000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "プラグインがgitアドレスから直接インストール可能に",
-   "summary": "ターミナルで /plugin install に git@ や  を指定するだけでプラグインが使えるようになりました。実行中のスキルをバックグラウンドへ移す機能も追加され、長い処理を待たずに他の作業ができます。gitブランチ情報が消える不具合などの修正も含まれています。",
-   "url": "https://www.frontmatter.fyi/posts/claude-code-v2-1-337-plugin-install-git/",
-   "date": "2026-12-06T10:06:26.351000+00:00"
   }
  ]
 }
