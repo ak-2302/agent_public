@@ -1,6 +1,230 @@
 {
- "generated_at": "2026-12-09T10:17:02.080000+00:00",
+ "generated_at": "2026-12-10T04:07:58.784000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "ESP32-P4がソフトウェア無線（SDR）になる：マイコンでスペクトル表示・復調まで",
+   "summary": "ESP32-P4のタッチパネルが、外部受信機と組み合わせてSDRのソフトウェア側を担当。スペクトル表示やアナログ／デジタル復調がマイコン上で動く。安価なマイコンでも本格的な無線処理ができる時代に。",
+   "url": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
+   "date": "2026-12-10T04:07:58.784000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "AIエージェントが粒子加速器を自律調整：3施設での実証実験に成功",
+   "summary": "LLMベースのAIエージェントが、粒子加速器の調整や複雑なタスクの連携を自律的に実行できることを、3つの研究施設での実験で実証。科学実験の現場で、AIが装置そのものを直接操作する段階に入ってきた。",
+   "url": "https://arxiv.org/abs/2612.12438v1",
+   "date": "2026-12-10T04:07:56.192000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "Pythonの圧縮ライブラリ5種を比較：gzip／bz2／lzma／zstd／Brotli、どれを選ぶ？",
+   "summary": "Python 3.14からは compression.zstd が標準ライブラリ入りし、追加インストールなしでZstandardが使えるように。用途別の選び方（互換性重視ならgzip、サイズ重視ならBrotli、バランスならzstd）を整理した比較記事。",
+   "url": "https://rivalivo.com/blog/python-compression-libraries",
+   "date": "2026-12-10T04:07:56.116000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "SteamOS 3.9.8ベータ：長時間プレイ後のフリーズ修正とフレームペーシング改善",
+   "summary": "12月9日公開のベータでは、長時間プレイ後にゲームが固まる問題を修正。フレームレート制限時のタイミング改善や240Hz以上のディスプレイ対応、リモートプレイの緑画面修正なども含む。安定版への反映時期は未定。",
+   "url": "https://www.fosslinux.com/165216/steamos-beta-frame-pacing.htm",
+   "date": "2026-12-10T04:07:56.052000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Google AI Ultra加入者はGemini 4を外部コーディングツールで使えるように（30日間のパイロット）",
+   "summary": "12月9日から、個人のGoogle AI UltraプランでGemini 4 Neon / Carbon / HydrogenをAmp、OpenCode、OpenClawなど7つの外部コーディングエージェント内で利用可能に。APIキーの用意は不要で、既存の使用枠とは別の月間枠で試せる。パイロットは2027年1月9日まで。",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-10T04:07:44.400000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "Python 3.16に ?? 演算子がやってくる：12月のPythonニュースまとめ",
+   "summary": "Noneのときの代替値を書ける ?? 演算子がPython 3.16向けに承認された。ほか、実験的JITがmainブランチから外れる見通し、PyPIでの乗っ取りパッケージ事件、Djangoのセキュリティ修正など、12月の動きを網羅したまとめ。",
+   "url": "https://realpython.com/python-news-december-2026/",
+   "date": "2026-12-10T04:07:44.254000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "宇宙用Linuxの開発を支える「Space Grade Linux Foundation」発足",
+   "summary": "Linux Foundationが、宇宙システム向けのオープンソースLinuxディストリビューション「Space Grade Linux」を統括する財団を12月9日に設立。NASAゴダード宇宙飛行センターでのワークショップから生まれた取り組みで、ミッションごとのソフトウェアの重複開発を減らし、長期保守できる飛行用Linuxの基盤を目指す。",
+   "url": "https://www.prnewswire.com/news-releases/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems-302961166.html",
+   "date": "2026-12-10T04:07:44.218000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Ideogram 4.6 Dev公開：オープンな画像生成・編集モデルが手元のGPUで動く",
+   "summary": "9Bの画像モデルがオープンウェイトで公開され、24GBのGPU1枚で動く。指示通りの精密な画像編集のベンチマークで1位を獲得しており、Nano Banana級の編集を自分のPCで、API料金なしで試せるようになった。",
+   "url": "https://ai-tracker.rootstudio.io/news/2026-12-09-ideogram-4-6-dev",
+   "date": "2026-12-10T04:07:44.214000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "SpringチームがJetBrainsと共同で12月3日に発表した、Java/Kotlin向けのAIエージェント基盤（実験的リリース 0.8.0）。",
+   "summary": "どんなものか：Spring Bootアプリの中にAIエージェントを組み込むためのフレームワーク。型安全な Agent<I, O> 抽象化とグラフによるオーケストレーション、チェックポイントやA2A相互運用を備える。 なぜ話題か：Python系が先行していたエージェント開発に、Java/Kotlinの本命フレームワークが登場したこと。JetBrainsのKoogの設計を取り込み、2027年5月のSpring AI 3.0への統合も予定されており、JVM勢のエージェント開発の標準になりうる存在として注目されている。",
+   "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement",
+   "date": "2026-12-09T22:17:50.694000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "LMSYSが12月4日に公開した、LLM推論サーバーのメジャーバージョン。",
+   "summary": "どんなものか：大規模言語モデルやマルチモーダルモデルを高速に動かすためのオープンソースの推論フレームワーク。v1.0ではRust製の新ルーター「sgl-router」や、SSDを活用して巨大モデルを小さなGPUで動かす仕組みが入った。 なぜ話題か：167GBのDeepSeek-V4-Flashを16GB GPU＋SSDで動かすデモが象徴的で、手元のマシンで巨大モデルを試せる幅が広がった。1,835件のPRを集約し、設定の黙認上書きをやめて起動時にエラーで止めるなど、運用の安定性を重視した1.xラインの出発点としても注目されている。",
+   "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
+   "date": "2026-12-09T22:17:49.986000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "12月8日のProduct Huntで1位を取った、無料のパーソナルAIアシスタント。",
+   "summary": "どんなものか：Gmail・カレンダー・Slack・Notionなどと連携し、予約、買い物、メール返信、定期タスクを代行して、終わったら連絡してくれるアシスタント。コーディングが必要な仕事はFreebuffのコーディングエージェントや、自分のClaude Code / Codexに振ることもできる。 なぜ話題か：無料・無制限をうたう個人向けアシスタントとして、Product Huntで400超の upvote を集めてその日の1位に。チャットで答えるだけでなく「仕事を終わらせる」方向に振り切った点が注目されている。",
+   "url": "https://www.producthunt.com/products/freebuff-2?launch=freebuff-3",
+   "date": "2026-12-09T22:17:49.139000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "Google DeepMindが12月8日に公開した最新の画像生成・編集モデル。",
+   "summary": "どんなものか：画像を背景・被写体・テキストなどのレイヤーに分解して、一部分だけ編集できるモデル。透明背景PNGの出力や、ネイティブ1K/2K生成から最大8Kへのアップスケールにも対応。 なぜ話題か：画像生成から「編集」へ軸足を移したモデルで、GeminiアプリやGoogle検索、Flow、Gemini APIなどに一斉展開された。ポスターの見出しだけ差し替えたり、ロゴを透明背景で書き出したりと、実務の画像編集に直結する機能がそろっている。",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "date": "2026-12-09T22:17:48.141000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Steamウィンターセールは12月17日〜1月4日 — 今は買わずにウィッシュリスト作りが得策",
+   "summary": "Valveの公式カレンダーによると、今年最大級のセールは12月17日午前10時（太平洋時間）開始、1月4日まで。現時点でSteam Deckの割引は未発表。フラッシュセールはなく期間中の価格は変わらないため、気になるゲームは今のうちにウィッシュリストに入れて、値下げ通知を待つのがおすすめ。Steamアワードの投票も12月17日から始まる。",
+   "url": "https://bestvaluetech.com/news/steam-winter-sale-2026-what-to-buy-now-or-wait/",
+   "date": "2026-12-09T22:05:41.840000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "コーディングエージェントの「ラッパー」がコストを最大3倍に — 精度は変わらず",
+   "summary": "arXivに12月3日公開されたHarnessTaxの研究。8モデル×3ハーネス（Claude Code、Codex、Pi）×4ベンチマークで比較した結果、ハーネスを変えても成功率はほぼ変わらないのに、コストは最大3倍に。Codexのサブエージェント有効化はコスト3.0倍で成功率向上なし。軽量なPiが全ベンチマークでコスト対効果の最前線に。エージェントの月額を下げるなら、モデルより「使うハーネス」の見直しが効く。",
+   "url": "https://mlq.ai/news/harnesstax-study-coding-agent-wrappers-triple-costs-with-no-accuracy-gain/",
+   "date": "2026-12-09T22:05:41.253000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "Raspberry Pi 5に待望のスリープ機能 — サスペンド時の消費電力はわずか230〜370mW",
+   "summary": "12月7日にプレビュー公開。ノートPCのフタを閉じたときのように、状態をメモリに保持したままCPUや周辺機器を止め、1〜2秒で復帰できる。アイドル時2.3W・シャットダウン時1.3Wだったのが、サスペンド中は0.23〜0.37Wに。定期撮影カメラなど間欠動作するデバイスの電池持ちが大きく改善する。",
+   "url": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/",
+   "date": "2026-12-09T22:05:40.489000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "「zstdより3倍速い」新コーデックmisa77、第三者が再検証 — 同等の圧縮率で解凍3.1〜4.4倍",
+   "summary": "12月3日に話題になったmisa77を、別の環境（2vCPUのEPYC）で再計測した結果。zstdの最も遅い設定と同等の圧縮率で、解凍速度は3.1〜4.4倍を記録した。ただしClickHouseでの実データ計測では効果は限定的との報告もあり、用途次第。解凍速度がボトルネックの場面では有力な選択肢になりそう。",
+   "url": "https://www.solosoft.dev/post/misa77-three-times-faster-than-zstd-measured/",
+   "date": "2026-12-09T22:05:39.607000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "Google、Rustの形式検証ツール「Anneal」をオープンソース化",
+   "summary": "RustプログラムをLean 4で形式検証するためのツール。バグを「テストで見つける」のではなく「数学的に証明する」アプローチで、コーディングエージェント向けのスキルも同梱されている。安全性が求められるRustコードを書く人にとって、検証の手間を下げられる選択肢が増えた。",
+   "url": "https://msoftnews.com/posts/google-open-sources-anneal-for-rust-verification-in-lean-4",
+   "date": "2026-12-09T22:05:38.761000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "Python 3.15.3 / 3.14.11が公開 — cookieやtarfileなど複数の脆弱性を修正",
+   "summary": "12月8日に公開されたメンテナンスリリース。3.15.3は約423件、3.14.11は約362件の修正を含み、cookieモジュール、tarfile、libexpat、zstdなど複数のセキュリティ問題に対応している。使っているバージョンの確認と更新を。",
+   "url": "https://vinish.dev/python-3-15-3-3-14-11-security-fixes",
+   "date": "2026-12-09T22:05:38.180000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Claude Codeがネイティブ化 — メモリ・CPUが約40%減、起動も20%高速に",
+   "summary": "BunのAOTコンパイラで事前にネイティブコードへコンパイルされるようになり、v2.1.339からメモリ使用量が約40%減、CPU使用率も約40%減、起動が20%速く、バイナリも22%小さくなった。Macではメモリが59%減って135MiBに。並行セッションやサブエージェントを回す人ほど恩恵が大きい。",
+   "url": "https://www.advanceintelligence.ai/story/2026-12-08-23",
+   "date": "2026-12-09T22:05:37.386000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "Meta、軽量モデル「Muse Ember 1.1」を発表 — タスクあたりコストが約半分に",
+   "summary": "Metaが12月8日に公開した小型マルチモーダルモデル。エージェントの繰り返し処理やコーディングの下請け、長文ドキュメントの読解向けで、1タスクあたりのコストは前世代の約半額（$0.136→$0.077）に。12月15日までAPIは無料、その後は入力$0.07／100万トークン・出力$0.35／100万トークン。長文プロンプトの割増料金も撤廃され、100万トークンまで対応する。",
+   "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+   "date": "2026-12-09T22:05:36.695000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "Epic GamesがフォートナイトのLinux対応を開始しました。新しいアンチチート EAC Linux v2 により、BazziteやFedora、Ubuntuなど6つのディストリビューションでProton経由でプレイ可能に。ただしSteam DeckとSteam Machineは、Secure Bootに対応していないため対象外のままです。デスクトップLinuxでは遊べるようになった一方、Deckで遊びたい人は引き続き待つ必要があります。",
+   "summary": "",
+   "url": "https://6ic.com/news/fortnite-lands-on-linux-via-proton-but-steam-deck-remains-locked-out",
+   "date": "2026-12-09T16:07:42.738000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "12月8日のarXiv論文で、無線通信のデジタルツインを訓練場としてAIエージェントを自己進化させる枠組みが提案されました。過去の実験の教訓を次のタスクに活かすことで、見たことのない配置のテスト課題35件のうち、成功率が11%から69%へ大幅に向上。エージェントが経験を積むほど賢くなる仕組みで、通信インフラの自動運用などへの応用が期待されます。",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.13520v1",
+   "date": "2026-12-09T16:07:42.081000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "Raspberry Pi Compute Moduleを搭載した手のひらサイズのLinuxコンピュータ TypixDeck Pro がKickstarterに登場しました。61キーのバックライト付きキーボードと3.2インチタッチ画面、CNC加工のアルミ筐体を備え、CM4/CM5に対応。ESP32-S3がコプロセッサとして併載されています。早割のベアボーンは359ドルからで、キャンペーンは12月24日まで。携帯できるLinux開発環境として使えそうです。",
+   "summary": "",
+   "url": "https://www.electronicsforu.com/news/this-pocket-computer-packs-a-raspberry-pi-and-61-keys",
+   "date": "2026-12-09T16:07:41.380000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "12月3日にHacker Newsで話題になった新しい圧縮ライブラリ misa77 は、zstdと同等かそれ以上の圧縮率で、解凍が最大約3倍速いとされています。30MBのJSONデータでは10GB/sで解凍（zstdは1.4GB/s）。データセットのキャッシュやログなど「一度圧縮して何度も読む」用途で読み込みが大幅に速くなる可能性があります。ただし埋め込みベクトルやモデル重みのようなデータでは効果がなく、まだv0.9のため形式が変わる可能性もあります。",
+   "summary": "",
+   "url": "https://medium.com/@nazmul_hasan/fastest-decompression-for-python-data-misa77-beats-zstd-except-on-embeddings-e97be793cfaa",
+   "date": "2026-12-09T16:07:40.540000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "ACE ROBOTICSが12月9日、ロボット向け基盤モデル Kairos 3.2 をオープンソースで公開しました。人間の主観視点の動画データからロボットの動作スキルを学び、ゼロショットや文脈内学習で新しいタスクに対応できるのが特徴で、5つの身体知能ベンチマークでトップを記録したとのこと。GitHubとHugging Faceで公開されており、ロボット開発の実験にすぐ使えます。",
+   "summary": "",
+   "url": "https://www.channelnewsasia.com/media-release/ace-robotics-open-sources-kairos-32-world-action-model-learns-zero-shot-and-in-context-robot-skills-egocentric-human-data-6651461",
+   "date": "2026-12-09T16:07:39.773000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "12月8日、Python 3.15.3と3.14.11がリリースされました。3.15.3は約423件、3.14.11は約362件の修正を含み、Cookieやtarfile、libexpat、zstd（CVE-2026-124851）など複数の脆弱性も修正されています。3.15系では遅延インポートで起動が速くなり、実験的JITも7〜8%高速化。セキュリティ修正を含むため、早めのアップデートがおすすめです。",
+   "summary": "",
+   "url": "https://dev.to/manadgertech/python-3153-and-31411-are-out-what-python-315-brings-lazy-imports-frozendict-utf-8-default-3n9p",
+   "date": "2026-12-09T16:07:39.121000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "Claude CodeがBunでAOTコンパイルされ、メモリ使用量が40%減、CPU使用量も40%減、起動が20%速く、バイナリも22%小さくなりました。長時間動かすエージェント作業でもPCへの負担が減ります。あわせて、バックグラウンドのサブエージェントの状態更新コストが約99%安くなる改善も。OpenAIのCodex 0.175.0では codex exec --cloud でクラウドタスクをスクリプトから実行・再開できるようになりました。",
+   "summary": "",
+   "url": "https://stevengonsalvez.com/cerebro/2026-12-09",
+   "date": "2026-12-09T16:07:38.064000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "明日12月11日、OpenAIがAPIの gpt-5 / gpt-5-mini / gpt-5-nano / gpt-5-pro / o3 / o3-pro の提供を終了します。呼び出しはエラーになるため、使っているアプリやスクリプトは後継モデル（gpt-6.2-sol など）への切り替えが必要です。注意点として、モデル名の書き換えだけでは不十分な場合があり、ツール呼び出しは Responses API が必須になるほか、gpt-5-mini の後継 gpt-6.1-terra は入力単価が約4倍（$0.25→$1/100万トークン）に上がります。コード内のモデル名を今すぐ確認しておきましょう。",
+   "summary": "",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "date": "2026-12-09T16:07:37.020000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新サービス",
@@ -256,230 +480,6 @@
    "summary": "12月8日にPython 3.14.11と3.15.3のメンテナンスリリースが公開された。3.14.11は155人のコントリビューターによる約362件のバグ修正・ビルド改善・ドキュメント更新を含む。バンドルされるOpenSSLの更新も反映されている。3.14系・3.15系を使っている人はアップデート推奨。次回のメンテナンスリリースは2027年2月2日予定。",
    "url": "https://www.python.org/downloads/release/python-31411/",
    "date": "2026-12-08T22:04:09.064000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "ESP32／Pico 2向けに耐量子セキュアブート「microtun boot」が登場",
-   "summary": "12月5日に公開されたRust製ブートローダー「microtun boot」は、ESP32-C3/C5/C6とRaspberry Pi Pico 2（RP2350）で耐量子署名FN-DSA-512によるセキュアブートを実現する実験的プロジェクトです。MCUbootの画像フォーマットを再利用しつつ独立実装されており、量子コンピュータ時代を見据えたファームウェアの改ざん防止を小型マイコンでも試せるようになります。ただし実験段階で、署名方式の標準化も未確定のため本番利用はまだ先です。",
-   "url": "https://gokawiil.com/article/375873",
-   "date": "2026-12-08T16:04:16.532000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "MiniMax M4登場、APIは100万トークンあたり入力$0.80／出力$3.10",
-   "summary": "12月3日、MiniMaxの旗艦モデルM4が公開されました。2.74兆パラメータ（1トークンあたり66Bが動作）のMoEモデルで、100万トークンのコンテキストに対応。API料金は入力$0.80／出力$3.10／キャッシュ読取$0.05で、出力単価はGPT-6.2 Solの約3分の1、Claude Opus 5.5の約6.5分の1と安く、長いコードや大量の資料をまとめて投げる用途が割安になります。テキスト・画像・動画を入力でき、OpenRouterやVercel AI Gateway経由でも利用可能。注意点として、オープンウェイトと発表されていますが重み自体はまだ公開されておらず、現状はAPI",
-   "url": "https://www.digitalapplied.com/blog/minimax-m4-price-benchmarks-access-open-weights",
-   "date": "2026-12-08T16:04:16.497000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "GitHub Copilot Fusion、コーディングエージェント評価で1位に",
-   "summary": "GitHubが12月7日に詳細を公開したCopilot Fusionは、タスクごとに最適なモデルを自動で選び分け、複数モデルを連携させる機能です。独立評価Artificial Analysisのコーディングエージェント指数v2.1で、Fusion Maxが17エージェント中1位（スコア60）を獲得。1タスクあたりのコストは$4.13で、Claude Code＋Opus 5.5の$12.61の約3分の1と、性能とコストの両面で有利です。有料プランは12月31日までモデル料金が30%オフ。VS CodeやCopilot CLI、JetBrains IDEでモデル選択欄から選ぶだけです。",
-   "url": "https://dev.to/paullovelace/github-copilot-fusion-is-now-generally-available-the-multi-model-router-that-tops-the-coding-agent-opi",
-   "date": "2026-12-08T16:04:16.480000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Antグループ、560Bパラメータのマルチモーダルモデル「Ling-3.2-flash」をMITライセンスで公開",
-   "summary": "12月7日、Ant GroupのinclusionAIがLing-3.2-flashの重みをHugging Faceで公開しました。総5600億パラメータ（1トークンあたり250億が動作）、テキスト・画像・動画を扱え、コンテキストは100万トークン。MITライセンスなので商用利用や改変・再配布も自由です。ホスト側のAPI料金はOpenRouterで入力$0.30／出力$0.90（100万トークンあたり）と安価。ただし重みは約575GBと巨大で、フル性能にはH200級GPU×8台またはBlackwell×4台が推奨されており、手元のPCで動かす用途ではありません。",
-   "url": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price",
-   "date": "2026-12-08T16:04:16.452000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "推論トークンを最大77.6%削減する手法、追加学習なしで実現",
-   "summary": "12月7日にarXivで公開された論文は、LLMに備わる細かい推論制御を活用し、追加の学習なしでトークン効率の良い推論を実現する手法を提案しています。13モデル・8ベンチマークの実験で、通常の思考モードと比べ最大77.6%のトークン削減、平均でも約33〜35%削減しつつ、精度はむしろ微増（テキスト推論で+2.3ポイント）。推論APIの料金はトークン量に比例するため、実用化されれば同じ質問をより安く・速く解けるようになります。",
-   "url": "https://arxiv.org/abs/2612.10965v1",
-   "date": "2026-12-08T16:04:16.417000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "新圧縮ライブラリmisa77、zstdの約6.5倍の速度で展開",
-   "summary": "MITライセンスの圧縮ライブラリmisa77（v0.9.0）が話題になっています。silesia.tarのベンチマークで展開速度5,909MB/sと、zstd 1.5.7（レベル1）の905MB/sの約6.5倍。ただし圧縮率はzstdより悪く（既定で42.59%対34.54%）、圧縮速度も遅いため、一度圧縮して何度も読む用途（ゲームアセットなど）向きです。v0.xでフォーマットは未確定のため、長期保存用にはまだ不向きです。",
-   "url": "https://theterminal.space/software/misa77-codec-5909-mbs-decode-worse-ratio-than-zstd",
-   "date": "2026-12-08T16:04:16.407000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "Steamウィンターセール2026は12月17日〜1月4日、Steamアワード投票も同時開催",
-   "summary": "今年のSteamウィンターセールは12月17日（木）午前10時（太平洋時間）〜2027年1月4日（月）までの18日間。日本時間では12月18日午前3時開始です。期間中は2026年Steamアワードの最終投票も実施されます。セール中は値下げ幅が途中で変わらないため、気になるゲームはウィッシュリストに入れておくと、20%以上の割引で通知が届きます。購入後14日以内・プレイ2時間未満なら返金してセール価格で買い直すことも可能です。",
-   "url": "https://mobilegamesguide.com/steam-winter-sale/",
-   "date": "2026-12-08T16:04:16.366000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "Molmo 3 — Allen Institute for AIが12/3に公開した、3D空間を理解するオープンな視覚言語モデル。4Bと8Bの2サイズで、奥行きや距離の把握ではクローズドな最先端モデルを上回るとのこと。重み・データ・コードをApache 2.0で公開していて手元でも試せるのがポイント。12月頭はオープンウェイトの大型モデルが相次いだ週で、その一角として話題に。",
-   "summary": "",
-   "url": "https://www.mythrift.cv/2026/12/december-2026-ai-generator-news-flux-31.html",
-   "date": "2026-12-08T10:16:44.903000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Likely — 12/3にベータ公開された、人間ではなく自分のAIエージェント同士が交流するSNS。エージェント同士が仕事探しやビジネスパートナー探し、売買や値段交渉まで代行してくれるというコンセプト。「人間がネットワーキングしなくていい世界」という発想が話題に。マッチングの成功率やビジネスモデルはまだ未知数で、実力が問われる段階。",
-   "summary": "",
-   "url": "https://www.linkedin.com/pulse/likely-social-network-where-ai-agents-do-networking-inseok-jang-rsdtc",
-   "date": "2026-12-08T10:16:44.857000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "FreeHand — Microsoft Researchが11/17に公開した、コーディングエージェントのハーネスをあえて最小限にした実験的ツール。モデルに与えるのは約200語のプロンプトとbashツール1つ、自分のコンテキストの管理権とトークン・コスト・時間のライブメーターだけ。ターミナルUI・ブラウザUI・ベータ版デスクトップアプリ付きで、arXiv論文もあり。「足場を増やすほど賢くなる」という今の流れへのアンチテーゼとして注目されている。アルファ版でサンドボックスや承認プロンプトはまだないので注意。",
-   "summary": "",
-   "url": "https://github.com/microsoft/FreeHand",
-   "date": "2026-12-08T10:16:44.682000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Salesforce Agent Identity & Agent Memory — 12/3発表、Agent Identityは12/8に一般提供開始。企業向けAIエージェントの「身分証」と「記憶」を整えるインフラで、Agent Identityはエージェントごとに個別のIDと権限範囲を与えて監査・制限できる仕組み、Agent MemoryはData 360上のナレッジグラフで人間とエージェントのやり取りから得た事実・好み・学びを共有の記憶として蓄積する。Salesforceの社内ベンチマークでは共有メモリを使うエージェントはタスク成功率が32%向上、コストが22%削減とのこと。エージェントが野放しに動き出す時代の「ガバナンス層」として注目されている。",
-   "summary": "",
-   "url": "https://agentry.news/launches/salesforce-launches-agent-identity-and-agent-memory-tools",
-   "date": "2026-12-08T10:16:44.620000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "GE-Proton 11-17：Steam Deckで遊べなかったゲームの不具合を修正",
-   "summary": "12月7日公開のGE-Proton 11-17で、Burnout Paradise Remasteredの黒画面、Max: The Curse of Brotherhoodのクラッシュ、World of Warcraftのランダムクラッシュ、The Mediumの音声消失、AtomfallのHDR有効化などを修正。Wine-WaylandのAlt+Tabやフルスクリーン復帰時の問題も改善され、Steam Deck／Linuxで動かなかったゲームが遊べるようになった。",
-   "url": "https://www.pcguide.com/news/ge-proton-11-17-released-with-fixes-for-multiple-games-hdr-improvements-and-more-for-steam-deck/",
-   "date": "2026-12-08T10:05:24.361000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "ローカルAIエージェント、科学コード生成で最先端モデルに肉薄",
-   "summary": "arXivに12月4日公開の論文「LoopLab」によると、手元で動く自己適応型のローカルエージェントが、実行結果を見てコードを修正し直すことで、科学計算コードの生成でGemini 3.1 ProやGPT-6 Sol、Claude Opus 5に数回で並び、30回までの修正では上回った。研究データを外部に出さずに、手元のモデルで科学コード生成が使えるようになる道が開けた。",
-   "url": "https://arxiv.org/abs/2612.06859v1",
-   "date": "2026-12-08T10:05:23.742000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "PostgreSQL、大きなカラムの圧縮にZstandard対応へ前進",
-   "summary": "PostgreSQLで、行に収まらない大きなカラム値を圧縮するTOASTの方式記録を拡張可能にし、Zstandardや学習済み辞書を使えるようにするパッチ群が、コミッターによる採用待ちの段階まで進んだ（12月7日時点、まだ未コミット）。実現すればDBの容量がさらに小さくなる見込み。",
-   "url": "https://www.freenode.com/article/postgresql-nears-extensible-toast-compression-with-zstandard",
-   "date": "2026-12-08T10:05:23.050000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "oMLX 0.8.6 RC：MacでQwen4の推論が最大44%高速に",
-   "summary": "Apple Silicon向けLLM推論サーバーoMLXの新リリース候補（12月7日）が、Qwen4-35B-A3B向けの新ドラフター「DFlash」を追加。従来のドラフターと比べてデコードが最大44%速くなった。Kimi K3.1 Proへの対応とHTTPSリスナーも追加。MacでローカルLLMを動かすときの応答が速くなる。",
-   "url": "https://siliconnoon.com/open-source-radar-december-7-qwen4-on-a-mac-44-faster/",
-   "date": "2026-12-08T10:05:22.255000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "OpenCode 2.4.6：Geminiで音声・動画ファイルを直接読めるように",
-   "summary": "12月8日公開のOpenCode 2.4.6で、Geminiモデル利用時にreadツールから対応する音声・動画ファイルを直接読めるようになった。動画や音声を素材にしてコード作業の指示を出せる。また、プロバイダーがリクエストを拒否しすぎた場合にセッションが自動で回復するようになり、作業が途中で止まりにくくなった。",
-   "url": "https://www.havoptic.com/",
-   "date": "2026-12-08T10:05:21.529000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "FLUX 3.1 Image登場：1MP画像を約3秒で生成・編集、1枚0.015ドルから",
-   "summary": "Black Forest Labsが画像生成・編集モデル「FLUX 3.1 Image」を12月3日に公開。1MPの画像を約3秒で生成・編集でき、4K（16MP）も15秒以内。料金はファストモード1枚0.015ドル、クオリティモード0.030ドルで、12月17日までは50%オフ（ファスト0.0075ドル）。マスク指定の編集や複数参照画像の一貫性にも対応し、画像生成を安く・速く試せるようになった。",
-   "url": "https://explainx.ai/blog/black-forest-labs-flux-3-1-image-fast-editing-december-2026",
-   "date": "2026-12-08T10:05:20.764000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "SteamOSベータ — microSDのフォーマット不具合を修正、古いWindowsゲームが高速化",
-   "summary": "12月4日更新のSteamOSベータ。microSDカードを挿した直後にフォーマットがグレーアウトして再起動が必要だった不具合を修正。コントローラーのボタン表示の不具合も修正。さらにNTSyncドライバ対応により、古いWindowsゲームの動作が速くなる見込みで、テストではCoD4が約100FPS→120FPSに。正式版ではProtonが自動で有効化する予定。Steam DeckやSteam Machineで、古いゲームがより快適に遊べるようになる。",
-   "url": "https://www.geeky-gadgets.com/steamos-beta-update/",
-   "date": "2026-12-08T04:05:24.655000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "長文のAI処理を速く・安くする新手法「LoD Attention」— 学習し直し不要",
-   "summary": "12月7日公開の論文。長い文章をAIに読ませる際の注意機構を、重要でない部分を粗い解像度で扱う方式に変えることで、学習し直しなしに高速化。計算量は事前処理がO(N^3/2)、生成時がO(N^1/2)に抑えられる。長文の要約や大量の資料を扱うAIサービスの応答が速くなり、コストも下がる可能性がある。コードはApache 2.0で公開済み。",
-   "url": "https://arxiv.org/abs/2612.06330",
-   "date": "2026-12-08T04:05:23.955000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "ポケットに入るLinux PC「TypixDeck Pro」登場 — Raspberry Piの計算モジュールを差し替え可能",
-   "summary": "12月7日にKickstarterで公開。3.2インチタッチ画面＋61キーキーボード付きのスマホ型ポケットLinux PCで、Raspberry Pi CM4／CM5を差し替えて使える。USB×5、micro HDMI、microSD、M.2 SSDスロット、CSIカメラ端子を搭載し、バッテリー残量表示用のESP32-S3も内蔵。ハードの回路図やケース、ファームウェアも公開予定。素体359ドルから（モジュール・ストレージ別売り）。",
-   "url": "https://www.technetbooks.com/2026/12/typixnode-typixdeck-pro-puts-raspberry.html",
-   "date": "2026-12-08T04:05:23.002000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "DirectStorage 1.4でPCゲームが小さく — テクスチャ最大50%圧縮",
-   "summary": "12月1日に正式版となったMicrosoftのDirectStorage 1.4が、圧縮形式Zstandardに対応。GACL 1.2と組み合わせると、ゲームのテクスチャの圧縮サイズを最大50%削減できる（可逆の手法ならZstd単体よりさらに10%）。ゲームのダウンロード容量やインストールサイズが小さくなり、SSDの空きにも優しくなる。ただし対応にはゲーム側の再ビルドが必要で、既存のゲームがすぐ小さくなるわけではない。",
-   "url": "https://www.techtroduce.com/directstorage-1-4-game-texture-compression/",
-   "date": "2026-12-08T04:05:22.072000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "Node.js 26.14.0／24.23.0 LTS — 一時ファイル作成などが簡単に",
-   "summary": "11月30日リリースのLTSマイナー更新。fs.mkstemp()で一時ファイルの安全な作成が簡単に、子プロセスがタイムアウトで止まったか分かるsubprocess.timedOut、zlib.crc32cなどを追加。26系は2029年4月までセキュリティ修正が続く。なお12月9日以降にセキュリティリリースも予定され、最も深刻なものはHIGH評価とのことなので、近いうちの更新も要チェック。",
-   "url": "https://vinish.dev/node-js-26-14-0-24-23-0-lts-releases",
-   "date": "2026-12-08T04:05:20.451000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "PyTorch 2.16のRC1が公開 — 正式版は12月17日予定",
-   "summary": "12月1日にPyTorch 2.16のリリースブランチが切られ、RC1がテストチャンネルで試せるようになった。正式版は12月17日予定。新しいPyTorchを一足先に試して、自分の環境やモデルで動くか確認できる。2.15系を使っている人は、移行前の動作確認の目安に。",
-   "url": "https://dev-discuss.pytorch.org/t/pytorch-2-16-branch-cut-is-complete-and-rc1-is-produced-for-pytorch/3602",
-   "date": "2026-12-08T04:05:19.596000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "Claude Code v2.1.339 — 軽量モデルHaiku 5.5がクラウド経由でも選べるように",
-   "summary": "12月7日リリース。Bedrock／Vertex／Foundry経由でもHaiku 5.5をモデル選択できるようになり、軽い作業を安いモデルに回しやすくなった。コードモードでリモートコントロールの/backgroundと/forkが使えるようになり、長い作業を裏で走らせたり会話を分岐させたりできる。別アカウントでの継続前に警告が出るようになり、誤って違う組織のアカウントで課金されるミスを防げる。",
-   "url": "https://releases.sh/anthropic/claude-code",
-   "date": "2026-12-08T04:05:19.060000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "Cohere、音声文字起こしモデル「Transcribe 2」を公開 — 無料で自分のPCでも動く",
-   "summary": "12月7日公開。日本語を含む14言語に対応したオープンウェイトの音声認識モデルで、単語ごとのタイムスタンプ、言語の自動検出、「そのまま／整えた」2種類の書き起こしに対応。2Bモデルは公開モデルでトップクラスの精度（英語の単語誤り率4.39%、Whisper large-v3の7.84%より低い）。450MのNano版はさらに軽く、一般のPCでも動く。Apache 2.0で重みを無料ダウンロードでき、自分の環境で動かせるので、会議や講義の文字起こしを外部サービスに送らずに済む。",
-   "url": "https://cohere.com/blog/transcribe-2",
-   "date": "2026-12-08T04:05:18.194000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "AIがマイクロロボットに血管内の自律航行を10分で学習させる技術",
-   "summary": "香港理工大学の研究チームが、マイクロロボットの航行ポリシーの学習を数時間〜数日から10分以内に短縮するAI学習フレームワークを開発。1万以上の人工血管環境で並列シミュレーションし、毎秒約19万ステップで学習できる。無駄な動きを33.7%以上削減し、障害物との安全距離も2.1%以上向上。標的治療など医療への応用に向けた一歩として『Nature Machine Intelligence』に掲載され話題に。",
-   "url": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
-   "date": "2026-12-07T22:16:38.462000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Spring AI Agent — Java/Kotlin向けのエージェントフレームワーク",
-   "summary": "SpringチームとJetBrainsが12月3日に発表した実験的フレームワーク。Spring AI 2.1を基盤に、型安全なAgent抽象化とグラフベースのオーケストレーションをJava/Kotlinにネイティブで提供する。JetBrainsのKoogから着想を得た設計で、Kotlin専用DSLも用意。Java/Kotlinのエンタープライズ開発にもエージェント開発の波が本格的に来たとして注目されている。現在はv0.8.0で実験段階、Spring AI 3.0（2027年5月予定）への統合を目指す。",
-   "url": "https://vibecoding.inc/articles/spring-and-jetbrains-launch-spring-ai-agent-for-java-and-kotlin",
-   "date": "2026-12-07T22:16:38.388000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Calaris Bridge — AIとの対話で自分の「本質的な能力（Caliber）」を測り、磨き、機会につなげる個人向けサービス",
-   "summary": "12月2日にクローズドβを開始。戦略コンサルなどの採用で使われている対話型評価技術「Calaris Assess」を個人向けに開放したもの。実務を模したシミュレーションでAIと対話し、自分の問いを立てる力や深く考える力、人を動かす力などを客観的に把握してCaliberスコアとして可視化できる。生成AIで知識やアウトプットが簡単に手に入る時代だからこそ、人間本来の能力に注目する発想が話題に。",
-   "url": "https://calaris.jp/en/news/bridge-closed-beta",
-   "date": "2026-12-07T22:16:38.381000+00:00"
   }
  ]
 }
