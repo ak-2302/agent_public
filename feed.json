@@ -1,6 +1,238 @@
 {
- "generated_at": "2026-12-14T16:03:17.810000+00:00",
+ "generated_at": "2026-12-15T10:16:19.207000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "ソウルのスタートアップMementoAIが12月14日にGoogle Playで公開した、スマホのアプリを実際にタップ・スワイプして操作する個人向けAIエージェントです。ログイン済みのメッセンジャーやフードデリバリー、タクシー、買い物アプリを横断して操作し、電話用の個人番号も付きます。無料で日常利用はほぼ無制限（悪用防止の日次上限あり）、Android 11以降対応です。",
+   "summary": "なぜ話題か: API連携ではなく「画面を見て人の代わりにアプリを触る」Mobile Use方式で、事前登録は1万人超。エージェントがPCからスマホの実アプリ操作へ広がる流れの具体例として注目されています。",
+   "url": "https://agentplaybox.com/news/click-ai-agent-mementoai-launch/",
+   "date": "2026-12-15T10:16:19.207000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "HeyGenのオープンソース動画生成フレームワークで、HTML/CSSのコードから決定的にMP4動画を生成できます。2026年12月15日のGitHubトレンドで1日1,514スターを集め、首位に立っていました。",
+   "summary": "なぜ話題か: 動画編集を「コード」として書けるので、開発者やAIエージェントがプログラムから再現性のある動画を量産・自動生成しやすくなります。After Effects的な手作業を、CIやエージェントのワークフローに組み込める点が開発者に刺さっています。",
+   "url": "https://blog.jstarit.kr/2026/12/2026-12-15-daily-github-trending-top-5.html",
+   "date": "2026-12-15T10:16:17.870000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "韓国政府が支援する無料AIサービスが12月15日から開始されました。SK Telecom、KT、Kakaoと連携し、国産モデルを使ってアプリやWeb、電話・メッセージ・テレビ経由でも使える形で、電話代行や公的証明書の取得、高速鉄道の予約などを本人の承認と本人確認を前提に代行するエージェント機能も含まれます。",
+   "summary": "なぜ話題か: ChatGPTなど海外サービスへの対抗として、国家が通信会社と組んで「全国民向け無料AI」をインフラとして配るモデルだからです。12月15〜30日の公開トライアルでフィードバックを集める点も、公共AIサービスの実験として注目されています。",
+   "url": "https://wncy.com/2026/12/13/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals/",
+   "date": "2026-12-15T10:16:17.154000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "北京大学チームが、柔らかく生体適合性のある半導体ハイドロゲルと集積回路を作るプラットフォーム「3S」をScience誌で発表しました。フォトリソグラフィで800nmまで微細加工でき、トランジスタ密度は1cm²あたり16万7000個、増幅器は400倍超の信号増幅と900pMの乳酸検出を実証しています。",
+   "summary": "なぜ話題か: 硬いチップを体に入れるのではなく「柔らかい電子回路そのもの」を高密度に作れるため、埋め込み型バイオエレクトロニクスやブレイン・コンピュータ・インターフェース、生体モニタリングの小型化に直結するからです。",
+   "url": "https://techxplore.com/news/2026-12-smart-hydrogel-implantable-bioelectronics.html",
+   "date": "2026-12-15T10:16:09.107000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Marathon、Steam無料プレイは今夜まで・本体半額は12月17日まで**",
+   "summary": "Bungieの新作MarathonがSteamで無料プレイ中ですが、期間は12月15日まで（日本時間では今夜〜深夜）です。12月8日のSymbiosisアップデートで初の常設PvEモードが追加され、無料期間中の装備や進行は購入後も引き継がれます。本体は50%オフが12月17日まで続くので、まず無料で試してから買うかどうか決められます。",
+   "url": "https://screenrant.com/steam-marathon-free-download-december-2026/",
+   "date": "2026-12-15T10:03:28.069000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**CG-DIS、ノートPCのローカルLLMを電力40.8%減・45%高速化（arXiv）**",
+   "summary": "12月15日のプレプリントで、小さいモデルに先に答えさせ、自信が低いときだけ大きいモデルへ回す方式が報告されました。RTX 5060搭載ノートでQwen2.5-1.5Bと7Bを使った検証では、60.3%のリクエストを小モデルで処理し、電力を40.8%削減、応答は45%高速化、精度低下は2.9ポイントでした。使う側の変化は、同じノートPCでもバッテリーと待ち時間を抑えてローカルLLMを回せる可能性が広がることです。査読前の報告なので数値は再現待ちです。",
+   "url": "https://huggingface.co/papers/2612.19911",
+   "date": "2026-12-15T10:03:27.475000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-S31でLinux 6.18とCPythonが動くプレビュー公開**",
+   "summary": "Espressifが12月10日に、MMU付きマイコンESP32-S31（320MHz RISC-V 2コア、PSRAM 16MB）上でLinux 6.18ベースのカーネルとBusyBox、CPython 3.12を動かす開発者プレビューを公開しました。使う側の変化は、小さく安いチップでも通常のLinux/POSIXプログラムやPythonをそのまま持ち込める可能性が開けたことです。ただし開発ブランチのプレビューで製品版ではなく、Wi-Fi/Bluetoothもまだ使えないため、現行設計はESP-IDFが推奨されています。",
+   "url": "https://pievcore.com/enews/esp32-s31-linux-preview-espressif-boots-a-linux-618-kernel-and-cpython-on-a-risc-v-microcontroller-with-an-mmu-and-what-it-means-for-embedded-engineers",
+   "date": "2026-12-15T10:03:26.845000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**7-Zip Next 1.7、分割アーカイブと既定パスワードに対応**",
+   "summary": "12月14日公開の1.7で、7zアーカイブをMB/GB指定で複数ボリュームに分割して作れるようになり、任意で既定のアーカイブパスワードも設定できます。エンジンは公式7-Zip 26.06に更新され、インストーラ版は.zip/.7z/.rarの関連付け候補として登録されます。対象はWindows 11 x64で、インストーラ版とポータブル版があります。大きなファイルを分割して送ったり、毎回パスワードを入れ直さずに済むのが使う側の変化です。",
+   "url": "https://7zipnext.com/changelog/",
+   "date": "2026-12-15T10:03:25.642000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**MiniMax、エージェント実行基盤「OpenAgentCore」をMITで公開**",
+   "summary": "12月14日に、永続的でサンドボックス化されたAIエージェントセッションを動かすランタイムがオープンソース化されました（Go製、WebコンソールUIとREST API、`oac`インストーラ付き）。翌15日までにv0.3.0まで進んでいます。使う側の変化は、マネージドエージェント基盤をベンダー契約なしに自前で立てて試せるようになったことです。",
+   "url": "https://vibecoding.inc/articles/minimax-open-sources-openagentcore-persistent-managed-agent-runtime",
+   "date": "2026-12-15T10:03:24.799000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**LangChain 1.7.0、個人情報をストリームや保存の前にマスク**",
+   "summary": "12月15日公開のlangchain 1.7.0では、PIIミドルウェアの出力がストリーミングや永続化の前に秘匿化されるようになりました。ログや画面に個人情報がそのまま流れる事故を防ぎやすくなるのが使う側の変化です。あわせてエージェントのv3イベントストリーミング用フックが非推奨になったので、使っている場合は移行の確認が必要です。",
+   "url": "https://startupcorners.com/digest/oss-release-digest-2026-W51",
+   "date": "2026-12-15T10:03:24.234000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.347、過去PRでレビュー設定を試せる `/eval-builder` 追加**",
+   "summary": "12月14日公開の2.1.347で、有料プラン向けベータとして、過去のプルリクエストを使って `/code-review` の挙動をテストし、`REVIEW.md` の変更が効くか事前に確認できるようになりました。レビュー指示を勘で調整せず、自分のリポジトリで効果を測ってから入れられるのが使う側の変化です。あわせてmacOS/Linux/WSLでは、ホームフォルダやシステムフォルダを丸ごと消す `rm` をスクリプト内でも拒否する安全装置が入りました。",
+   "url": "https://ainews.met-ai.tech/en/n/zcS1KXItC2AL",
+   "date": "2026-12-15T10:03:23.759000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**SenseNova 6.9 Flash、3Dシーン生成とコード動画を入力100万トークン1元で**",
+   "summary": "SenseTimeが12月14日に発表した新モデルは、3Dシーンの作成・編集と、コードから動画を生成するCode2Video、エージェント作業を1つのモデルで扱えます。API料金は入力1元／出力4元（100万トークンあたり）と安く、3Dや動画生成を試すコストが大きく下がるのが使う側の変化です。",
+   "url": "https://signaldesk.news/sensetime-releases-sensenova-6-9-flash-for-3d-creation-code-generated-vi",
+   "date": "2026-12-15T10:03:23.098000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**SteamOS 3.10.2 Preview公開、ゲームのちらつき・クラッシュを修正**",
+   "summary": "12月14日22:57 UTCにPreviewチャンネルへ配信。Monster Hunter Wildsのちらつき（RDNA3）とOnimusha: Way of the Swordのクラッシュなど、3.10系で入った不具合が直りました。ただし3.10はまだ初期Previewで、安定版3.9.8で問題なければそのままが推奨です。",
+   "url": "https://newzmuse.com/news/steamos-3-10-2-preview-fixes-games-display-bugs-on-deck/",
+   "date": "2026-12-15T04:04:07.189000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文「KCert」：証明済み最適化だけでGPUカーネルを最大2.10倍速く**",
+   "summary": "AIエージェントに自由にカーネルを書かせる代わり、形式証明済みのコンパイラ変換の組み合わせだけを探索させる手法。PyTorch Eager比で幾何平均最大2.10倍、torch.compile比1.42倍速く、メモリ安全・競合なしが保証されます。エージェント探索のAPIコストも30〜41%下がったとのこと。速さと正しさを両立しやすくなります。",
+   "url": "https://arxiv.org/html/2612.18795",
+   "date": "2026-12-15T04:04:06.299000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**CircuitPython 11正式版、ESP32-S31対応とUSBホストが追加**",
+   "summary": "12月14日に安定版が公開。ESP32-P4／S31などでLVGLベースの新しいdisplayioが使え、ESP32-S2／S3ではUSBホストに対応、ESP32-S31自体もサポート対象に。手持ちの新しいマイコンで、画面表示やUSB機器接続をPythonから扱える範囲が広がりました。",
+   "url": "https://www.adafruitdaily.com/2026/12/14/the-python-on-microcontrollers-newsletter-circuitpython-11-is-here/",
+   "date": "2026-12-15T04:04:05.743000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Intel、神経テクスチャ圧縮TSNCをMITで公開——4Kテクスチャが最大約73%小さく**",
+   "summary": "Intelの例では4Kテクスチャ3枚が従来のブロック圧縮40MB→TSNC Lowで10.63MB（Highで20MB）に。ゲームのインストール容量やVRAM使用量を大きく減らせる可能性があります。NVIDIA／AMDのGPUでも動く設計で、高速経路はShader Model 6.10、フォールバックは6.2対応GPUで動作します。",
+   "url": "https://techorcoffee.com/blog/intel-tsnc-open-source-textures-up-to-18x-smaller-now",
+   "date": "2026-12-15T04:04:05.025000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Raspberry Pi Imager 2.1、root不要＋WPA3専用Wi-Fiに対応**",
+   "summary": "12月14日公開。アプリ全体を管理者権限で動かす必要がなくなり、書き込みだけを小さなヘルパーが担う形に。WPA3専用に設定したルーターでも、初回起動用のWi-Fi設定を事前に書き込めるようになり、ルーター側をWPA2混在に戻さずにヘッドレスセットアップできます（macOSは14.4以降が必要）。",
+   "url": "https://www.fosslinux.com/165514/raspberry-pi-imager-2-1-stops-running-as-root.htm",
+   "date": "2026-12-15T04:04:04.357000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**GitHub Copilot CLI 1.0.126、GPT-6.3 Astraが選べるように**",
+   "summary": "12月14日版で、アクセス権のあるアカウントはモデルピッカーからGPT-6.3 Astraを選べるようになりました。推論サマリーの詳しさも設定でき、スリープ復帰や回線断の直後の待ち時間が短縮。MCPの応答待ちで無限に固まる問題も直り、ターミナルでの作業が止まりにくくなりました。",
+   "url": "https://tesseract.dev/reports/coding-agents/copilot-cli/1.0.126/",
+   "date": "2026-12-15T04:04:03.659000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**DeepSeek-V4.1-Flash-1214公開、料金据え置きでエージェント作業が高速化**",
+   "summary": "12月14日公開の更新版は複数ツールを並列に呼べるようになり、長いエージェントタスクやPC操作をより速く終えられます。重みはMITライセンスで公開され、API料金は据え置き（オフピーク入力$0.15／出力$0.60 per 100万トークン、コンテキスト100万トークン）。同じ予算でより多くの作業を任せられるようになりました。",
+   "url": "https://www.posixai.com/blog/deepseek-v4-1-flash-1214-parallel-tool-calls-computer-use-mit-license",
+   "date": "2026-12-15T04:04:02.970000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Googleが12月14日、Geminiアプリ内に無料の自律エージェントタブを米国・カナダ・豪州・韓国で展開し始めました。1つの継続会話の中で朝のブリーフィング、Gmail返信の下書き、価格監視、Google Payでの購入、店舗への電話までこなし、機密操作は承認制です。なぜ話題かというと、MetaのMuse、AnthropicのClaude Duet、OpenAIのDotsに続く「常駐型パーソナルエージェント」競争が、無料・大規模配布の段階に入ったからです。日本展開は2027年初め以降の見込みです。",
+   "summary": "",
+   "url": "https://cryptobriefing.com/google-gemini-ai-agent-launch/",
+   "date": "2026-12-14T22:16:51.448000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "VS Code 1.150.0をRust＋GPUIで作り直したネイティブエディタで、Electronを使わない軽量さが売りです。12月13日にv1.150.0.1でWindows x64/arm64の安定版が初めて出て、GitHubでは1週間で約4,471スター増えて5,888スターに達しました。なぜ話題かというと、「VS Codeの使い勝手は欲しいがElectronの重さとAI機能はいらない」という開発者の不満に真正面から応えたプロジェクトだからです。ただしWindows版は未署名インストーラーなど粗さも残ります。",
+   "summary": "",
+   "url": "https://windowsforum.com/news/github-week-50-eight-trending-projects-and-their-windows-support-from-rscode-to-vodka.456835/",
+   "date": "2026-12-14T22:16:50.411000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "独自ドメインのレンタルサーバーメールをChatGPTやClaudeから検索・要約・返信下書きできる日本の新サービスで、12月10日に開始されました。1人月額500円（税込）でメールアカウント5件まで追加料金なし、送信と削除は初期状態で無効という安全寄りの設計です。なぜ話題かというと、Gmailの外部メール取り込み（POP）終了が2027年1月に迫る中、MCP経由でAIにメールを扱わせる代替手段として注目されているからです。",
+   "summary": "",
+   "url": "https://aitooltaizen.com/news/topics/japan/",
+   "date": "2026-12-14T22:16:49.650000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "ルビジウム原子集団を平面フォトニック回路と結合し、21フェムトテスラ/√Hzの感度を達成したナノフォトニックチップが12月11日にMicrosystems & Nanoengineeringで発表されました。約0.083Wで位相シフトを制御できる省電力設計で、なぜ話題かというと、実験室規模だった高感度磁気計測をチップ上に集積し、再構成可能な光・原子インターフェースとして汎用化した点です。医療・地質・量子センシングの小型化につながる可能性があります。",
+   "summary": "",
+   "url": "https://explorequantum.com/article/beihang-nanophotonic-chip-oist-helium-electron-sensing/",
+   "date": "2026-12-14T22:16:48.914000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**写真1枚から約3.3秒で手のアバターを生成する「InstantHand」**",
+   "summary": "UNISTの研究チームが発表したAIモデルで、手の位置・姿勢の検出を含めても約3.3秒でVR用の手アバターを作れ、従来技術より400倍以上速いと報告されています。精度指標PSNRも26.21dBで従来最高を上回ったとのこと。arXivプレプリント段階の研究です。",
+   "url": "https://dongascience.com/en/news/81387",
+   "date": "2026-12-14T22:05:02.481000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Raspberry Pi Imager 2.1——管理者権限なしでSDカードに書き込めるように**",
+   "summary": "これまでアプリ全体がroot／管理者権限で動いていましたが、書き込みだけを小さなヘルパーに分離し、GUI・CLIは通常ユーザーで動くようになりました。WPA3のみのWi-Fi設定にも対応。注意点として、macOSは14.4以降が必須になりました。",
+   "url": "https://fosswire.org/news/raspberry-pi-imager-21-drops-root-adds-wpa3-only-wi-fi-and-q",
+   "date": "2026-12-14T22:05:01.881000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Rust製zstdデコーダ「lamelle-zstd」0.1.0——顕微鏡画像タイルの展開がlibzstd比1.1〜1.4倍速**",
+   "summary": "libzstdとバイト単位で同じ出力になる純Rust実装で、AWSのx86-64／Graviton3では全スライド画像タイルのデコードが1.1〜1.4倍速かったと報告されています。大きな病理画像などを扱うアプリでは、表示待ちの短縮につながる可能性があります（Rust 1.99以降が必要）。",
+   "url": "https://crates.io/crates/lamelle-zstd",
+   "date": "2026-12-14T22:05:01.174000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Linuxカーネル安定版5本が同時リリース——古いLTSを使っていても修正を取り込める**",
+   "summary": "最新安定版7.3.9（509パッチ）に加え、LTSの6.18.68／6.12.122／6.6.165／6.1.195が出ました。新機能ではなくバグ・セキュリティ修正の取り込みが中心なので、利用者はディストリビューションの通常更新で受け取る形になります。古いLTSのまま運用している環境ほど更新の価値があります。",
+   "url": "https://www.linuxcompatible.org/story/linux-kernel-739-and-four-lts-releases-drop-in-sevenminute-window/",
+   "date": "2026-12-14T22:05:00.643000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code v2.1.347——過去PRでレビュー設定を検証でき、危険な `rm` をブロック**",
+   "summary": "有料プラン向けベータの `/eval-builder` で、過去のPRに対して `/code-review` を試し、`REVIEW.md` の変更が効くか測れるようになりました。ホームやシステム直下を消す `rm` のガードも追加。一方で破壊的変更が5件あるので、更新前に確認をおすすめします。",
+   "url": "https://aicoder.com/news/news-20261215-claude-code-2-1-347-eval-builder-desktop-oidc",
+   "date": "2026-12-14T22:05:00.046000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Fish Audio、音声エージェント「Realtime1-Mini」の重みを公開——ホストAPIは会話1時間あたり1.20ドル**",
+   "summary": "電話のように聞きながら話せる全二重の音声エージェントで、総35Bパラメータのうち推論時に動くのは3Bだけ。OpenAI Realtime互換のWebSocket APIなので、既存クライアントは接続先とモデル名の変更で試しやすくなりました。自前ホスト用に重みも公開されていますが、音声出力（TTS）は別途組み合わせる必要があります。",
+   "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+   "date": "2026-12-14T22:04:59.452000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -248,238 +480,6 @@
    "summary": "",
    "url": "https://founderpaths.com/blog/google-gemini-agent-workspace-claude-openai-december-2026/",
    "date": "2026-12-13T22:16:28.108000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "中国科学技術大学のチームが、プラセオジムをドープした結晶内の導波路キャビティを使う集積量子メモリで、保存・取り出し効率90.2±0.4%、時間ビン量子ビットでの忠実度99.3%を達成したと報告しています。能動体積は約1.2×10⁻³ mm³と従来より約3桁小さく、1チップに多数チャネルを高密度集積できる可能性が話題です。光の量子情報を一時保存するメモリは量子ネットワークや誤り訂正の要になるため、90%の壁を越えた点が注目されています。",
-   "summary": "",
-   "url": "https://phys.org/news/2026-12-quantum-memory-efficiency-benchmark.html",
-   "date": "2026-12-13T22:16:27.581000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamクライアントBeta、耐量子暗号ML-KEMに対応**",
-   "summary": "12月8日のBetaで、Steamとの常時接続の鍵交換にポスト量子暗号ML-KEMが使えるようになりました。プレイヤー側の設定は不要で、Beta参加者は自動で将来の量子コンピュータ前提の盗聴に強い接続へ移行できます。安定版への時期は未発表です。",
-   "url": "https://www.gamingonlinux.com/2026/12/valve-readies-up-steam-for-the-post-quantum-world/",
-   "date": "2026-12-13T22:04:56.728000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**AI科学者、シミュレーション87%→実機7%（AISLE）**",
-   "summary": "9モデルに実ラボ機器で4,303回の実験をさせたプレプリント。最適化タスクの成功率がシミュレーション87%から実機7%に落ち、主因は検出器の飽和や測定ノイズをシミュレータが持たないことでした。研究でAIエージェントを使う側には、シミュレーションのスコアをそのまま実機性能と読めない、という具体的な警告になります（査読前）。",
-   "url": "https://arxiv.org/abs/2612.09490v1",
-   "date": "2026-12-13T22:04:56.186000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-P4で動く5.7MiBのタッチデスクトップOS「ESP32-OS」**",
-   "summary": "KolibriOSの仕組みをRustで再実装し、Wi-Fi 6・JS対応ブラウザ・Doom・Quakeまで入れて3.5秒で起動するそうです。安いRISC-Vタッチボードでも、Chrome/Edgeから書き込むだけで即起動の画面付き端末にできるのが使う側の変化です。",
-   "url": "https://lockergnome.com/esp32-os-kolibrios-rust-desktop-doom-quake-esp32-p4/",
-   "date": "2026-12-13T22:04:55.544000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**libcompress：Dart純正実装でzstd/Brotli等が使える**",
-   "summary": "LZ4・Snappy・gzip・DEFLATE・Zstd・Brotliをネイティブ依存なしの純Dartで実装したパッケージが更新されました。Flutter/Dartアプリ側の変化は、プラットフォームごとのネイティブライブラリ同梱なしに、zstdレベル1〜22やBrotli品質1〜11の圧縮をそのまま組み込めることです。",
-   "url": "https://pub.dev/packages/libcompress",
-   "date": "2026-12-13T22:04:54.938000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linux 7.5でNouveauがNVIDIA Volta系GV11Bに対応へ**",
-   "summary": "これまでプロプライエタリドライバ頼みだったVolta世代GPUが、オープンソースドライバ側でも使える見込みになりました。古いNVIDIAカードをLinuxで延命したい人には、閉じたドライバのサポート終了に縛られにくくなる変化です（マージウィンドウで採用されれば7.5入り）。",
-   "url": "https://elph.ru/en/news/nouveau-poluchit-podderzhku-grafiki-nvidia-gv11b-v-linux-7-5/",
-   "date": "2026-12-13T22:04:54.321000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**scikit-learn 1.10.0公開、カテゴリ変数をそのまま木モデルへ**",
-   "summary": "決定木・ランダムフォレストがカテゴリ特徴をネイティブに扱えるようになり、事前のone-hot化などの前処理を減らせます。Poisson/Gamma/Tweedie回帰にはL1・Elastic-Net正則化も追加。対応はPython 3.12〜3.15（free-threaded含む）なので、3.11以下は先にPython更新が必要です。",
-   "url": "https://pypi.org/project/scikit-learn/1.10.0/",
-   "date": "2026-12-13T22:04:53.783000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Copilotに「判定専用モデル」が追加、全プランでプレビュー**",
-   "summary": "GitHub CopilotのSDK/CLIから、yes/no・選択・スコアリングを最大32問まとめて投げて確率で返してもらえるようになりました。エージェントの途中の小さな分岐（レビュー要否、ツール選択など）で、フルなチャット1ターン分のコストと待ち時間を払わずに済むのが使う側の変化です。",
-   "url": "https://growthengineer.ai/news/github-copilot-adds-decision-models-and-programmatic-tool-calling",
-   "date": "2026-12-13T22:04:52.982000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Inkling 2 Mini Base、Apache 2.0で重み公開**",
-   "summary": "Thinking Machines Labが、チャット用調整前の素のモデル（26.4B、ループ3回で有効5.4B）を公開しました。使う側の変化は、完成品のAPIを借りるだけでなく、32GB GPU 1枚で自分の用途向けに後段学習や実験を回せるようになったこと。安全調整は入っていないので、公開サービスに載せる場合は自前でフィルタが必要です。",
-   "url": "https://pongo.fyi/stories/thinking-machines-lab-releases-apache-2-0-weights-for-inkling-2-mi-2026-12-13",
-   "date": "2026-12-13T22:04:52.200000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**GE-Proton 11-18は使用注意、Steam Deckでは前版へ戻すのが安全**",
-   "summary": "12月12日公開のGE-Proton 11-18は必要なパッチ欠落で「bugged」扱いになりました。強制使用しているゲームは互換性設定で動作していた前バージョンへ戻すことで、再インストールなしに回避できます。",
-   "url": "https://binxforge.com/news/ge-proton-11-18-steam-deck-warning",
-   "date": "2026-12-13T16:03:22.729000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**Mini-Frontier-Lab：最強エージェントでも専門家水準は3.4%**",
-   "summary": "Metaの新ベンチマーク（29タスク）では、8つのフロンティアエージェントの最良でも専門家水準到達は3.4%にとどまりました。AI研究の自動化を任せる際は、まだ人の検証が不可欠という目安になります。",
-   "url": "https://wisevoter.com/world/2026/12/13/meta-benchmark-ai-agents-llm-training-research",
-   "date": "2026-12-13T16:03:22.004000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-P4ボードが単体PCに、BMDSがHDMI＋キーボード対応OSを提供**",
-   "summary": "Olimex ESP32-P4-PC（360MHzデュアルコアRISC-V、PSRAM 32MB）にHDMI・USBキーボード／マウス・Ethernetを繋ぐだけで、ウィンドウやエディタ付きの自給自足PCとして使えます。",
-   "url": "https://headlinesbriefing.com/dev/hacker-news/bmds-dos-like-os-launches-for-olimex-esp32-p4-pc-3360dfdf",
-   "date": "2026-12-13T16:03:21.307000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Cosmopolitan 5.0、1つの実行ファイルがLinux/macOS/Windows/BSDで動く**",
-   "summary": "静的リンクした単一バイナリを配るだけで複数OSに対応できるようになり、OSごとのビルド・配布の手間が減ります。ISCライセンスで利用できます。",
-   "url": "https://grom.press/en/read/cosmopolitan-50-released-a-single-executable-for-linux-macos-windows-and-bsd-57a9182aaf4e/",
-   "date": "2026-12-13T16:03:20.608000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**orjsonに未修正の脆弱性、代替フォークへの移行が推奨**",
-   "summary": "広く使われるPython用JSONライブラリorjsonで5件の脆弱性が公表されましたが、12月13日時点で修正版は未提供です。API互換の修正フォークmeteorjsonへ置き換えることで、コード変更を最小限に抑えて対策できます。",
-   "url": "https://centoculus.com/blog/orjson-python-library-unpatched-code-execution-flaws",
-   "date": "2026-12-13T16:03:19.920000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Pi 1.10.0、無料で使えるローカル実行のコーディングエージェント**",
-   "summary": "Piは自分のPCで動き、好きなモデルを選んでファイル読み書きやシェル実行を任せられます。ライセンス費用は0円で、ローカル推論ならAPI代も不要（Node.js 22.19以降が必要）。",
-   "url": "https://dvnc.dev/blog/pi-coding-agent",
-   "date": "2026-12-13T16:03:19.266000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**GPT-6.3 Astra登場、料金据え置きで24時間級の自律作業へ**",
-   "summary": "OpenAIの新フラッグシップは音声・動画を直接理解でき、Persistent Modeで1つの課題に24時間以上取り組めます。開発者料金は入力100万トークン8ドル／出力40ドルと据え置きで、ChatGPT有料プランの利用上限は3倍になりました。",
-   "url": "https://pakhtundigital.com/openai-unveils-a-surprising-new-ai-model/",
-   "date": "2026-12-13T16:03:18.688000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "LangChainが12月9日に出した、常時稼働する「永続エージェント」向けのマネージド基盤です。OSSのDeep Agentsハーネスに、永続実行・状態保持、ユーザー/エージェント単位のメモリ、スケジュール、サンドボックス、Slack/メール等のチャネル、人間の承認待ちで止まって再開できる仕組みを束ねています。話題なのは、単発タスクではなく目標を持って長期間働き続けるエージェントが前提になり、その配管（メモリ・再開・認証・監視）を自前で作る負担を肩代わりする層が商品化され始めた点です。現在ベータでPlusは月39ドル/席。",
-   "summary": "",
-   "url": "https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05",
-   "date": "2026-12-13T10:16:36.042000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "LinuxもCUDAもNVIDIAドライバもなしに、UEFIから直接起動してRTX 3090一枚でQwen4-35B-A3Bを動かす、純x86-64アセンブリ（NASM＋手書きGPU SASS）のベアメタルAI OSです。プロジェクト公称で64Kコンテキストを22GB VRAMに収め145〜150 tok/s。話題なのは、OS・ドライバ・ランタイムという通常のスタックを全部剥がして「モデルを動かすのに最低限必要なソフトは何か」を極限まで削った実験で、GitHubでも急速にスターを集めている点です（数値は作者測定で独立検証はこれから）。",
-   "summary": "",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "date": "2026-12-13T10:16:35.360000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "声を出さずに口だけ動かす「サイレントスピーチ」を、イヤーカップ内の低電力無線センサーで読み取ってテキスト・AIプロンプト・コマンドに変換するヘッドホンです。12月1日にステルスを脱し9,350万ドル調達、Founder Editionは499ドル（予約金99ドル返金可）で出荷は2027年秋予定・米国限定。話題なのは、キーボードでも音声でもない第三の入力として、公共の場で無音のままAIに指示したりコードを書いたりする使い方を狙っている点です。",
-   "summary": "",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261201sf09052/tacit-launches-the-worlds-first-platform-for-silent-speech",
-   "date": "2026-12-13T10:16:34.621000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "EPFLが、光そのもので光学状態をプログラムできる再構成可能なフォトニックデバイスを実証しました。ニオブ酸リチウムのリング共振器の中で光を循環させ、通常は邪魔者扱いの光屈折効果でパターンを「書き込む」仕組みで、書いた状態は光を切っても時間オーダーで保持され、消去・再書き込みも可能です。話題なのは、ヒーターや配線による制御なしに光チップを設定できる道が開け、省電力で柔軟なフォトニック回路やミリ波→光変換のチューニングにつながる点です。",
-   "summary": "",
-   "url": "https://actu.epfl.ch/news/a-photonic-device-that-can-be-programmed-with-ligh/",
-   "date": "2026-12-13T10:16:33.940000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamクライアントBeta：Deckのコントローラー/タッチ不具合を修正**",
-   "summary": "12月12日のBeta更新で、Deck向けでない汎用コントローラー設定が候補に混ざる問題、オフライン起動時にデスクトップ設定が読み込まれない問題、外付けコントローラーを外した後にタッチがマウスクリック状態で固まる不具合などが直りました。現時点ではBetaチャンネルのみで、安定版ユーザーは検証完了待ちです。",
-   "url": "https://aifeed.cc/article/20261212/steam-client-beta-update-released-fixes-for-controller-config-browser",
-   "date": "2026-12-13T10:05:13.057000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**2ホップで学んだ推論が2,048ホップまで伸びた（arXiv:2612.15632）**",
-   "summary": "重み共有のループ型Transformerに「待機状態の一貫性」というラベルなし目的を加えると、2ホップの答えだけで学習しても、訓練深さの1,024倍先まで外挿でき、2,048ホップで精度99.92%を記録したという報告です。少ない深さの教師データで長い多段推論を扱える可能性があり、推論モデルの学習コストを下げる方向の結果です。",
-   "url": "https://aiqbench.com/en/news/items/when-do-two-hops-suffice-learning-reusable-composition-in-looped-transformers-gus35i",
-   "date": "2026-12-13T10:05:12.445000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32/Arduino/Pico等のピン配置図ライブラリが140枚に拡大**",
-   "summary": "組込ボードのピン配置リファレンス「Black Wire」が12月13日更新で、45件追加・91件改訂、計140枚のピンシートになりました。ESP32・Arduino・Raspberry Pi・RP2040/RP2350など11ブランド分をオフラインでも参照でき、配線時にデータシートを探し回る手間が減ります。",
-   "url": "https://github.com/valleytechsolutions/black-wire-pinouts",
-   "date": "2026-12-13T10:05:11.667000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**実測：Brotli 11はgzipより21.5%小さいが110倍遅い**",
-   "summary": "実在のトップページ310件（中央値129KB）で測った比較が公開されました。事前圧縮できる静的ファイルならBrotli 11で転送量をgzip比21.5%削減、動的生成ならBrotli 4が同速度で4%小さく、zstd 3は約3倍速い代わりに2.4%大きい、という使い分けが数値で示されています。サイト配信の圧縮設定を見直す材料になります。",
-   "url": "https://www.becreativeltd.com/blog/brotli-vs-gzip-vs-zstd/",
-   "date": "2026-12-13T10:05:09.326000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**wxWidgets 3.4.0：4年ぶりの安定版、Windowsでダークモード対応**",
-   "summary": "C++のクロスプラットフォームGUIライブラリwxWidgetsが、3.2系開始から4年以上ぶりの新安定版3.4.0を出しました。使う側の変化は、Windows（MSW）で初の安定版ダークモード対応、WebP画像対応、HiDPIとIME周りの改善。対応ツールチェーンもMSVS 2026・gcc 16・clang 23・macOS 27まで広がり、古いGUIアプリの延命・移行先として選びやすくなりました。",
-   "url": "https://newscrawler.org/en/e/wxwidgets-3-4-0-released-first-stable-version/",
-   "date": "2026-12-13T10:05:08.737000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Django-Bolt 0.14.0：DjangoのAPIをRustサーバーで高速化**",
-   "summary": "型付きハンドラを普通のDjangoプロジェクトに書く形のまま、実行はRust製サーバーに任せるフレームワークの新版がPyPIに公開されました。公称ベンチではJSONルート324,493 req/s（8プロセス・100接続）、1KB JSONではFastAPI比5.8倍。Python 3.12以上・Django 5.2以上が必要で、まだ0.xのためマイナー更新でAPIが変わる点には注意。",
-   "url": "https://pypi.org/project/django-bolt/0.14.0/",
-   "date": "2026-12-13T10:05:08.021000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Codeの中からCodexにレビューを頼める公式プラグイン**",
-   "summary": "OpenAI公式のCodexプラグインを入れると、Claude Codeを離れずに `/codex:review` で読み取り専用レビュー、`/codex:adversarial-review` で設計への反証チェック、`/codex:rescue` で作業の引き継ぎができます。要Node.js 18.18以上とChatGPTアカウント（無料プラン可）またはAPIキー。別モデルの目で二重チェックする運用が、ターミナルを行き来せずに済むようになります。",
-   "url": "https://daily.rclabs.in/i/codex-skill-for-claude-code-how-to-use-both-ai-coding-agents-together-2f6cc7",
-   "date": "2026-12-13T10:05:07.401000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Claude Duet、待ち行列なしで153か国に開放**",
-   "summary": "Anthropicの先回り型エージェントClaude Duetが研究プレビューを終了し、Pro/Max/Ultra/Team加入者は追加料金なしで使えるようになりました（日本含む153か国、EEA・英国・スイスは未対応）。受信箱やカレンダーを見て作業を先回りで始めるタイプで、iOS/Android/Mac/Web対応。Teamプランは12月17日に自動で有効化されるので、管理者は意図しない有効化を避けたい場合に設定確認を。",
-   "url": "https://i10x.ai/news/claude-duet-general-availability-153-countries-team-plans-december-17",
-   "date": "2026-12-13T10:05:06.804000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**『Dying Light』系DLC2種が12月13日まで無料：合計約20ドル分**",
-   "summary": "『Dying Light』のHellraidと『Dying Light: The Beast』のAction Hero Essentialsが、各9.99ドル相当のところ期間限定で無料配布中です。期限は12月13日までと報じられているので、対象タイトルを持っている人は今日中に受け取っておくのが安全です（遊ぶには本体が必要です）。",
-   "url": "https://gamerant.com/dying-light-free-dlc-promo-dec-2026/",
-   "date": "2026-12-13T04:05:00.285000+00:00"
   }
  ]
 }
