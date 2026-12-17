@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-17T10:16:42.337000+00:00",
+ "generated_at": "2026-12-17T16:03:49.573000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール2026開始、2027年1月4日まで**",
+   "summary": "12月17日10時（太平洋時間）から18日間開催で、Steam Awards 2026の投票も同時開始（投票は1月2日まで）。ウィッシュリスト品が20%以上割引になると通知メールが届くので、欲しいゲームを安く買うチャンスです。Steam Deck本体の割引は未発表です。",
+   "url": "https://www.kaowpodz.com/news/steam-winter-sale/",
+   "date": "2026-12-17T16:03:49.573000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**arXiv新着：自然言語でLLMを専門化する「Model Specializer」ほか3件**",
+   "summary": "専門家のデータでLLMを調整するエージェント型手法で、敵対的ユーザー150回テストでは事前条件と監査で失敗率が15%→5%に低下。プログラミングなしで自社データ向けモデルを作る道が具体化してきました（いずれもプレプリント）。",
+   "url": "https://tiwen.com/news/en/tech/arxiv-16.html",
+   "date": "2026-12-17T16:03:48.878000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**GigaDevice、GD32向けにエッジAI自動デプロイツールを発表**",
+   "summary": "12月17日の開発者サミットで、モデル作成から実機へのワンクリック配置までを自動化するGD32 DevSuite／Embedded AI／AutoMLなどを公開。シミュレーションで作ったAIをマイコン実機へ移す手作業が減り、組込AIの試作が速くなります。",
+   "url": "https://ai123.com/newshub/21096",
+   "date": "2026-12-17T16:03:48.174000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**RoadRunner 3.5.0、HTTP圧縮がBrotli対応の統一ミドルウェアに**",
+   "summary": "gzip／zstdを個別設定していた構成が `compression` 1つにまとまり、ブラウザのAccept-Encodingに応じてzstd→Brotli→gzipの順で自動選択されます。PHPアプリの転送量を減らしつつ、設定ミスも減らせます（移行時は設定名の変更が必要）。",
+   "url": "https://rescuephp.com/news/roadrunner-3-5-0-brotli-compression-middleware-amqp-1-0-jobs-driver-activemq-art",
+   "date": "2026-12-17T16:03:47.243000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**OSS「Lampas」、1.6兆パラメータモデルを7か国11枚のGPUで分散実行**",
+   "summary": "Apache-2.0で公開され、DeepSeek V4 Proを欧州7か国のRTX PRO 6000×11枚で中央値17.8 tokens/秒で動かしたと報告されています。巨大モデルを1か所の巨大クラスタなしで試せる選択肢が広がります（同時接続時の性能やプライバシー保証は未検証）。",
+   "url": "https://news.aistacksignal.com/trillion-gpus",
+   "date": "2026-12-17T16:03:46.765000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python 3.16.0 alpha 3が公開、正式版は2027年10月5日予定**",
+   "summary": "Noneのときの代替値を書く新しい `??` 演算子や高速化されたuuidなどが入っています。alphaは本番用ではありませんが、今のうちに試せば将来のコードを短く書ける書き方を先取りできます。",
+   "url": "https://tecadmin.net/python-3-16-release-date-features/",
+   "date": "2026-12-17T16:03:46.074000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**OpenCode 2.6.0、Electronを捨てて最大100倍高速に**",
+   "summary": "デスクトップ／Web版がRust製のネイティブ実装になり、Windowsではメモリ使用量がCPU 40MB・GPU 90MB程度まで低下、インストーラも最大40%小さくなりました。低スペックPCでもAIコーディングツールを常駐させやすくなります。",
+   "url": "https://www.havoptic.com/r/opencode-2.6.0",
+   "date": "2026-12-17T16:03:45.289000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Google、サイバー防御専用AI「Gemini Titanium」を発表**",
+   "summary": "一般公開ではなく承認済みパートナー向けですが、検証ではChromiumの未知の脆弱性を140件発見。普段使うChrome側の穴が先回りで見つかり、修正されやすくなるのがユーザー側の変化です。料金は入力100万トークン6ドル／出力30ドルとされています。",
+   "url": "https://news.yahoo.co.jp/articles/80a1f593ecd9f61eaee10a986565363464d947f4",
+   "date": "2026-12-17T16:03:44.687000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "テキスト・画像・音声・動画・PDFに対して確率スコアを返す判定専用モデル。料金は入力100万トークンあたり$0.10、出力は無料で、AI Studioに無料枠もあります。エージェントの分岐やモデレーションを、通常のLLM生成より速く安く回せるようになります。",
    "url": "https://www.talkandroid.com/540867-gemini-decision-2-google-decision-model/",
    "date": "2026-12-16T10:03:38.712000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamOS 3.10.2 Preview：ゲームのクラッシュ・ちらつき修正とWi-Fi復帰の高速化**",
-   "summary": "Previewチャンネル向けに、Onimusha: Way of the SwordのクラッシュやMonster Hunter Wildsのちらつきが直り、スリープ復帰時のWi-Fi接続も速くなりました。カーネルは7.3.5へ。ただし早期Previewで不具合の可能性があり、安定重視なら3.9系のままが無難です。",
-   "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-9-beta-and-steamos-3-10-2-preview-bring-lots-of-fixes/",
-   "date": "2026-12-16T04:04:07.177000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文：同じ512KBでも認識できるクラス数が2,048→8,192に（arXiv:2612.20510）**",
-   "summary": "オンデバイスの画像認識で、クラスごとの代表ベクトルを4bit化しても精度がほぼ落ちない量子化方法が示されました。ハードウェアを変えずに、1MB未満のモデルへ載せられるカタログが約4倍に。マイコンやエッジ機器で、後から認識対象を増やしやすくなる結果です。",
-   "url": "https://mekawire.com/papers/prototype-quantisation-for-on-device-open-vocabulary-recognition-proto-2612-20510",
-   "date": "2026-12-16T04:04:06.675000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**CircuitPython 11.0.0：ESP32-P4の動画やUSBホストに対応し、RAMも節約**",
-   "summary": "表示まわりが広がり、ESP32-S2/S3でUSBホスト、ESP32-P4で初期の動画対応が入りました。コンパイル済み.mpyをドライブから直接importできるようになり、メモリの少ないボードでも大きなプログラムを載せやすくなります。Windows/macOS/Linuxで動くデスクトップ版もあり、実機なしで試せます。",
-   "url": "https://techqorly.com/article/119",
-   "date": "2026-12-16T04:04:05.442000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**JPEG XLがChrome 155とFirefox 158で標準有効に：写真がJPEGより30〜50%小さく**",
-   "summary": "Safari 17+に続き主要ブラウザで表示できるようになり、WebでJPEG XLを配る現実味が増しました。既存JPEGの無劣化再圧縮では約20%縮小でき、元に戻すことも可能。遅い回線でも段階的にきれいなプレビューが出るので、写真中心のサイトは容量と表示速度を両方改善しやすくなります。",
-   "url": "http://imgdeliver.io/blog/jpeg-xl-chrome-155-firefox-158",
-   "date": "2026-12-16T04:04:04.703000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Eclipse S-CORE 1.0：車載ECU向けミドルウェアがApache 2.0で公開**",
-   "summary": "BMWやMercedes-Benzなど30社超が開発する、高性能ECU向けの共通基盤が1.0になりました。Linux（x86_64/AArch64）などで検証済みで、メーカーごとに作り直していたOSと車両アプリの間の層を、オープンソースの共通部品として再利用できるようになります。ただし量産の安全認証は採用側の責任のままです。",
-   "url": "https://sdvsector.com/news/2026-12-16-eclipse-s-core-1-0-open-source-ecu-middleware",
-   "date": "2026-12-16T04:04:04.110000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python 3.16.0 alpha 3：Noneのときだけ使う ?? 演算子が入りました**",
-   "summary": "`value ?? fallback` と書けば、0や空文字ではなくNoneのときだけ代替値を使う処理が短く書けます。正規表現も入れ子集合やUnicodeプロパティ指定に対応し、uuid4()/uuid7()生成はマイクロベンチで約15〜30倍高速化。まだテスト用プレビューで、本番利用は非推奨です。正式版は2027年10月5日予定。",
-   "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
-   "date": "2026-12-16T04:04:03.284000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Codex CLI 0.178.0：目標を追い続ける /goal と、支出警告が追加**",
-   "summary": "新しいチャットでは対象アカウントでGPT-6.3 Astraがデフォルトになり、/goal＋/persistentで長時間タスクを継続させながらTabで途中指示も出せるようになりました。/statusには月額支出が表示され、予算の70%と85%で警告が出るので、エージェントを回しっぱなしにしたときの請求の見通しが立てやすくなります。",
-   "url": "http://vibecoding.inc/articles/openai-releases-codex-cli-0-178-0-with-persistent-mode-goals-and-spend-alerts",
-   "date": "2026-12-16T04:04:02.645000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Google、Gemini Decision 2を公開：分類・採点が120〜170msで、出力料金は無料のまま**",
-   "summary": "文章を生成するのではなく、選択肢ごとの確率を1回で返す専用モデルが更新されました。テキスト・画像・音声・動画・PDFに対応し、コンテキストは256K。料金は入力100万トークンあたり0.10ドル、出力0ドルで据え置き、AI Studioには無料枠もあります。モデレーションやルーティングのような判定処理を、LLM呼び出しより速く安く済ませやすくなります。",
-   "url": "https://aiweekly.co/alerts/googles-gemini-decision-2-ties-for-1-on-decision-index-at-79",
-   "date": "2026-12-16T04:04:02.012000+00:00"
   }
  ]
 }
