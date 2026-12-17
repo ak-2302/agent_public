@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-16T16:04:19.407000+00:00",
+ "generated_at": "2026-12-16T22:16:53.714000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "数時間〜数日動き続けるエージェントチーム向けのApache-2.0 TypeScriptランタイムです。クラッシュ復旧、共有予算、ベクトルDBなしの長期メモリ、ローカル可視化スタジオ、33モデルプロバイダと400超のOSSコネクタを掲げ、12月10日の1.0から15日に1.3まで急速に更新されています。長時間エージェントを「落ちても再開でき、コストと記憶を管理できる」基盤として作る方向性が話題です。",
+   "summary": "",
+   "url": "https://i10x.ai/news/future-agi-omega-open-source-agent-framework-test-claims-exactly-once",
+   "date": "2026-12-16T22:16:53.714000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "RustプログラムをLean 4で形式検証するGoogleのオープンソースalphaです。プログラム・仕様・証明を照合し、証明済み／仮定／不正を分けたレシートを出します。`cargo anneal verify`のように型検査の延長で契約を機械検証し、unsafe Rustやメモリ安全性以外の正しさまで広げる狙いが、AI生成コードの信頼性議論と重なって注目されています。現状はポインタなしスカラー中心の限定範囲です。",
+   "summary": "",
+   "url": "https://github.com/google/anneal",
+   "date": "2026-12-16T22:16:52.989000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "12月15日に公開されたAI動画生成モデルで、音声付きで最大60秒（ベータ）・最大40ショット・最大2Kの動画を一括生成でき、0.1秒単位のタイムスタンプ指示でカットや台詞、音楽を配置できます。Artificial Analysisでtext-to-video首位・image-to-video同率首位とされ、短い無音クリップをつなぐ従来方式から「音も含めた1シーン生成」へ進んだ点が話題です。Web・モバイル・APIで利用可能です。",
+   "summary": "",
+   "url": "https://www.businesswire.com/news/home/20261214033128/en/PixVerse-Unveils-V7-Frontier-AI-Video-Model-With-Greater-Speed-Precision-and-Lower-Cost",
+   "date": "2026-12-16T22:16:52.339000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "ガイドRNAを2つに分割して協調させることで、1塩基レベルの遺伝子変異を高感度かつ高特異度で検出する新手法です。12月15日に発表され、膵臓がん細胞のKRAS G12D/G12C変異の判別やSARS-CoV-2・リーシュマニアの検出で実証されました。従来法の誤検出を抑えつつ感度を落とさない点が、がん・感染症の分子診断や個別化医療への応用として注目されています。",
+   "summary": "",
+   "url": "https://www.ibsgranada.es/en/un-avance-en-la-tecnologia-crispr-desarrollado-por-investigadores-del-ibs-granada-abre-nuevas-posibilidades-para-el-diagnostico-del-cancer-y-las-enfermedades-infecciosas/",
+   "date": "2026-12-16T22:16:51.675000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセールは日本時間12月18日3時開始、1月5日3時まで**",
+   "summary": "Steam Winter Sale 2026は太平洋時間12月17日10時（日本時間12月18日3時）に始まり、2027年1月4日太平洋時間10時（日本時間1月5日3時）までです。欲しいゲームは今買わず、セール開始後に価格を確認するのがお得です。Steam Deckなどハードウェアの割引は確認されていません。",
+   "url": "https://steamdeckmachine.com/posts/steam-winter-sale-2026-dates-start-time-steam-deck/",
+   "date": "2026-12-16T22:04:36.883000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**CASCADE：強いモデルの技能メモを安いモデルが読むと成功率72.8%→96.6%**",
+   "summary": "Nature Machine Intelligence掲載の研究では、研究エージェントが検証済みの解法を技能として保存し、安いGPT-4.1-miniがそれを読むことで、材料・化学116タスクの成功率が72.8%から96.6%に上がりました。毎回高価なモデルで解かなくても、蓄積した手順を再利用してコストを下げられる可能性を示します。",
+   "url": "https://allatra.media/ai-tech/ai-tech-cascade-agentic-skill-memory",
+   "date": "2026-12-16T22:04:36.195000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Talaria 7：Wi-Fi 7＋Bluetooth＋GNSSを1チップに、小型ウェアラブル向け**",
+   "summary": "InnoPhase IoTがTalaria 7を発表しました。トライバンドWi-Fi 7、Bluetooth 6.3、Thread/Zigbee/Matter、ソフトウェアGNSS、Cortex-M33を1チップにまとめ、別チップやホストCPUを減らして基板面積と待機電力を抑えられます。サンプルは2027年第2四半期、量産は2027年末予定です。",
+   "url": "https://innophaseiot.com/press-releases/innophase-iot-unveils-the-worlds-smallest-tri-band-wi-fi-7-connected-mcu-with-bluetooth-and-gnss/",
+   "date": "2026-12-16T22:04:35.474000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**ilogs：LLMを使うロスレス圧縮がpaq8px比26倍速・1.4倍縮む**",
+   "summary": "オープンソースのilogsが公開されました。小型化したQwen3-0.6Bと圧縮エンジンを組み合わせ、エージェントログやWikipediaデータでpaq8px -8比26倍速、圧縮率は1.4倍良くなったと報告されています。ログを小さく速く保存したい場面で、重い高圧縮を現実的に試せるようになります。",
+   "url": "https://dailyai.report/story/2586dbe3-1104-4faa-af65-97d61310a276",
+   "date": "2026-12-16T22:04:34.817000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**X.Org Server 26.1：5年ぶりのメジャー更新、XWaylandも同時公開**",
+   "summary": "X11環境を使い続けている人向けに、X.Org Server 26.1とXWayland 26.1が12月16日に公開されました。ビルドはMesonのみになり、仮想画面用Xvfbの対応も広がります。実際に使える時期は各Linux/BSDディストリビューションのパッケージ化次第です。",
+   "url": "https://yazilimciningunlugu.com/en/news/5901e3e9bdd156e80610b2f8dae99a9e197bfe9e",
+   "date": "2026-12-16T22:04:34.181000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Hugging Face tokenizers 1.0：Pythonで最大50倍速く、wheelも小さく**",
+   "summary": "tokenizers v1.0.0が公開され、0.23比でエンコードが最大50倍速くなりました。トークンIDは99.99%同じなので、既存モデルの前処理をほぼそのまま高速化できます。Python wheel内のネイティブライブラリはLinux/macOSで2.1分の1に小さくなり、16プラットフォーム向けに配布されます。`pip install -U tokenizers`で更新できます。",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "date": "2026-12-16T22:04:33.591000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.349：MCPサーバーのイベント購読がベータ追加**",
+   "summary": "12月16日公開の2.1.349では、MCPサーバーからのイベントを購読できるようになり（Pro/Max/Ultraでオプトインベータ）、外部ツールの変化を作業中に受け取りやすくなります。Claude APIドキュメントを検索する組み込みプラグインも追加され、調べながら実装する手間が減ります。",
+   "url": "https://tesseract.dev/reports/coding-agents/claude-code/2.1.349/",
+   "date": "2026-12-16T22:04:31.808000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Google Lyria 4：最大5分の曲を1回0.10ドルで生成・部分編集**",
+   "summary": "音楽生成モデルLyria 4が使えるようになりました。45秒〜5分の曲をAPI 1リクエスト0.10ドルで作れ、気に入らない区間や楽器だけを直す編集も1回0.10ドルです。曲全体を作り直さずに済むので、試行錯誤のコストが見通しやすくなります（APIは有料枠のみ）。",
+   "url": "https://ai.vi.ki/lyria-4-release",
+   "date": "2026-12-16T22:04:31.061000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "12月14日にChatGPTのmacOSアプリへ追加されたSkydiveは、画面をライブ映像で見ながらクリックや入力を進めるため、話し終わる前に作業を始められます。OpenAIの測定ではベンチマーク課題が約11分から約2分に短縮。使う側の変化は、PC操作を任せて後で確認する形から、声で指示しながらその場で方向修正できる形になったことです。対象はEEA・英国・スイス以外のProと世界中のBusiness Premiumで、Windows版はまだありません。利用枠はChatGPT/Codexと共通で、Pro 100なら週約5時間が目安です。",
    "url": "https://finlume.me/posts/openai-skydive-chatgpt-control-mac-voice-december-2026.html",
    "date": "2026-12-15T16:04:18.193000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "ソウルのスタートアップMementoAIが12月14日にGoogle Playで公開した、スマホのアプリを実際にタップ・スワイプして操作する個人向けAIエージェントです。ログイン済みのメッセンジャーやフードデリバリー、タクシー、買い物アプリを横断して操作し、電話用の個人番号も付きます。無料で日常利用はほぼ無制限（悪用防止の日次上限あり）、Android 11以降対応です。",
-   "summary": "なぜ話題か: API連携ではなく「画面を見て人の代わりにアプリを触る」Mobile Use方式で、事前登録は1万人超。エージェントがPCからスマホの実アプリ操作へ広がる流れの具体例として注目されています。",
-   "url": "https://agentplaybox.com/news/click-ai-agent-mementoai-launch/",
-   "date": "2026-12-15T10:16:19.207000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "HeyGenのオープンソース動画生成フレームワークで、HTML/CSSのコードから決定的にMP4動画を生成できます。2026年12月15日のGitHubトレンドで1日1,514スターを集め、首位に立っていました。",
-   "summary": "なぜ話題か: 動画編集を「コード」として書けるので、開発者やAIエージェントがプログラムから再現性のある動画を量産・自動生成しやすくなります。After Effects的な手作業を、CIやエージェントのワークフローに組み込める点が開発者に刺さっています。",
-   "url": "https://blog.jstarit.kr/2026/12/2026-12-15-daily-github-trending-top-5.html",
-   "date": "2026-12-15T10:16:17.870000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "韓国政府が支援する無料AIサービスが12月15日から開始されました。SK Telecom、KT、Kakaoと連携し、国産モデルを使ってアプリやWeb、電話・メッセージ・テレビ経由でも使える形で、電話代行や公的証明書の取得、高速鉄道の予約などを本人の承認と本人確認を前提に代行するエージェント機能も含まれます。",
-   "summary": "なぜ話題か: ChatGPTなど海外サービスへの対抗として、国家が通信会社と組んで「全国民向け無料AI」をインフラとして配るモデルだからです。12月15〜30日の公開トライアルでフィードバックを集める点も、公共AIサービスの実験として注目されています。",
-   "url": "https://wncy.com/2026/12/13/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals/",
-   "date": "2026-12-15T10:16:17.154000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "北京大学チームが、柔らかく生体適合性のある半導体ハイドロゲルと集積回路を作るプラットフォーム「3S」をScience誌で発表しました。フォトリソグラフィで800nmまで微細加工でき、トランジスタ密度は1cm²あたり16万7000個、増幅器は400倍超の信号増幅と900pMの乳酸検出を実証しています。",
-   "summary": "なぜ話題か: 硬いチップを体に入れるのではなく「柔らかい電子回路そのもの」を高密度に作れるため、埋め込み型バイオエレクトロニクスやブレイン・コンピュータ・インターフェース、生体モニタリングの小型化に直結するからです。",
-   "url": "https://techxplore.com/news/2026-12-smart-hydrogel-implantable-bioelectronics.html",
-   "date": "2026-12-15T10:16:09.107000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Marathon、Steam無料プレイは今夜まで・本体半額は12月17日まで**",
-   "summary": "Bungieの新作MarathonがSteamで無料プレイ中ですが、期間は12月15日まで（日本時間では今夜〜深夜）です。12月8日のSymbiosisアップデートで初の常設PvEモードが追加され、無料期間中の装備や進行は購入後も引き継がれます。本体は50%オフが12月17日まで続くので、まず無料で試してから買うかどうか決められます。",
-   "url": "https://screenrant.com/steam-marathon-free-download-december-2026/",
-   "date": "2026-12-15T10:03:28.069000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**CG-DIS、ノートPCのローカルLLMを電力40.8%減・45%高速化（arXiv）**",
-   "summary": "12月15日のプレプリントで、小さいモデルに先に答えさせ、自信が低いときだけ大きいモデルへ回す方式が報告されました。RTX 5060搭載ノートでQwen2.5-1.5Bと7Bを使った検証では、60.3%のリクエストを小モデルで処理し、電力を40.8%削減、応答は45%高速化、精度低下は2.9ポイントでした。使う側の変化は、同じノートPCでもバッテリーと待ち時間を抑えてローカルLLMを回せる可能性が広がることです。査読前の報告なので数値は再現待ちです。",
-   "url": "https://huggingface.co/papers/2612.19911",
-   "date": "2026-12-15T10:03:27.475000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-S31でLinux 6.18とCPythonが動くプレビュー公開**",
-   "summary": "Espressifが12月10日に、MMU付きマイコンESP32-S31（320MHz RISC-V 2コア、PSRAM 16MB）上でLinux 6.18ベースのカーネルとBusyBox、CPython 3.12を動かす開発者プレビューを公開しました。使う側の変化は、小さく安いチップでも通常のLinux/POSIXプログラムやPythonをそのまま持ち込める可能性が開けたことです。ただし開発ブランチのプレビューで製品版ではなく、Wi-Fi/Bluetoothもまだ使えないため、現行設計はESP-IDFが推奨されています。",
-   "url": "https://pievcore.com/enews/esp32-s31-linux-preview-espressif-boots-a-linux-618-kernel-and-cpython-on-a-risc-v-microcontroller-with-an-mmu-and-what-it-means-for-embedded-engineers",
-   "date": "2026-12-15T10:03:26.845000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**7-Zip Next 1.7、分割アーカイブと既定パスワードに対応**",
-   "summary": "12月14日公開の1.7で、7zアーカイブをMB/GB指定で複数ボリュームに分割して作れるようになり、任意で既定のアーカイブパスワードも設定できます。エンジンは公式7-Zip 26.06に更新され、インストーラ版は.zip/.7z/.rarの関連付け候補として登録されます。対象はWindows 11 x64で、インストーラ版とポータブル版があります。大きなファイルを分割して送ったり、毎回パスワードを入れ直さずに済むのが使う側の変化です。",
-   "url": "https://7zipnext.com/changelog/",
-   "date": "2026-12-15T10:03:25.642000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**MiniMax、エージェント実行基盤「OpenAgentCore」をMITで公開**",
-   "summary": "12月14日に、永続的でサンドボックス化されたAIエージェントセッションを動かすランタイムがオープンソース化されました（Go製、WebコンソールUIとREST API、`oac`インストーラ付き）。翌15日までにv0.3.0まで進んでいます。使う側の変化は、マネージドエージェント基盤をベンダー契約なしに自前で立てて試せるようになったことです。",
-   "url": "https://vibecoding.inc/articles/minimax-open-sources-openagentcore-persistent-managed-agent-runtime",
-   "date": "2026-12-15T10:03:24.799000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**LangChain 1.7.0、個人情報をストリームや保存の前にマスク**",
-   "summary": "12月15日公開のlangchain 1.7.0では、PIIミドルウェアの出力がストリーミングや永続化の前に秘匿化されるようになりました。ログや画面に個人情報がそのまま流れる事故を防ぎやすくなるのが使う側の変化です。あわせてエージェントのv3イベントストリーミング用フックが非推奨になったので、使っている場合は移行の確認が必要です。",
-   "url": "https://startupcorners.com/digest/oss-release-digest-2026-W51",
-   "date": "2026-12-15T10:03:24.234000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.347、過去PRでレビュー設定を試せる `/eval-builder` 追加**",
-   "summary": "12月14日公開の2.1.347で、有料プラン向けベータとして、過去のプルリクエストを使って `/code-review` の挙動をテストし、`REVIEW.md` の変更が効くか事前に確認できるようになりました。レビュー指示を勘で調整せず、自分のリポジトリで効果を測ってから入れられるのが使う側の変化です。あわせてmacOS/Linux/WSLでは、ホームフォルダやシステムフォルダを丸ごと消す `rm` をスクリプト内でも拒否する安全装置が入りました。",
-   "url": "https://ainews.met-ai.tech/en/n/zcS1KXItC2AL",
-   "date": "2026-12-15T10:03:23.759000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**SenseNova 6.9 Flash、3Dシーン生成とコード動画を入力100万トークン1元で**",
-   "summary": "SenseTimeが12月14日に発表した新モデルは、3Dシーンの作成・編集と、コードから動画を生成するCode2Video、エージェント作業を1つのモデルで扱えます。API料金は入力1元／出力4元（100万トークンあたり）と安く、3Dや動画生成を試すコストが大きく下がるのが使う側の変化です。",
-   "url": "https://signaldesk.news/sensetime-releases-sensenova-6-9-flash-for-3d-creation-code-generated-vi",
-   "date": "2026-12-15T10:03:23.098000+00:00"
   }
  ]
 }
