@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-16T22:16:53.714000+00:00",
+ "generated_at": "2026-12-17T04:03:42.987000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamクライアント更新、ネットが切れてもSteam Deckでオフライン移行可能に**",
+   "summary": "これまでSteam Deck／Big Pictureでは接続がないと入れなかったオフラインモードに、切断後でも入れるようになりました。実績アイコンやフレンドのアバターもローカル保存され、圏外でも表示が崩れません。Remote Playは初回接続が速くなり、新しいIntel GPUでのH.264／HEVCハードウェアエンコードにも対応。更新は自動配信です。",
+   "url": "https://linuxiac.com/steam-client-update-revamps-controller-detection-improves-offline-mode/",
+   "date": "2026-12-17T04:03:42.987000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**SoloSpec：別モデルなしでLLM自身が下書きし、最大3.7倍速く生成**",
+   "summary": "凍結したLLMにLoRAを付け外しすることで、同じモデルが高速な下書き役と正確な検証役を兼ねる手法が提案されました。出力分布は元のモデルと同一のまま、バッチサイズ1で通常生成の最大3.7倍、既存の最速ドラフター比でも検証あたり1.3〜2.3倍のトークンを受理。追加モデルやKVキャッシュが不要なので、ローカル推論のメモリ負担を増やさず高速化できる可能性があります。",
+   "url": "https://arxiv.org/abs/2612.23239v1",
+   "date": "2026-12-17T04:03:42.327000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP-IDF v5.5.7、ESP32-P4の起動失敗とOTAの穴を修正**",
+   "summary": "ESP32-P4 v3.xでPSRAM上のコードを実行する構成がウォッチドッグで再起動を繰り返す問題が直り、該当ボードが正常に起動できるようになりました。あわせて平文HTTPでのOTAが既定でブロックされ、Wi-Fi管理フレームの扱いも変更されています。P4やOTAを使う製品では、両端の更新要否を確認したうえで早めの適用がおすすめです。",
+   "url": "https://pinoutfeed.com/article/esp-idf-v5-5-7-esp32-p4-psram-boot-fix-wifi-ota-security-december-2026",
+   "date": "2026-12-17T04:03:41.475000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**openzl 0.4.0、ログや数値データがさらに小さく**",
+   "summary": "Dart向けOpenZL実装の新版で、自動選択（auto）がログ・JSON・CSV・ソースコードを従来比34〜40%小さく圧縮できるようになりました。1MiBのfloat32測定値は544KiB→113KiB、1万個のdoubleは27,373→4,190バイトという例も。Zstandardレベル指定（1〜22）も追加され、レベル9では1MiBログが197→156KiBになります（圧縮は約4倍遅く、展開速度は不変）。",
+   "url": "https://bitanon.dev/blog/openzl-0-4-0/",
+   "date": "2026-12-17T04:03:40.809000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**FreeBSD 15.2、新規インストールはpkgbaseが推奨に**",
+   "summary": "OS本体もアプリと同じ`pkg`で管理するpkgbaseがプレビューを卒業し、新規導入の推奨方式になりました。更新手順を一本化でき、従来の配布セットは「legacy」扱いで16.0では既定で無効化予定です。15.2のサポートは2027年9月30日まで。Intel 82576／I350の仮想NIC名が`igbN`から`igbvN`に変わる点はアップグレード前に要確認です。",
+   "url": "https://techsignalnow.com/article/freebsd-15-2-recommends-pkgbase-for-new-installations",
+   "date": "2026-12-17T04:03:40.214000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**uv 0.13.17、社内CA証明書まわりと仮想環境の扱いが楽に**",
+   "summary": "`--tls-ca-store`で、同梱／システム／両方のTLSルート証明書を選べるようになりました。社内プロキシや独自CAのある環境でも、証明書エラー回避の小細工が減ります。PEP 832の`.venv`リダイレクトファイルにもプレビュー指定なしで追従し、PATHに実行ファイルがない場合の案内も表示されるようになりました。",
+   "url": "https://versionwatch.dev/events/uv-2026-12-16-0-13-17",
+   "date": "2026-12-17T04:03:39.650000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code v0.30.5、Web Shell内でPRの確認からマージまで完結**",
+   "summary": "変更ファイルやCI状況をエージェント画面の中で見て、Squash／Merge commit／RebaseやAuto-mergeまで実行できるようになりました。GitHub画面へ移動する手間が減ります。あわせて、指示が曖昧なときは勝手に編集せず読み取り専用のPlanモードへ自動で入るようになり、誤った着手を防ぎやすくなっています。",
+   "url": "https://aicoder.com/news/news-20261217-qwen-code-v0-30-5-web-shell-pr-plan-mode-mcp-pagination",
+   "date": "2026-12-17T04:03:38.672000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Google、聞きながら話せる「Gemini Live Duplex 1」と70言語超対応の「Gemini Live 1」を公開**",
+   "summary": "Duplex 1はカメラ／画面共有を見ながら、ユーザーの発話を聞きつつ同時に話せる全二重モデルで、会話の順番待ちが不要になります。料金は音声のみ1分0.09ドル、1fps動画付きで0.105ドル。70言語超・2000種超の音声に対応するLive 1は入力100万トークン3ドル／出力12ドルで、Geminiアプリにも展開中です。日本語で本格利用するなら当面Live 1が本命です。",
+   "url": "https://finance.biggo.com/news/1261fd3b-e5c7-478e-b331-d650ac3f7ce6",
+   "date": "2026-12-17T04:03:37.360000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "Googleが12月15日に公開。テキスト・画像・音声・動画・PDFを扱える判断モデルで、前世代より高速・長文脈やマルチモーダルの精度向上。料金は据え置きで入力100万トークンあたり0.10ドル、出力0ドル。AI Studioでは無料枠で試せるので、ルーティングや分類を安く回したい人はまず触れます。",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
    "date": "2026-12-15T22:03:36.434000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steam 12月15日の値引き、ICARUS 90%オフ$3.74など**",
-   "summary": "冬セール（12月17日開始）を待たずに買える値引きとして、ICARUSが90%オフの$3.74、ARMORED CORE VIが50%オフの$29.99、Marathonが50%オフの$19.99、Palworldが30%オフの$20.99になっています（米国ストア価格）。使う側の変化は、対象作はセール開始前にこの価格で入手できることです。地域価格と終了時刻は各ストアページで確認してください。",
-   "url": "https://skeldrift.com/deals/the-best-steam-deals-right-now-2026-12-15/",
-   "date": "2026-12-15T16:04:24.218000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**MIT AlgoPilot、LLMの正答率を約38%から72%超へ（NeurIPS採択）**",
-   "summary": "12月15日に報じられたMIT・Harvard・MIT-IBMのAlgoPilotは、問題ごとに自然言語・コード生成・工学ソルバーのどれで解くかを先に選ばせる方式です。13データセット・66領域の検証で平均正答率は約38%から72%超に上がりました。使う側の変化は、モデルを大きくしなくても、解き方の選択だけで難しい課題の成功率が大きく上がる可能性が示されたことです。",
-   "url": "https://epnews.edpublica.com/2026/12/15/mit-algopilot-system-improves-ai-problem-solving-accuracy/",
-   "date": "2026-12-15T16:04:23.297000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Talaria 7、Wi-Fi 7＋Bluetooth 6.3＋GNSSを1チップに**",
-   "summary": "InnoPhase IoTが12月15日に発表したTalaria 7（INP7320）は、トライバンドWi-Fi 7、Bluetooth 6.3、Thread/Zigbee/Matter、ソフトウェアGNSS、Arm Cortex-M33を1チップに集積しました。使う側の変化は、スマートグラスや電池駆動のIoT機器で、無線・位置測位・ホストMCUを別々に載せず基板面積と部品コストを減らせることです。サンプルは2027年Q2、量産は2027年末予定です。",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261215sf20314/innophase-iot-unveils-the-worlds-smallest-tri-band-wi-fi-7-connected-mcu-with-bluetooth-and-gnss",
-   "date": "2026-12-15T16:04:22.540000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**klauspost/compress 1.21.0、Goでzstd最高圧縮レベルが使えるように**",
-   "summary": "12月14日公開の1.21.0で、zstdのSpeedUltraCompression（zstd -19相当）とflateのUltraCompression（レベル10）が追加され、gzhttpはbrotliとzstdリクエストの解凍にも対応しました。使う側の変化は、GoのHTTPサーバーや配布物で、別ツールに頼らずより小さい圧縮とzstd/brotli配信を選べるようになったことです。",
-   "url": "https://github.com/klauspost/compress",
-   "date": "2026-12-15T16:04:21.610000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Eclipse S-CORE 1.0、車載ECU向け基盤がApache 2.0で公開**",
-   "summary": "12月15日にEclipse Foundationが、高性能ECU向けのモジュール型ミドルウェアS-CORE 1.0を公開しました。要件・アーキテクチャ文書・テスト・ISO 26262対応の安全証跡まで含まれるため、自動車メーカーやサプライヤーは各社で基盤を一から作らず、共通部品の上に車両ソフトを載せられます。使う側の変化は、開発コストと安全認証の準備を業界で共有できるようになったことです。",
-   "url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/automotive-industry-delivers-landmark-open-source-software-platform-with-eclipse-s-core-10/2490367/amp",
-   "date": "2026-12-15T16:04:20.998000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python 3.15のabi3t、通常版とfree-threaded版でwheelを1つに**",
-   "summary": "12月14日のPython Insiderで、PEP 803のabi3tが改めて解説されました。abi3.abi3tタグのwheelはGILあり／なし両方のCPython 3.15以降で動くため、ライブラリ作者は版ごとにビルドを増やさずに済み、利用者はfree-threaded版でも対応wheelが見つかりやすくなります。代償として、独自クラスを定義するC拡張は多くが書き換えを必要とします。",
-   "url": "https://blog.python.org/2026/12/abi3t/",
-   "date": "2026-12-15T16:04:19.951000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Tencent CodeBuddyがWorkBuddy Code 5.0に、確認なし実行を安全枠内で**",
-   "summary": "12月15日に改名とあわせて5.0が公開されました。サンドボックスがファイル・コマンド・ネットワークの許可範囲を決めるので、範囲内の編集や通常コマンドは毎回承認しなくて済み、危険な操作は確認とバックアップが残ります。使う側の変化は、エージェントを止めずに長く走らせやすくなったことです。/Goalモードでは完了条件を渡すと、テストと修正を繰り返します。ただしツール名が変わるため、カスタムAgent・Hooks・Skillsの設定確認が必要です。",
-   "url": "https://ai123.com/newshub/20873",
-   "date": "2026-12-15T16:04:18.970000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**OpenAI Skydive、Macを音声で操作する速度が従来比17倍に**",
-   "summary": "12月14日にChatGPTのmacOSアプリへ追加されたSkydiveは、画面をライブ映像で見ながらクリックや入力を進めるため、話し終わる前に作業を始められます。OpenAIの測定ではベンチマーク課題が約11分から約2分に短縮。使う側の変化は、PC操作を任せて後で確認する形から、声で指示しながらその場で方向修正できる形になったことです。対象はEEA・英国・スイス以外のProと世界中のBusiness Premiumで、Windows版はまだありません。利用枠はChatGPT/Codexと共通で、Pro 100なら週約5時間が目安です。",
-   "url": "https://finlume.me/posts/openai-skydive-chatgpt-control-mac-voice-december-2026.html",
-   "date": "2026-12-15T16:04:18.193000+00:00"
   }
  ]
 }
