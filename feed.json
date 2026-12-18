@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-17T22:17:56.023000+00:00",
+ "generated_at": "2026-12-18T04:04:18.063000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**SteamOS 3.10.3 Preview公開：他社携帯機の対応がさらに前進**",
+   "summary": "Steam Deck向けPreviewチャンネルで、デスクトップモードがKDE Plasma 6.7.3→6.8.2に更新。MSI Claw A8の内蔵マイク有効化、ASUS ROG Xbox Ally X20のHDR・輝度調整や音声出力の修正など、Steam Deck以外の携帯機でも使いやすくなっています。Preview版は不安定な場合があるため、安定重視なら3.9系のままが無難です。",
+   "url": "https://fosswire.org/news/steamos-3103-preview-brings-plasma-682-vrr-fixes-and-msi-cla",
+   "date": "2026-12-18T04:04:18.063000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**言語モデルの「重み」を揺らしてサンプリングする手法の論文**",
+   "summary": "通常のトークン単位のサンプリングではなく、モデルの重み空間でサンプリングすることで、出力の多様性や編集の新しい手段になり得るという提案です。生成のばらつき方を変えられるため、従来のデコード手法を置き換えるのではなく補完する選択肢として注目されます（arXivプレプリント）。",
+   "url": "http://arxiv.org/abs/2612.27227v1",
+   "date": "2026-12-18T04:04:17.551000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-C5 1チップで、安全監視役も兼ねられる構成が公開**",
+   "summary": "Espressifが、低消費電力RISC-Vコア（最大48MHz、LP SRAM 16KB）でIEC 60730 Class B向け安全監視を動かし、高性能コア（最大240MHz）でFreeRTOSやWi-Fi 6、タッチUIを担う方法を紹介。家電などで別途安全用MCUを載せなくて済む可能性があり、部品点数と基板面積を減らせます。認証対象はesp-bist v1.1.0の自己テストライブラリのみで、製品全体の認証は別途必要です。",
+   "url": "https://pinoutfeed.com/article/espressif-esp-bist-iec-60730-class-b-esp32-c5-lp-core-december-2026",
+   "date": "2026-12-18T04:04:16.871000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Kubernetes 1.38公開：Pod全体でCPU/メモリ枠を設定できるように**",
+   "summary": "12月16日公開、69件の改善（Stable 12件）。コンテナごとに細かく割らず、Pod全体の `spec.resources` でCPU・メモリ上限をまとめて決められ、再起動なしのサイズ変更もStableに。GPUを分割して割り当てる機能も安定化し、1枚を丸ごと確保しなくても使える場面が広がります。ワークロードAPIの削除はない一方、削除済みfeature gateが残っていると起動できない点は要注意です。",
+   "url": "https://ankra.ai/blog/kubernetes-1-38",
+   "date": "2026-12-18T04:04:16.294000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**uv 0.14.0公開：キャッシュが重複を避けてディスクを節約**",
+   "summary": "Python用ツールuvで、内容アドレス方式のキャッシュが既定になりました。同じwheelを重複保存しにくくなり、ディスク使用量を抑えられます。macOS/WindowsではOSの証明書ストアを既定で使うようになり、社内ネットワーク等でも扱いやすくなります。一方で古いフラグの削除など破壊的変更もあるため、スクリプトで使っている場合は更新前に確認が必要です。",
+   "url": "https://releasebytes.com/item/astral-sh-uv-0-14-0",
+   "date": "2026-12-18T04:04:15.514000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**GitHub Copilotクラウド版が、個人のスキルやエージェント設定を引き継げるように**",
+   "summary": "dotfilesリポジトリ内の `.copilot` ディレクトリを読み込むようになり、自分のスキル、カスタムエージェント、カスタム指示が、github.comやGitHub Mobileから始めたクラウドセッションでもそのまま使えます。端末やセッションごとに設定し直す手間が減ります。",
+   "url": "https://www.vibehacker.com/news/github-copilot-in-the-cloud-can-now-pick-up-personal-skills-and-agents-from-your",
+   "date": "2026-12-18T04:04:14.870000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**医療データをスマホや病院内サーバーで検索できるEmbeddingGemma for Biomedicine公開**",
+   "summary": "Googleが医療画像・臨床テキスト等を同じ空間で検索できる埋め込みモデルを公開。テキストのみ270M（約550MB）、画像込み440M（約880MB）で、圧縮版は200MB未満から。患者データを外部へ送らずローカルで検索・索引化しやすくなり、埋め込みを768→256次元に切り詰めれば索引容量は最大約1/3になります。コンテキストは8,192トークン。",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-18T04:04:14.269000+00:00"
+  },
   {
    "section": "興味",
    "theme": "開発者ツール",
@@ -424,62 +480,6 @@
    "summary": "これまで有料だったFacepunchのサンドボックスゲームが、12月16日から無料で遊べるようになりました。Steamワークショップにも対応し、他の人が作ったゲームやマップを入れて遊びやすくなっています。無料化前に購入していた人には、限定の服やプレイヤーモデルなどの特典が付きます。",
    "url": "https://m2.4gamer.net/games/062/G106239/20261216020/",
    "date": "2026-12-16T16:04:19.407000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文「Delta-Softmax Attention」　262Kトークンの状態を12分の1に圧縮**",
-   "summary": "長い会話を覚え続けるためのメモリを、262Kトークン分で2GB超から689MBまで減らしながら、LongBench v2の精度は53.28→54.87とむしろ上がったという報告です。実現すれば、同じGPUメモリでより長い文脈を扱える、あるいは小さいGPUでも長文脈モデルが動く方向につながります。Qwen3.5-9Bへの適応は追加パラメータ0.38%で済むそうです。",
-   "url": "https://huggingface.co/papers/2612.20844",
-   "date": "2026-12-16T16:04:18.696000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESPHome 2026.12.0　ESP8266のファームが小さく、OTA展開が約5倍速く**",
-   "summary": "ESP8266向けビルドは5〜7KB小さくなり、RAMの空きも増えるので、容量ギリギリの古いデバイスでも更新しやすくなります。圧縮OTAの展開は約5倍高速化（2.25MBのイメージでCPU時間8.7秒→1.7秒）。ESP32はESP-IDF 6.1.1が標準になり、IPv6のみのネットワークにもつながるようになりました。Home Assistant利用者は先に2026.9.0以降への更新が必要です。",
-   "url": "https://beta.esphome.io/blog/2026/12/16/esphome-2026-12/",
-   "date": "2026-12-16T16:04:17.945000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**LLMでテキストを可逆圧縮する「ilogs」　1GBを約19分で圧縮・展開**",
-   "summary": "エージェントのログのような大量テキストを、12.6倍に縮めながら元通りに戻せます。従来の最強クラス圧縮（paq8px）と比べて1.4倍小さく、26倍速いという結果で、これまで「1GBに1日以上」かかっていたLLM圧縮がGPU1枚で実用圏に入りました。Apache 2.0のPython/CLIパッケージとして公開されています。ただしgzipよりはまだずっと遅く、約400MBのモデル同梱が前提です。",
-   "url": "https://linhgo.com/llm-lossless-compression/",
-   "date": "2026-12-16T16:04:16.900000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Surfshark、耐量子VPNプロトコル「Dausos」をApache 2.0で公開**",
-   "summary": "VPNの中身がブラックボックスでなくなり、外部の研究者や開発者がコードを検証したり、自分のツールに組み込んだりできるようになりました。接続ごとに専用トンネルを持ち、第三者テストではWireGuardよりダウンロードが5.8%速かったとのこと。現時点の対応はmacOSとWindowsで、iOS/Android/Linuxは今後待ちです。",
-   "url": "https://newsforagent.com/news/2026-12-16/surfshark-open-sources-dausos-protocol",
-   "date": "2026-12-16T16:04:16.401000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Hugging Face「tokenizers」v1.0.0　最大50倍速く、ブラウザでも動く**",
-   "summary": "LLMへ文章を渡す前のトークン化が、v0.23比で最大50倍高速になりました。結果のトークンIDは99.99%同じなので、既存の処理を壊さずそのまま速くできます。Python用wheelのネイティブライブラリはLinux/macOSで2.1倍小さくなり、2MB未満のWebAssembly版でブラウザやエッジ環境でも同じトークン化が使えるようになりました。",
-   "url": "https://indiebrief.dev/news/tokenizers-v1-0-0-faster-correct-everywhere-caddddc8",
-   "date": "2026-12-16T16:04:15.795000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**GitHub Copilotのコードレビューが正式版に　深さで料金が選べる**",
-   "summary": "PRの複雑さに応じてレビューの深さを自動で選ぶAdaptiveと、複数モデルで徹底的に見るMaxが正式提供になりました。目安料金はLite約0.25ドル、Balanced約1.50ドル、Max約10ドル/回で、小さなPRは安く、重要なPRだけ深く見させる使い分けができます。秘密情報の検出、依存関係の脆弱性、ライセンス確認のスキャンも正式版入りしました。",
-   "url": "https://machineherald.io/article/2026-12/16-github-copilot-code-review-reaches-general-availability-with-adaptive-and-max-effort-tiers-security-and-license-scans/",
-   "date": "2026-12-16T16:04:15.011000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Google、音楽生成モデル「Lyria 4」発表　曲の一部だけ直せるように**",
-   "summary": "これまでは気に入らない部分があると曲全体を作り直す必要がありましたが、Lyria 4ではサビの歌詞やドラムだけを差し替えて、残りはそのまま残せます。自分の鼻歌やギター録音を土台に曲を組み立てることもでき、45秒〜5分の曲を48kHzで生成。歌詞を日本語含む6言語へ、声色とメロディを保ったまま翻訳もできます。Flow MusicやGemini APIなどへ順次展開中です。",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-   "date": "2026-12-16T16:04:14.285000+00:00"
   }
  ]
 }
