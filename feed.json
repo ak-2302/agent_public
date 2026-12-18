@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-18T10:17:07.329000+00:00",
+ "generated_at": "2026-12-18T16:04:20.597000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steam、ネットが切れた後でもオフラインモードに切替可能に**",
+   "summary": "使う側の変化：Steam DeckやBig Pictureで、接続が落ちた後でも「Go Offline」が押せるようになりました。実績アイコンやアバターも端末に保存され、移動中や回線不安定な場所でもライブラリを開きやすくなります。",
+   "url": "https://handheld.guru/steam-client-update-offline-mode-steam-deck-controller-support-post-quantum/",
+   "date": "2026-12-18T16:04:20.597000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LEAP：LLM推論を1.7〜2.0倍速くするドラフトモデル探索**",
+   "summary": "使う側の変化：投機的デコーディング用のドラフトモデルの層構成をMCTSで探す手法で、論文では推論速度1.7〜2.0倍を報告。同じGPUでも応答待ちが短くなる可能性があります（プレプリント、要再現確認）。",
+   "url": "https://tiwen.com/news/en/tech/arxiv-llm-token.html",
+   "date": "2026-12-18T16:04:19.888000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**M5Stamp Stamp-C6、18×17.6mmのESP32-C6ボード**",
+   "summary": "使う側の変化：Wi-Fi 6・Bluetooth LE・Zigbee/Thread対応で8MBフラッシュ、最大18ピンのGPIOとバッテリー対応をUSB-Cの極小ボードに詰めました。小さなIoT機器を1枚で作りやすくなります。",
+   "url": "https://ipv6.net/news/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/",
+   "date": "2026-12-18T16:04:18.664000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**ブラウザ内画像圧縮の実測：JPEG XLは速さとメモリが壁**",
+   "summary": "使う側の変化：WebAssemblyで圧縮する場合、MozJPEGは58KB・9.8MP写真で約1.5秒なのに対し、JPEG XLエンコーダは498KBで単スレッド17.4秒、約20MPで2GiB上限に当たって止まります。Webで使うなら形式選びが体感速度を大きく左右します。",
+   "url": "https://devtalan.com/blog/webassembly-image-compression/",
+   "date": "2026-12-18T16:04:17.652000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Yohane Linux Alpha 4、FirefoxとThunderbirdが動くように**",
+   "summary": "使う側の変化：Rustで再実装したlibc（libniji）の上で、Firefox ESR 153.9とThunderbird 153.9がソースからビルドされて動くようになりました。日常のブラウジングとメールまで試せる段階に進みました（現時点はVM中心、UEFI必須）。",
+   "url": "https://joho-todai.com/en/yohane-linux-alpha-4-firefox-thunderbird-debian-xfce/",
+   "date": "2026-12-18T16:04:16.988000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**OpenAI Python SDK 3.73.0、ツール結果に音声を返せるように**",
+   "summary": "使う側の変化：Responsesのツール結果に音声を含められるようになり、音声を扱うエージェントをPythonから組みやすくなりました。あわせて401後の再送可否チェックや非同期ストリームの後片付けも直り、長時間実行時の失敗が減ります。",
+   "url": "https://www.salpx.com/api-news/en/p/openai-python-373-audio-tool-results/",
+   "date": "2026-12-18T16:04:16.447000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.352、積み重なったブランチを一括レビュー**",
+   "summary": "使う側の変化：`/code-review --stack` で対象ブランチとその下に積まれたブランチを1回の実行でまとめてレビューでき、`--comment` なら指摘が各ブランチのPRに分かれて入ります。スタックPRの確認作業が短くなります。",
+   "url": "https://tesseract.dev/reports/coding-agents/compare/claude-code-vs-codex/",
+   "date": "2026-12-18T16:04:15.315000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Mistral 5 Nano / Flash、オープンウェイトで公開**",
+   "summary": "使う側の変化：Nanoは95B総量・7Bアクティブで単一のNVIDIA Hopper GPUで動かせ、Flashは422B/24Bアクティブ。どちらも1Mトークンの文脈とテキスト＋画像入力に対応し、クラウド依存を減らして自前環境で大きなモデルを試しやすくなりました。",
+   "url": "https://aibriefs.news/briefing/2026-12-18",
+   "date": "2026-12-18T16:04:14.543000+00:00"
+  },
   {
    "section": "興味",
    "theme": "新サービス",
@@ -416,70 +480,6 @@
    "summary": "これまでSteam Deck／Big Pictureでは接続がないと入れなかったオフラインモードに、切断後でも入れるようになりました。実績アイコンやフレンドのアバターもローカル保存され、圏外でも表示が崩れません。Remote Playは初回接続が速くなり、新しいIntel GPUでのH.264／HEVCハードウェアエンコードにも対応。更新は自動配信です。",
    "url": "https://linuxiac.com/steam-client-update-revamps-controller-detection-improves-offline-mode/",
    "date": "2026-12-17T04:03:42.987000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**SoloSpec：別モデルなしでLLM自身が下書きし、最大3.7倍速く生成**",
-   "summary": "凍結したLLMにLoRAを付け外しすることで、同じモデルが高速な下書き役と正確な検証役を兼ねる手法が提案されました。出力分布は元のモデルと同一のまま、バッチサイズ1で通常生成の最大3.7倍、既存の最速ドラフター比でも検証あたり1.3〜2.3倍のトークンを受理。追加モデルやKVキャッシュが不要なので、ローカル推論のメモリ負担を増やさず高速化できる可能性があります。",
-   "url": "https://arxiv.org/abs/2612.23239v1",
-   "date": "2026-12-17T04:03:42.327000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP-IDF v5.5.7、ESP32-P4の起動失敗とOTAの穴を修正**",
-   "summary": "ESP32-P4 v3.xでPSRAM上のコードを実行する構成がウォッチドッグで再起動を繰り返す問題が直り、該当ボードが正常に起動できるようになりました。あわせて平文HTTPでのOTAが既定でブロックされ、Wi-Fi管理フレームの扱いも変更されています。P4やOTAを使う製品では、両端の更新要否を確認したうえで早めの適用がおすすめです。",
-   "url": "https://pinoutfeed.com/article/esp-idf-v5-5-7-esp32-p4-psram-boot-fix-wifi-ota-security-december-2026",
-   "date": "2026-12-17T04:03:41.475000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**openzl 0.4.0、ログや数値データがさらに小さく**",
-   "summary": "Dart向けOpenZL実装の新版で、自動選択（auto）がログ・JSON・CSV・ソースコードを従来比34〜40%小さく圧縮できるようになりました。1MiBのfloat32測定値は544KiB→113KiB、1万個のdoubleは27,373→4,190バイトという例も。Zstandardレベル指定（1〜22）も追加され、レベル9では1MiBログが197→156KiBになります（圧縮は約4倍遅く、展開速度は不変）。",
-   "url": "https://bitanon.dev/blog/openzl-0-4-0/",
-   "date": "2026-12-17T04:03:40.809000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**FreeBSD 15.2、新規インストールはpkgbaseが推奨に**",
-   "summary": "OS本体もアプリと同じ`pkg`で管理するpkgbaseがプレビューを卒業し、新規導入の推奨方式になりました。更新手順を一本化でき、従来の配布セットは「legacy」扱いで16.0では既定で無効化予定です。15.2のサポートは2027年9月30日まで。Intel 82576／I350の仮想NIC名が`igbN`から`igbvN`に変わる点はアップグレード前に要確認です。",
-   "url": "https://techsignalnow.com/article/freebsd-15-2-recommends-pkgbase-for-new-installations",
-   "date": "2026-12-17T04:03:40.214000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**uv 0.13.17、社内CA証明書まわりと仮想環境の扱いが楽に**",
-   "summary": "`--tls-ca-store`で、同梱／システム／両方のTLSルート証明書を選べるようになりました。社内プロキシや独自CAのある環境でも、証明書エラー回避の小細工が減ります。PEP 832の`.venv`リダイレクトファイルにもプレビュー指定なしで追従し、PATHに実行ファイルがない場合の案内も表示されるようになりました。",
-   "url": "https://versionwatch.dev/events/uv-2026-12-16-0-13-17",
-   "date": "2026-12-17T04:03:39.650000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code v0.30.5、Web Shell内でPRの確認からマージまで完結**",
-   "summary": "変更ファイルやCI状況をエージェント画面の中で見て、Squash／Merge commit／RebaseやAuto-mergeまで実行できるようになりました。GitHub画面へ移動する手間が減ります。あわせて、指示が曖昧なときは勝手に編集せず読み取り専用のPlanモードへ自動で入るようになり、誤った着手を防ぎやすくなっています。",
-   "url": "https://aicoder.com/news/news-20261217-qwen-code-v0-30-5-web-shell-pr-plan-mode-mcp-pagination",
-   "date": "2026-12-17T04:03:38.672000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Google、聞きながら話せる「Gemini Live Duplex 1」と70言語超対応の「Gemini Live 1」を公開**",
-   "summary": "Duplex 1はカメラ／画面共有を見ながら、ユーザーの発話を聞きつつ同時に話せる全二重モデルで、会話の順番待ちが不要になります。料金は音声のみ1分0.09ドル、1fps動画付きで0.105ドル。70言語超・2000種超の音声に対応するLive 1は入力100万トークン3ドル／出力12ドルで、Geminiアプリにも展開中です。日本語で本格利用するなら当面Live 1が本命です。",
-   "url": "https://finance.biggo.com/news/1261fd3b-e5c7-478e-b331-d650ac3f7ce6",
-   "date": "2026-12-17T04:03:37.360000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "数時間〜数日動き続けるエージェントチーム向けのApache-2.0 TypeScriptランタイムです。クラッシュ復旧、共有予算、ベクトルDBなしの長期メモリ、ローカル可視化スタジオ、33モデルプロバイダと400超のOSSコネクタを掲げ、12月10日の1.0から15日に1.3まで急速に更新されています。長時間エージェントを「落ちても再開でき、コストと記憶を管理できる」基盤として作る方向性が話題です。",
-   "summary": "",
-   "url": "https://i10x.ai/news/future-agi-omega-open-source-agent-framework-test-claims-exactly-once",
-   "date": "2026-12-16T22:16:53.714000+00:00"
   }
  ]
 }
