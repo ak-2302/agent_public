@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-18T16:04:20.597000+00:00",
+ "generated_at": "2026-12-18T22:17:30.956000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "ドメイン専門家がMLチームなしでLLMを自社データに適応させる実験的エージェントシステムをGoogle Researchが12月18日に紹介。データチェック、プロンプト最適化、ファインチューニングへの振り分けを自動化し、5タスクのシミュレーション実行の76%で性能改善したと報告。論文と早期アクセス登録も公開され、「専門化のボトルネックはML人材」という問題設定が話題。",
+   "summary": "",
+   "url": "https://wpnews.pro/news/google-model-specializer-improved-performance-in-76-of-simulated-runs-across",
+   "date": "2026-12-18T22:17:30.956000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "タグなしPDFを自動でTagged PDFに変換するアクセシビリティ用ツールをHancomがApache 2.0でオープンソース公開。見出し・段落・リスト・表を見分けてタグ付けし、書式を保ったHTML変換もできる。土台のOpenDataLoader PDFはGitHubスター3万超・トレンド1位を取った実績があり、既存PDF資産をスクリーンリーダー対応にする需要に応える点が話題。Mavenパッケージでも配布。",
+   "summary": "",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261218cn23942/hancom-enters-us-pdf-accessibility-market-with-open-source-core-and-enterprise-edition",
+   "date": "2026-12-18T22:17:30.376000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Nous ResearchのオープンソースAIエージェント「Hermes Agent」公式スマホアプリがiOS/Android向けに無料公開（Android 9以降）。アプリ自体はクライアントで、エージェントは自分のPC/サーバーかHermes Cloudで動く構成。SlackやNotion連携、OpenAI・Anthropic・Google等のモデル切り替えに対応。自前エージェントをスマホから常時使える形が、個人エージェント運用の参考として注目されている。",
+   "summary": "",
+   "url": "https://gigazine.net/gsc_news/en/20261217-hermes-agent-mobile-app",
+   "date": "2026-12-18T22:17:29.613000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "市販シリコン粒子を2種類の単層カーボンナノチューブで包み・つないだリチウムイオン電池負極を12月16日に発表。95%シリコン電極で約3,300mAh/g、200サイクル後も80%以上を維持した。シリコンは容量が大きい一方で膨張して壊れやすいのが課題で、役割の違うCNTで粒子表面と電極全体を同時に支える設計が話題。まだ研究段階で製品化時期は未定。",
+   "summary": "",
+   "url": "https://pr-cast.jp/en/releases/10884",
+   "date": "2026-12-18T22:17:28.912000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール2026開始、2027年1月4日まで価格固定**",
+   "summary": "12月17日に始まり、2027年1月4日まで開催。期間中は日替わりではなく価格が固定されるので、慌てて買う必要はありません。例としてHogwarts Legacyが5.99ドル、Hades IIが17.99ドル。Steam Deckで遊ぶなら、購入前に「Verified」バッジで絞り込むのがおすすめです。",
+   "url": "https://fedgamer.net/en/2026/12/18/steam-winter-sale-2026-guide/",
+   "date": "2026-12-18T22:05:15.104000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**エージェントの文脈管理「Penro Loop」、コスト41%減で精度も向上という報告**",
+   "summary": "12月18日のarXiv論文まとめより。学習不要で、モデル自身が文脈をいつ整理し何を残すか判断する手法です。272K文脈のソフトウェア工学タスクでは平均スコアが0.773から0.893に上がり、コストは41%減ったと報告されています。長いエージェント作業を安く・正確に回せる可能性を示す結果です（プレプリントのため査読前）。",
+   "url": "https://tiwen.com/news/en/tech/arxiv-21.html",
+   "date": "2026-12-18T22:05:14.382000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**モデルロケット用フライトコンピュータ「AstroNav Nano」、RP2350A搭載で16×13.6mm**",
+   "summary": "Raspberry Pi RP2350Aに6軸IMUと気圧センサーを載せた、オープンソースハードウェアの小型基板です。ファームウェアはGPL-3.0、回路・PCB・BOMも公開されているので、自分で作る場合は部品代およそ50ドルが目安。完成品はUSB書き込み基板付き79ドルでしたが、初回分はすでに売り切れています。",
+   "url": "https://r.slax.com/b/efc0190f-92bd-456a-9d86-cf3f6da1f61e",
+   "date": "2026-12-18T22:05:13.842000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**DropboxのRust製Brotli 9.1.6、エンコーダの内部処理を高速化**",
+   "summary": "12月16日にタグ付け。ビット書き込みの中心ループが8バイト単位で読み書きできるようになり、圧縮レベル5〜8でのマッチ探索も調整されました。Web配信で広く使われるBrotli圧縮をRustで扱う場合、同じ形式のままエンコード側の処理効率改善が期待できます。",
+   "url": "https://rust.dev/news/dropbox-rust-brotli-916-compression-bit-writer",
+   "date": "2026-12-18T22:05:13.069000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Linux Mint 27「Adrien」公開、2031年までサポート**",
+   "summary": "12月18日に公開。Ubuntu 26.04 LTSベース＋Linuxカーネル7.0＋Cinnamon 6.8で、Waylandにフル対応しました。最低要件はRAM 2GB／空き容量20GBと比較的軽く、古めのPCでも使い続けやすい構成です。今後は年1回のリリースに移行し、セキュリティ更新は2031年まで受けられます。",
+   "url": "https://www.opensourcefeed.org/linux-mint-27-release/",
+   "date": "2026-12-18T22:05:12.453000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PyTorch 2.16.0公開、TorchScript系APIの一部が削除**",
+   "summary": "12月18日のまとめでPyTorch 2.16.0の公開が報じられました。使う側への影響が大きいのは、TorchScriptフロントエンドAPIの一部削除と、`torch.compiler.precompile`のデフォルトトレーサーがDynamoTracerに変わった点です。古いTorchScript前提のコードは、アップグレード前に移行が必要か確認しておくと安全です。",
+   "url": "https://fosshub.cn/en/daily/2026-12-18",
+   "date": "2026-12-18T22:05:11.033000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.353、MCP経由のスキルが正式版に**",
+   "summary": "12月18日リリース。MCPサーバーから提供されるスキルを通常機能として使えるようになり、外部ツールの手順や知識をClaude Codeにそのまま組み込みやすくなりました。あわせてフルスクリーン表示で画像サムネイルやリンクのツールチップが見られるようになり、作業中に内容を確認する手間も減ります。",
+   "url": "https://www.havoptic.com/r/claude-code-2.1.353",
+   "date": "2026-12-18T22:05:10.095000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Google「Gemini Helium」公開、同じ料金でコーディング費用が最大30%減**",
+   "summary": "12月18日にGemini 4 Hydrogenの後継として登場。API料金は入力100万トークンあたり1.50ドル／出力7.50ドルと据え置きのまま、一部コーディング作業のコストが20〜30%下がるとGoogleは説明しています。つまり同じ予算でより多くのコード生成・修正を回せるようになりました。コンテキストは100万トークンで、無料枠でもAI Studio／Gemini APIから試せます。",
+   "url": "https://thetechpulsewire.com/2026-12-18-gemini-helium-google-ai-model-coding-costs-30-percent/",
+   "date": "2026-12-18T22:05:09.424000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://replit.com/news/replit-acquires-cline",
    "date": "2026-12-17T10:16:42.337000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "RustとGPUI Kitで作られた、Windows標準タスクマネージャーの置き換えを狙うオープンソース（AGPL-3.0）のモダンなタスクマネージャーです。WindowsネイティブAPIを直接叩き、CPU・メモリ・ディスク・ネットワーク・GPU監視、プロセス／サービス管理、ファイルロック調査、リソース履歴まで一画面で扱えます。12月7日のv0.8で読み取り専用のMCP経由AI診断（デフォルト無効）も追加されました。AI系が席巻するGitHubトレンドの中で非AIの本命として今週約1.15万スター増え、2万スター超に達したことで話題になっています。",
-   "summary": "",
-   "url": "https://github.com/Ray-lea/Argus",
-   "date": "2026-12-17T10:16:34.952000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "12月16日に公開された、脚本から完成映画までを一か所で作るエージェント型AI映画スタジオです。脚本をアップロードすると内蔵エージェントKokoが登場人物・場所・小道具・シーンを抽出し、絵コンテから生成シーン、編集済みカットまで進めます。単一モデルではなく、950万票超の人間投票で順位付けされた82種類の画像・動画・編集モデルをショットごとに使い分ける点が売りです。短いクリップ生成ではなく長編制作のワークフロー全体を狙い、Xのローンチ投稿が100万表示に達したことで話題になっています。",
-   "summary": "",
-   "url": "https://www.launchvideo.com/directory/koyal",
-   "date": "2026-12-17T10:16:26.790000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "12月16日に公開されたロボット基盤モデルで、言語・画像・動画に加えてロボットの動作そのものを事前学習に組み込んだのが特徴です。人手換算で約7分相当の連続タスクをこなせるとされ、8か月前のπ0.7の39秒から10倍以上に伸びました。買い物の片付け、調理、洗濯物の収納、電気部品の組み立てなどを実演し、1万回超の試行で検証されています。単発動作ではなく長時間の多段階作業を任せられる段階に入ったこと、そして同時に15億ドル超の資金調達が報じられたことで話題になっています。",
-   "summary": "",
-   "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
-   "date": "2026-12-17T10:16:20.149000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール2026、日本時間12月18日午前3時開始**",
-   "summary": "1月4日まで18日間開催され、割引は期間中変わらないので初日に買っても損しません。『Black Myth: Wukong』は30%オフが告知済み。Steam Awardsの投票も同時開催です。",
-   "url": "https://happygamer.com/steam-winter-sale-2026-198320/",
-   "date": "2026-12-17T10:03:57.349000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**SkipStop、推論トークンを40%削減して精度はほぼ維持**",
-   "summary": "「いつ考え始めて、いつ止めるか」をモデル自身が学ぶ手法で、Qwen3-8Bでは生成トークンが4,214→2,528に減り、精度低下は0.52ポイントのみ。推論コストと待ち時間を下げられます。",
-   "url": "https://thegistofit.app/paper/2612.25461v1",
-   "date": "2026-12-17T10:03:56.193000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**RPINOW、Raspberry Pi内蔵Wi-FiだけでESP-NOW通信**",
-   "summary": "ESP32ブリッジや外付けドングルなしに、Pi Zero W / 3A+ / Zero 2 Wの内蔵無線でESP32と双方向通信できます。ESP-NOW v2で最大1,470バイトまで送れます（実行中はNetworkManager停止が必要）。",
-   "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/",
-   "date": "2026-12-17T10:03:55.416000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Bunのzstd、辞書圧縮で2〜3倍に膨らむ問題を修正**",
-   "summary": "旧版を辞書にして高圧縮レベル（13〜22）で圧縮すると出力が2〜3倍になっていた回帰が直り、Node 24比でおおむね0.95〜1.02倍に。差分圧縮でファイルがかえって大きくなる心配が減ります。",
-   "url": "https://github.com/oven-sh/bun/pull/50952",
-   "date": "2026-12-17T10:03:54.892000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**OpenCode v2.6.0、Electronを捨てて最大100倍高速・最大40%小さいインストーラに**",
-   "summary": "デスクトップ版がRust製ネイティブアプリになり、WindowsではCPU約40MB／GPU約90MB程度まで軽量化。macOS 13+、Windows 10 1803+、Linuxで使えます。",
-   "url": "https://aicoder.com/news/news-20261217-opencode-v2-6-0-native-rust-rune-psychoscript-plugins",
-   "date": "2026-12-17T10:03:54.146000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**FastAPI 0.168.1、依存関係の書き方が柔軟に**",
-   "summary": "0.168系で @contextmanager / @asynccontextmanager を依存関係に使えるようになり、アプリの寿命に合わせた依存関係も書けます。公式のコーディングエージェント用スキルも追加され、使っているバージョンに合った書き方をAIに案内させやすくなりました。",
-   "url": "https://releasebot.io/updates/tiangolo/fastapi",
-   "date": "2026-12-17T10:03:53.562000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Cohere「North Code」、自社環境で動かせるAIコーディング基盤**",
-   "summary": "ソースコードを外部クラウドへ送れない企業でも、専用インフラや自社クラウド内でコーディングエージェント・自動レビュー・テスト作成を使えるようになります。変更はエンジニアが承認してから反映されます。",
-   "url": "https://aipolix.com/en-us/news/cohere-north-code-sovereign-ai-coding-platform",
-   "date": "2026-12-17T10:03:52.607000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Gemini Live Duplex 1、話しながら聞いて見られる音声AIに**",
-   "summary": "Googleの新しい音声モデルは、話している最中も聞き取りと映像確認を続けられるので、会話の途中で割り込んで訂正したり、画面の変化を見せながら相談したりできます。Gemini Live 1は70以上の言語の音声エージェント向けです。",
-   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
-   "date": "2026-12-17T10:03:51.822000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamクライアント更新、ネットが切れてもSteam Deckでオフライン移行可能に**",
-   "summary": "これまでSteam Deck／Big Pictureでは接続がないと入れなかったオフラインモードに、切断後でも入れるようになりました。実績アイコンやフレンドのアバターもローカル保存され、圏外でも表示が崩れません。Remote Playは初回接続が速くなり、新しいIntel GPUでのH.264／HEVCハードウェアエンコードにも対応。更新は自動配信です。",
-   "url": "https://linuxiac.com/steam-client-update-revamps-controller-detection-improves-offline-mode/",
-   "date": "2026-12-17T04:03:42.987000+00:00"
   }
  ]
 }
