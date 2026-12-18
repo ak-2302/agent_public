@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-18T04:04:18.063000+00:00",
+ "generated_at": "2026-12-18T10:17:07.329000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Metaが、Museの音声対話を支えるspeech-to-speechモデルを開発者向けに開放しました。Meta Model API経由で接続時間あたり0.02ドル/分（秒単位課金、無音時間も含む）、200種類以上のプリセット音声と11言語に対応し、検索や推論はバックエンドのテキストモデルへ委譲できます。音声エージェントを自作する際の「声の層」を安く借りられるようになった点と、委譲分のトークン料金が別途かかる課金設計が話題です。",
+   "summary": "",
+   "url": "https://www.techtimes.com/articles/332736/20261218/meta-muse-realtime-voice-api-opens-developers-2-cents-per-minute-bills-silence-reasoning-extra.htm",
+   "date": "2026-12-18T10:17:07.329000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "12月17日に安定版が公開され、サンドボックス内で失敗したコマンドを制限なしで再実行する際に、改めて別途承認が必要になりました。シンボリックリンク経由でも読み取り専用制限が維持される修正も入り、承認したはずの範囲より弱い制限でコマンドが走る抜け道を塞いでいます。コーディングエージェントの権限設計が「便利さ」から「承認の境界の厳密さ」へ寄っている流れを象徴するアップデートです。",
+   "summary": "",
+   "url": "https://codex.danielvaughan.com/2026/12/18/codex-v0179-stable-sidebar-toggle-vim-copy-sandbox-retry-approval-cloud-pins/",
+   "date": "2026-12-18T10:17:07.230000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "ロンドンのAIラボVerticalが、ハードウェア設計の「自律エンジニア」を掲げて1,500万ドルのシード調達とともに登場しました。設計目標を受け取ると、シミュレーションの構築・実行・物理法則との照合・設計の改良までをクラウド上で24時間回し続ける構想で、航空宇宙・核融合・核分裂など5社の顧客と約200の設計パートナーがいるとしています。コーディング以外、物理世界のエンジニアリングにエージェントが本格参入する事例として注目されています（現在はウェイトリスト制）。",
+   "summary": "",
+   "url": "https://siliconangle.com/2026/12/17/vertical-launches-with-15m-to-build-tireless-autonomous-hardware-engineer/",
+   "date": "2026-12-18T10:17:07.200000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "シリコンスピン量子ビットとCMOS制御回路を、STMicroelectronicsの商用28nm FD-SOIプロセスで300mmウェハ上に一緒に作るプラットフォームの詳細がIEDM 2026で発表されました。極低温設計キットや超伝導配線への移行経路まで含むのがポイントで、量子プロセッサを特殊な試作ラインではなく既存の半導体製造基盤で量産できるか、という実用化の核心に踏み込んだ内容として注目されています。",
+   "summary": "",
+   "url": "https://www.quobly.io/press-releases/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors-at-iedm-2026/",
+   "date": "2026-12-18T10:16:38.609000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steam Replay 2026公開、見るだけで50XPバッジ**",
+   "summary": "自分の2026年のプレイ時間やよく遊んだゲーム、実績を振り返れる公式ページが公開中です。今年は完了した「Achievement Sets」も表示されます。対象は1月1日〜12月14日（GMT）のオンライン時間で、それ以降は含まれません。全体では2026年発売タイトルへのプレイ時間が10%にとどまり、8年以上前の作品が46%を占めたそうです。",
+   "url": "https://www.notebookcheck.net/Steam-Replay-2026-is-live-as-new-games-take-just-10-of-playtime.1480923.0.html",
+   "date": "2026-12-18T10:05:00.252000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**NuXS：MoEモデルの無駄な計算を省き、推論レイテンシを最大約44%削減（論文）**",
+   "summary": "入力に応じて専門家（expert）の数を変える適応型MoEは、従来の実行系では空き枠まで処理してしまい速度が出にくい問題がありました。NuXSは実在する経路だけを処理し、50%を空きにした場合にMoE層のレイテンシを学習時35.2%、推論時34〜44%削減。同じGPUでより速く／安くLLMを配信できる可能性を示すarXivプレプリントです。",
+   "url": "https://syncai.news/article/nuxs-efficient-execution-of-adaptive-compute-moes-d502b6",
+   "date": "2026-12-18T10:04:59.393000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Arduino UNO UWB Shield発売、UNO Qに室内測位を追加して$36.15**",
+   "summary": "UNO Q専用シールドで、タグやスマホまでの距離測定と、固定アンカーとして使う屋内位置測位（RTLS）に対応します。GPSが届かない室内で「物や人がどこにあるか」を測る試作が、専用基板を自作せず始められます。価格は$36.15／€36.72と報じられています（従来のAVR／Renesas UNO対応とはされていません）。",
+   "url": "https://pinoutfeed.com/article/arduino-uno-uwb-shield-dcu150-sr150-uno-q-december-2026",
+   "date": "2026-12-18T10:04:58.704000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Lance 2.3、AIデータセットを小さくしつつランダム読み出しも維持**",
+   "summary": "列ごとに符号化を自動選択する新フォーマットが安定版になりました。例として、事前トークン化したテキストは2,048トークン行が8,192バイト→4,608バイト（約44%減）でも、行の位置へ直接アクセスできます。学習用データの保管容量と、クラウドストレージへのリクエスト数を同時に抑えやすくなります。新規書き込みでのopt-in方式です。",
+   "url": "https://www.unite.ai/lancedb-releases-lance-2-3-to-unify-ai-dataset-scans-and-random-reads/",
+   "date": "2026-12-18T10:04:58.051000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**DuckDB公式アプリ「dux」プレビュー：データを外に出さず自然言語で分析**",
+   "summary": "macOS／Windows向けのオープンソース（MIT）アプリで、CSVなどのファイルをドラッグして質問すると、ローカルで動くモデルがDuckDB用SQLを作って集計やグラフ化まで行います。データも質問も端末外へ送られません。AI利用にはモデル取得が必要で、Apple siliconでは16GBメモリからQwen3.5 9B（約5.7GB）が案内されます。SQLエディタとターミナルも同梱です。",
+   "url": "https://github.com/duckdb/dux",
+   "date": "2026-12-18T10:04:57.397000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python Developers Survey 2026公開：uv利用39%、pyproject.tomlがrequirements.txtを逆転**",
+   "summary": "180か国超・1.5万人超の回答で、依存関係を`pyproject.toml`に書く人が51%、`requirements.txt`は46%でした。uvは依存管理・環境管理とも39%が利用。新規プロジェクトでは、まずuv＋pyproject.tomlで始めるのが周囲と合わせやすい構成になっています。Pythonを主言語とする人の80%はAIツールを日常的に使っているそうです。",
+   "url": "https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/",
+   "date": "2026-12-18T10:04:56.452000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.352、積み重ねたブランチをまとめてレビュー可能に**",
+   "summary": "`/code-review --stack`で対象ブランチと土台のブランチ群を1回でレビューし、指摘をブランチごとに整理できます。`--comment`を付けると各指摘が対応するPRへ投稿されるので、PRを1つずつ開く手間が減ります。MCPツールも引数単位で許可／確認／拒否を設定でき、たとえば特定リポジトリへのPR作成だけを絞れます。",
+   "url": "https://tesseract.dev/reports/coding-agents/claude-code/2.1.352/",
+   "date": "2026-12-18T10:04:56.163000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Tencent Hy Image 3.5正式版、透過PNGを直接生成できて2K 1枚約$0.032**",
+   "summary": "アイコンやステッカー用素材で後から背景を切り抜く手間が減ります。アルファチャンネル付き透過出力、既存画像からの切り抜き、レイヤー分離に対応し、参照画像は最大5枚。API料金は通常2Kが0.20元（約$0.032）／枚、透過2Kは0.30元（約$0.048）で、入力側は課金されません。上限は2Kです。",
+   "url": "https://eastfrontier.com/2026/12/18/tencents-hy-image3-5-adds-transparent-layers-and-prices-2k-ai-images-at-rmb0-20/",
+   "date": "2026-12-18T10:04:55.449000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://i10x.ai/news/future-agi-omega-open-source-agent-framework-test-claims-exactly-once",
    "date": "2026-12-16T22:16:53.714000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "RustプログラムをLean 4で形式検証するGoogleのオープンソースalphaです。プログラム・仕様・証明を照合し、証明済み／仮定／不正を分けたレシートを出します。`cargo anneal verify`のように型検査の延長で契約を機械検証し、unsafe Rustやメモリ安全性以外の正しさまで広げる狙いが、AI生成コードの信頼性議論と重なって注目されています。現状はポインタなしスカラー中心の限定範囲です。",
-   "summary": "",
-   "url": "https://github.com/google/anneal",
-   "date": "2026-12-16T22:16:52.989000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "12月15日に公開されたAI動画生成モデルで、音声付きで最大60秒（ベータ）・最大40ショット・最大2Kの動画を一括生成でき、0.1秒単位のタイムスタンプ指示でカットや台詞、音楽を配置できます。Artificial Analysisでtext-to-video首位・image-to-video同率首位とされ、短い無音クリップをつなぐ従来方式から「音も含めた1シーン生成」へ進んだ点が話題です。Web・モバイル・APIで利用可能です。",
-   "summary": "",
-   "url": "https://www.businesswire.com/news/home/20261214033128/en/PixVerse-Unveils-V7-Frontier-AI-Video-Model-With-Greater-Speed-Precision-and-Lower-Cost",
-   "date": "2026-12-16T22:16:52.339000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "ガイドRNAを2つに分割して協調させることで、1塩基レベルの遺伝子変異を高感度かつ高特異度で検出する新手法です。12月15日に発表され、膵臓がん細胞のKRAS G12D/G12C変異の判別やSARS-CoV-2・リーシュマニアの検出で実証されました。従来法の誤検出を抑えつつ感度を落とさない点が、がん・感染症の分子診断や個別化医療への応用として注目されています。",
-   "summary": "",
-   "url": "https://www.ibsgranada.es/en/un-avance-en-la-tecnologia-crispr-desarrollado-por-investigadores-del-ibs-granada-abre-nuevas-posibilidades-para-el-diagnostico-del-cancer-y-las-enfermedades-infecciosas/",
-   "date": "2026-12-16T22:16:51.675000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセールは日本時間12月18日3時開始、1月5日3時まで**",
-   "summary": "Steam Winter Sale 2026は太平洋時間12月17日10時（日本時間12月18日3時）に始まり、2027年1月4日太平洋時間10時（日本時間1月5日3時）までです。欲しいゲームは今買わず、セール開始後に価格を確認するのがお得です。Steam Deckなどハードウェアの割引は確認されていません。",
-   "url": "https://steamdeckmachine.com/posts/steam-winter-sale-2026-dates-start-time-steam-deck/",
-   "date": "2026-12-16T22:04:36.883000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**CASCADE：強いモデルの技能メモを安いモデルが読むと成功率72.8%→96.6%**",
-   "summary": "Nature Machine Intelligence掲載の研究では、研究エージェントが検証済みの解法を技能として保存し、安いGPT-4.1-miniがそれを読むことで、材料・化学116タスクの成功率が72.8%から96.6%に上がりました。毎回高価なモデルで解かなくても、蓄積した手順を再利用してコストを下げられる可能性を示します。",
-   "url": "https://allatra.media/ai-tech/ai-tech-cascade-agentic-skill-memory",
-   "date": "2026-12-16T22:04:36.195000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Talaria 7：Wi-Fi 7＋Bluetooth＋GNSSを1チップに、小型ウェアラブル向け**",
-   "summary": "InnoPhase IoTがTalaria 7を発表しました。トライバンドWi-Fi 7、Bluetooth 6.3、Thread/Zigbee/Matter、ソフトウェアGNSS、Cortex-M33を1チップにまとめ、別チップやホストCPUを減らして基板面積と待機電力を抑えられます。サンプルは2027年第2四半期、量産は2027年末予定です。",
-   "url": "https://innophaseiot.com/press-releases/innophase-iot-unveils-the-worlds-smallest-tri-band-wi-fi-7-connected-mcu-with-bluetooth-and-gnss/",
-   "date": "2026-12-16T22:04:35.474000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**ilogs：LLMを使うロスレス圧縮がpaq8px比26倍速・1.4倍縮む**",
-   "summary": "オープンソースのilogsが公開されました。小型化したQwen3-0.6Bと圧縮エンジンを組み合わせ、エージェントログやWikipediaデータでpaq8px -8比26倍速、圧縮率は1.4倍良くなったと報告されています。ログを小さく速く保存したい場面で、重い高圧縮を現実的に試せるようになります。",
-   "url": "https://dailyai.report/story/2586dbe3-1104-4faa-af65-97d61310a276",
-   "date": "2026-12-16T22:04:34.817000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**X.Org Server 26.1：5年ぶりのメジャー更新、XWaylandも同時公開**",
-   "summary": "X11環境を使い続けている人向けに、X.Org Server 26.1とXWayland 26.1が12月16日に公開されました。ビルドはMesonのみになり、仮想画面用Xvfbの対応も広がります。実際に使える時期は各Linux/BSDディストリビューションのパッケージ化次第です。",
-   "url": "https://yazilimciningunlugu.com/en/news/5901e3e9bdd156e80610b2f8dae99a9e197bfe9e",
-   "date": "2026-12-16T22:04:34.181000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Hugging Face tokenizers 1.0：Pythonで最大50倍速く、wheelも小さく**",
-   "summary": "tokenizers v1.0.0が公開され、0.23比でエンコードが最大50倍速くなりました。トークンIDは99.99%同じなので、既存モデルの前処理をほぼそのまま高速化できます。Python wheel内のネイティブライブラリはLinux/macOSで2.1分の1に小さくなり、16プラットフォーム向けに配布されます。`pip install -U tokenizers`で更新できます。",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "date": "2026-12-16T22:04:33.591000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.349：MCPサーバーのイベント購読がベータ追加**",
-   "summary": "12月16日公開の2.1.349では、MCPサーバーからのイベントを購読できるようになり（Pro/Max/Ultraでオプトインベータ）、外部ツールの変化を作業中に受け取りやすくなります。Claude APIドキュメントを検索する組み込みプラグインも追加され、調べながら実装する手間が減ります。",
-   "url": "https://tesseract.dev/reports/coding-agents/claude-code/2.1.349/",
-   "date": "2026-12-16T22:04:31.808000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Google Lyria 4：最大5分の曲を1回0.10ドルで生成・部分編集**",
-   "summary": "音楽生成モデルLyria 4が使えるようになりました。45秒〜5分の曲をAPI 1リクエスト0.10ドルで作れ、気に入らない区間や楽器だけを直す編集も1回0.10ドルです。曲全体を作り直さずに済むので、試行錯誤のコストが見通しやすくなります（APIは有料枠のみ）。",
-   "url": "https://ai.vi.ki/lyria-4-release",
-   "date": "2026-12-16T22:04:31.061000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**「s&box」がSteamで無料化　Garry's Mod後継サンドボックス**",
-   "summary": "これまで有料だったFacepunchのサンドボックスゲームが、12月16日から無料で遊べるようになりました。Steamワークショップにも対応し、他の人が作ったゲームやマップを入れて遊びやすくなっています。無料化前に購入していた人には、限定の服やプレイヤーモデルなどの特典が付きます。",
-   "url": "https://m2.4gamer.net/games/062/G106239/20261216020/",
-   "date": "2026-12-16T16:04:19.407000+00:00"
   }
  ]
 }
