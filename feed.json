@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-18T22:17:30.956000+00:00",
+ "generated_at": "2026-12-19T04:05:11.369000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『Vampire Survivors』のponcle新作『Vampire Party』が12月20日まで無料配布**",
+   "summary": "最大4人で岩を投げ合うパーティゲームがSteamに登場し、12月20日（日本時間12月21日午前1時）までに受け取れば永久に所有できます。期間後は1.99ドル。週末の集まり用に今のうちにライブラリへ入れておくのがおすすめです。",
+   "url": "https://theunlockreport.com/news-vampire-party-poncle-free-steam-december-20",
+   "date": "2026-12-19T04:05:11.369000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**エージェントの「振り返り」を最大5.2倍速くするTurboReflect（arXiv）**",
+   "summary": "LLMエージェントが自分の出力を点検するreflection処理でKVキャッシュを再利用し、vLLM比でコスト最大3.1分の1、応答遅延最大5.2分の1を報告した論文です。実現すればエージェントの待ち時間と利用料の両方が下がります。ただし内部ベンチマークでの評価で、一般環境での検証はこれからです。",
+   "url": "https://tiwen.com/news/en/tech/arxiv-llm-rl.html",
+   "date": "2026-12-19T04:05:10.604000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Arduino App Lab 0.13：サードパーティ製「Bricks」が使えるように**",
+   "summary": "UNO Q / VENTUNO Q向け開発環境が更新され、機能モジュール「Bricks」をArduino公式以外からも取り込めるようになりました。署名付きインデックスで出所を確認でき、アプリの再起動も高速化。使える部品・機能の選択肢が広がります。",
+   "url": "https://pinoutfeed.com/article/arduino-app-lab-0-13-app-cli-0-15-third-party-bricks-signed-index-december-2026",
+   "date": "2026-12-19T04:05:09.808000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Android 18がAV2動画コーデック対応の準備を開始**",
+   "summary": "AV1の後継AV2は同画質で約30%少ないデータ量が見込まれ、将来スマホで動画を見るときの通信量削減や高画質化につながります。Android 18ベータにAV2ファイルの認識コードが入り始めましたが、まだ再生はできず、YouTubeも2027年初めにWebから配信開始予定です。",
+   "url": "https://mediasat.info/en/2026/12/17/google-is-preparing-android-18-for-the-av2-video-codec/",
+   "date": "2026-12-19T04:05:09.129000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Metaのプロトタイピングツール「Origami Studio」がApache 2.0でオープンソース化**",
+   "summary": "有償・社内向けだったインタラクティブプロトタイプ作成ツールが無料で使えるようになりました。macOSエディタ、Core Animationレンダラー、クロスプラットフォームのC++エンジン、iOS用ビューアアプリまで一式公開されています。",
+   "url": "https://alternativeto.net/news/2026/12/origami-studio-is-now-open-source/",
+   "date": "2026-12-19T04:05:08.362000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**MCP Python SDK 2.4：OAuthクライアント内蔵で認証まわりが楽に**",
+   "summary": "12月18日公開のMCP Python SDK 2.4.0は、トークンの取得・保存・更新を行うOAuthクライアントを標準搭載しました。これまで自前で書いていたMCPサーバーへのログイン処理をSDK任せにでき、Skills対応も追加。Pythonでエージェント連携を作る際の手間が減ります。",
+   "url": "https://aicassindra.com/research/2026/12/19/framework-watch-mcp-python-sdk-2-4-agents-sdk-0-28-claude-code-2-1-353.html",
+   "date": "2026-12-19T04:05:07.041000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Perplexityがコーディングエージェント参入、作業途中でモデル切替可能に**",
+   "summary": "「Perplexity for Engineering」はAnthropic・OpenAI・Google・xAIのモデルを1つの作業の中で切り替えながら使えるコーディングエージェントです。ローカル環境でもクラウドでもコードの作成とテストができ、差分・レビュー・PRを1つの画面にまとめられます。Pro以上のプランで即日利用可能になりました。",
+   "url": "https://airace.vn/en/news/perplexity-enters-ai-coding-race-with-model-agnostic-perplexity-for-engineering",
+   "date": "2026-12-19T04:05:06.324000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**ChatGPTの音声会話が「見ながら」話せるように：GPT-Live-1.2公開**",
+   "summary": "OpenAIの新音声モデルGPT-Live-1.2が、聞く・話す・見るを同時にこなすようになりました。Plus以上のプランではiOS/Androidアプリで、スマホのカメラ映像や画面共有を見せながら会話でき、メニューの翻訳や初めて使うアプリの操作相談がその場でできます。音声の種類も15種増えて全41種に。Free/Goには軽量版Quipが既定になります。",
+   "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
+   "date": "2026-12-19T04:05:05.727000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "12月17日10時（太平洋時間）から18日間開催で、Steam Awards 2026の投票も同時開始（投票は1月2日まで）。ウィッシュリスト品が20%以上割引になると通知メールが届くので、欲しいゲームを安く買うチャンスです。Steam Deck本体の割引は未発表です。",
    "url": "https://www.kaowpodz.com/news/steam-winter-sale/",
    "date": "2026-12-17T16:03:49.573000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**arXiv新着：自然言語でLLMを専門化する「Model Specializer」ほか3件**",
-   "summary": "専門家のデータでLLMを調整するエージェント型手法で、敵対的ユーザー150回テストでは事前条件と監査で失敗率が15%→5%に低下。プログラミングなしで自社データ向けモデルを作る道が具体化してきました（いずれもプレプリント）。",
-   "url": "https://tiwen.com/news/en/tech/arxiv-16.html",
-   "date": "2026-12-17T16:03:48.878000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**GigaDevice、GD32向けにエッジAI自動デプロイツールを発表**",
-   "summary": "12月17日の開発者サミットで、モデル作成から実機へのワンクリック配置までを自動化するGD32 DevSuite／Embedded AI／AutoMLなどを公開。シミュレーションで作ったAIをマイコン実機へ移す手作業が減り、組込AIの試作が速くなります。",
-   "url": "https://ai123.com/newshub/21096",
-   "date": "2026-12-17T16:03:48.174000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**RoadRunner 3.5.0、HTTP圧縮がBrotli対応の統一ミドルウェアに**",
-   "summary": "gzip／zstdを個別設定していた構成が `compression` 1つにまとまり、ブラウザのAccept-Encodingに応じてzstd→Brotli→gzipの順で自動選択されます。PHPアプリの転送量を減らしつつ、設定ミスも減らせます（移行時は設定名の変更が必要）。",
-   "url": "https://rescuephp.com/news/roadrunner-3-5-0-brotli-compression-middleware-amqp-1-0-jobs-driver-activemq-art",
-   "date": "2026-12-17T16:03:47.243000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**OSS「Lampas」、1.6兆パラメータモデルを7か国11枚のGPUで分散実行**",
-   "summary": "Apache-2.0で公開され、DeepSeek V4 Proを欧州7か国のRTX PRO 6000×11枚で中央値17.8 tokens/秒で動かしたと報告されています。巨大モデルを1か所の巨大クラスタなしで試せる選択肢が広がります（同時接続時の性能やプライバシー保証は未検証）。",
-   "url": "https://news.aistacksignal.com/trillion-gpus",
-   "date": "2026-12-17T16:03:46.765000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python 3.16.0 alpha 3が公開、正式版は2027年10月5日予定**",
-   "summary": "Noneのときの代替値を書く新しい `??` 演算子や高速化されたuuidなどが入っています。alphaは本番用ではありませんが、今のうちに試せば将来のコードを短く書ける書き方を先取りできます。",
-   "url": "https://tecadmin.net/python-3-16-release-date-features/",
-   "date": "2026-12-17T16:03:46.074000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**OpenCode 2.6.0、Electronを捨てて最大100倍高速に**",
-   "summary": "デスクトップ／Web版がRust製のネイティブ実装になり、Windowsではメモリ使用量がCPU 40MB・GPU 90MB程度まで低下、インストーラも最大40%小さくなりました。低スペックPCでもAIコーディングツールを常駐させやすくなります。",
-   "url": "https://www.havoptic.com/r/opencode-2.6.0",
-   "date": "2026-12-17T16:03:45.289000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Google、サイバー防御専用AI「Gemini Titanium」を発表**",
-   "summary": "一般公開ではなく承認済みパートナー向けですが、検証ではChromiumの未知の脆弱性を140件発見。普段使うChrome側の穴が先回りで見つかり、修正されやすくなるのがユーザー側の変化です。料金は入力100万トークン6ドル／出力30ドルとされています。",
-   "url": "https://news.yahoo.co.jp/articles/80a1f593ecd9f61eaee10a986565363464d947f4",
-   "date": "2026-12-17T16:03:44.687000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "12月16日、エージェント型ソフトウェア作成プラットフォームのReplitが、オープンソースAIコーディングエージェントClineの開発元を買収したと発表しました。Replit史上4件目で最大の買収で、Clineチーム全員が即日合流します。Clineは1500万回超ダウンロードされ、Samsung・SAP・Oracleなどのエンジニアリングチームでも使われてきました。クラウド型のReplitにClineのオンプレミス実行技術が加わり、企業がエージェントの実行場所とモデルを選べるようになる点が狙いです。コードはApache 2.0のまま公開が続く一方、ホスト型アカウントの新規登録は終了したため、利用者への影響も含めて話題になっています。",
-   "summary": "",
-   "url": "https://replit.com/news/replit-acquires-cline",
-   "date": "2026-12-17T10:16:42.337000+00:00"
   }
  ]
 }
