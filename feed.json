@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-19T04:05:11.369000+00:00",
+ "generated_at": "2026-12-19T10:16:34.958000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "AIエージェントがGoogle Meet／Zoom／Teamsの会議に実参加者として入れるスキルで、Claude CodeやCodex、Cursor、Gemini CLIなどにインストールして使います。90以上の言語でリアルタイムに聞き取り・応答し、画面共有やスライド提示、ライブデモもできます。",
+   "summary": "なぜ話題か：コードや調査を任せられるエージェントが、その成果を話し合う会議には参加できないという空白を埋める発想で、Product Huntでも上位に入りました。エージェントが持つ文脈やツールをそのまま会議に持ち込める点が、単なる議事録ボットとの違いです。",
+   "url": "https://www.producthunt.com/products/agentcall-3",
+   "date": "2026-12-19T10:16:34.958000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Anthropicが12月17日にApache 2.0で公開したRust風の依存型システム言語で、プログラムの正しさをx86-64 Linux実行ファイルのバイト列まで証明できることを目指しています。証明アシスタントAnTTとx86／Linuxの形式モデルも同梱されています。",
+   "summary": "なぜ話題か：手書きAVX-512アセンブリを含む検証済みzlibが、予備ベンチマークでlibdeflateより約1.5倍速く解凍できたとされ、AIが書いたコードを人間が全部読まなくても信頼できる未来像として注目を集めています。ただし研究プレビューで未監査・未保守、本番利用は非推奨と明記されています。",
+   "url": "https://growthengineer.ai/news/anthropic-open-sources-rattle-a-language-that-proves-code-correct-down-to-x86",
+   "date": "2026-12-19T10:16:34.256000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Googleが12月18日に発表した高速モデルで、Gemini Hydrogenの後継としてGeminiアプリやGoogle検索、Gemini API／AI Studio／Antigravityに展開中です。100万トークンのコンテキストを持ち、API価格は入力100万トークンあたり1.50ドル、出力7.50ドルとHydrogenと同額です。",
+   "summary": "なぜ話題か：高頻度のツール呼び出しや並列サブエージェント、コーディングのような大量処理を低レイテンシ・低コストで回す用途に最適化され、大きなモデルが計画しHeliumが実作業を担う分業が前提になっています。日常のAIアシスタントのデフォルトが静かに置き換わる点でも影響が大きいです。",
+   "url": "https://www.talkandroid.com/541598-gemini-helium-google-launch/",
+   "date": "2026-12-19T10:16:33.720000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "ロチェスター大学の研究チームが、電気パルスで駆動する電子とスピン軌道相互作用を使い、シリコン量子ドット内のシリコン29核スピン群の位相をそろえることに成功しました（Science、12月17日）。",
+   "summary": "なぜ話題か：核スピンはシリコン量子ビットの周囲環境としてノイズ源にもなりますが、位相を制御できれば量子メモリや量子センシングの資源として使える可能性があります。外部の静磁場はまだ必要で、量子ゲートの誤り低減や大規模化が実証されたわけではない点も含め、シリコン量子ビットの制御手法として注目されています。",
+   "url": "https://progressradar.net/news/electrons-give-nuclear-spins-in-silicon-a-shared-phase",
+   "date": "2026-12-19T10:16:33.169000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『Raft』大型拡張「The Deep」が2027年初頭に登場**",
+   "summary": "舞台は海底へ移り、沈没した遺構の探索が追加されます。対応はPC（Steam）／PS5／Xbox Series X|Sで、既存の漂流サバイバルに深海探索という新しい遊び方が加わります。",
+   "url": "https://ikawogi.com/en/news/announcement-the-deep-expansion-raft-2026-12",
+   "date": "2026-12-19T10:03:58.346000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**マルチエージェントは、最適化した単一エージェントを上回るとは限らない**",
+   "summary": "4つのモデル基盤で比較した研究では、Sonnet 5やGemini 3.8 Flashでは単一エージェントが同等以上で、コストも安い傾向でした。SWE-bench Liteでは単一構成が66.2%／1件0.87ドル、マルチ構成が60.0%／1.29ドル。エージェントを増やす前に、単体の最適化が効くという結果です。",
+   "url": "https://github.com/jjakimoto/research-issues/issues/162",
+   "date": "2026-12-19T10:03:57.474000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**約5ドルのESP32-S3で、モデムチップなしの4G LTE通信を実証**",
+   "summary": "Wi-Fi無線をソフトウェア無線として使い、SIMカードなしで事業者コアへの認証に24回中24回成功したと報告されています。ただし10MHz帯域の実験室検証段階で、商用認証や通常利用できる段階ではありません。送信は電波法と許可された実験環境の範囲に限られます。",
+   "url": "https://chipdispatch.com/articles/5-esp32-s3-runs-a-full-4g-lte-stack-with-no-modem-chip-or-sim",
+   "date": "2026-12-19T10:03:56.937000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Rust製omnizip-rs、主要コーデックで参照実装とほぼ同等の圧縮率に**",
+   "summary": "3.25MBのCalgaryコーパスで、zstd -19との差は0.04%、LZMAはxz -9eと0.3%差、Brotli q9とDeflateは参照実装よりわずかに小さい結果でした。Rustだけで複数形式を扱いながら、ファイルサイズをほぼ犠牲にせずに済むようになっています。",
+   "url": "https://www.ribose.com/news/2026-12-18-omnizip-compression-benchmarks/",
+   "date": "2026-12-19T10:03:56.096000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**OpenCV 5.1.0、DNN推論をGPUメモリ上で実行可能に**",
+   "summary": "CUDAバックエンドが追加され、計算グラフをGPUメモリ内で回せるようになりました。画像処理と推論の間でデータを往復させる手間が減り、対応環境ではリアルタイム推論を高速化しやすくなります。あわせて新しい3Dツールキットも入っています。",
+   "url": "https://fosshub.cn/en/daily/2026-12-19",
+   "date": "2026-12-19T10:03:55.440000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**openai-python 3.74.1、ストリーミング処理が軽量化**",
+   "summary": "Responses APIのストリームを読み取る際のPython呼び出しが、テキスト差分あたり465回から144回へ減りました。長い生成をリアルタイム表示するアプリでは、CPU負荷と表示の遅れを抑えやすくなります。",
+   "url": "https://www.aicassindra.com/blogs/llm/openai_python_3_74_1_stream_drain_cost.html",
+   "date": "2026-12-19T10:03:54.869000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**iPhoneからMac上のClaude Code／Codexを操作できる「Vesper」が登場**",
+   "summary": "常時稼働のMac miniなどで動くエージェントが入力待ちになったとき、スマホから確認してワンタップで返答できるようになりました。対応はiOS／iPadOS 26以降とAppleシリコンMac（macOS 26以降）で、Windows／Linux／Androidには未対応です。",
+   "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/vesper-launches-remote-desktop-app-for-mac-that-controls-claude-code-and-codex-from-an-iphone/2494715",
+   "date": "2026-12-19T10:03:54.032000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Meta、30Bのローカル向けモデル「Muse Glimmer 1.5」を公開**",
+   "summary": "クラウドAPIなしで、対応GPUやMac上でコーディング／エージェント作業を回せるようになりました。重みはApache 2.0で、メモリを抑えるINT4／NVFP4量子化版も配布されています。オフラインで使える分、API料金を気にせず長時間タスクを試しやすくなります。",
+   "url": "https://www.etvbharat.com/en/technology/meta-muse-glimmer-1-5-advanced-agentic-ai-consumer-hardware-enn26121901611",
+   "date": "2026-12-19T10:03:53.163000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://chipdispatch.com/articles/opencode-swaps-electron-for-rust-claiming-100x-desktop-speedup",
    "date": "2026-12-17T22:17:56.023000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "プロンプトでWebアプリを作るAIビルダーLovableが12月17日、全プランでネイティブなiOS/Androidアプリの作成・公開まで対応しました。Expo + React Nativeで1コードベースから両OS向けに生成し、バックエンド構築、テスト、証明書やストア掲載文・スクリーンショット等の提出準備まで一つの流れにまとめています。なぜ話題か: これまでWeb止まりだったバイブコーディングがApp Store / Google Play配布まで届くようになり、既存Webアプリのモバイル化もできるためです。年内は最初のモバイルアプリ追加が最大20クレジット無料（1アカウント1回）。",
-   "summary": "",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "date": "2026-12-17T22:17:55.956000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Perplexityが12月17日、ローカル開発環境・リモートマシン・クラウドを横断して動くコーディングエージェント「Perplexity for Engineering」を公開しました。MacアプリとPerplexity CLI（macOS/Linux）でPro/Max/Enterprise向けに提供され、複数フロンティアモデルと常駐するTeammatesを一つのワークスペースから統括、Claude Code / Codex / Cursorのスキル・MCP・セッションやSSH設定も取り込めます。なぜ話題か: 検索の会社が開発現場のエージェント実行基盤に乗り出し、Artificial AnalysisのCoding Agent Index v2.1で60.2点・首位と主張しているためです。",
-   "summary": "",
-   "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
-   "date": "2026-12-17T22:17:55.845000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "中国の吉林大学などのチームが、水素・ランタン・スカンジウムの三元素化合物で約270K（約-3℃、氷点近く）の超伝導を実現し、12月16日にNatureへ複数チームの結果が掲載されました。なぜ話題か: 室温超伝導にまた一歩近づいた実験的証拠で、三元素を組み合わせると転移温度を押し上げられることが示されたためです。ただし現状はダイヤモンドアンビルで大気圧の数百万倍という極端な高圧が必要で、実用には程遠い点が大きな壁です。",
-   "summary": "",
-   "url": "https://interestingengineering.com/science/room-temperature-superconductivity-breakthrough",
-   "date": "2026-12-17T22:17:21.486000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamOS 0.5.12 Beta（Steam Frame）：視線トラッキングの精度と遅延を改善**",
-   "summary": "Steam Frame所有者向けのベータ更新で、SteamVR 2.19.7への更新に加え、視線トラッキングの精度・ノイズ・遅延が改善。外部マイク／スピーカー使用時のノイズ抑制や、Remote Playでコントローラー割り当てがずれる問題の修正、混雑した無線環境でのコントローラー接続改善も入っています。入手は設定＞システム＞システムアップデートチャンネルからベータ参加が必要です。",
-   "url": "https://www.gamingonlinux.com/2026/12/steamos-0-5-12-beta-for-steam-frame-brings-improved-eye-tracking-accuracy-noise-and-latency/",
-   "date": "2026-12-17T22:07:10.885000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**BlinkAgent：スマホ内だけで動くGUIエージェントが1ステップ2.05秒に**",
-   "summary": "クラウドに送らずスマホ上のVLMでアプリを操作するエージェントは、従来2ステップで26〜33秒かかる遅さが課題でした。この研究はUI要素ごとに視覚トークンを削り、推論を組み替えることで、Galaxy S26 Ultraで1ステップ平均2.05秒（最速ベースライン比2.2倍速）、成功率も最良ベースラインより10.7ポイント向上。日常タスクでは最大3.46倍速く終わりました。",
-   "url": "https://arxiv.org/abs/2612.26032",
-   "date": "2026-12-17T22:07:10.332000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ODROID-R1：2.5GbE＋NVMeの小型ボードが$85から**",
-   "summary": "自宅サーバーやNAS用途に使いやすい構成です。Cortex-A78クアッドコア、2.5ギガビットEthernet、M.2 NVMeスロットを載せ、2GBモデル$85／4GBモデル$125（12月17日時点の公式ストア表示）。Ubuntu 26.04.1とAndroid 16に対応します。一方でWi-FiとmicroSDスロットはないので、無線が必要な用途ではアダプタが要ります。",
-   "url": "https://pinoutfeed.com/article/hardkernel-odroid-r1-realtek-rtd1501-cortex-a78-sbc-december-2026",
-   "date": "2026-12-17T22:07:09.550000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**「圧縮しながら学習する」ロスレス動画コーデック研究：FFV1より小さく**",
-   "summary": "約100万パラメータの小さなAIが、処理済みフレームからその場で学習しながら圧縮する方式で、フルHD 13本の検証では固定モデル比でカメラ映像が平均7.1%、アニメ／ゲーム映像が14.3%小さくなり、全動画でロスレスのFFV1を上回りました。ただし完全一致で復元できるのは圧縮したのと同じマシンだけという制約があり、まだ製品ではなく研究段階です。",
-   "url": "https://theneuralfeed.com/article/learning-as-you-compress-neural-lossless-video-coding-with-little-or-no-pretrain/3m2GdJT3",
-   "date": "2026-12-17T22:07:08.795000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**systemd 263安定版：journalctlが約1.7倍速く、コンテナのコンソールに再接続可能に**",
-   "summary": "Linuxのログ調査が軽くなります。大きなジャーナル（100ファイル）でjournalctlの標準出力が約1.7倍速、検証は13秒→約5秒。切断したコンテナコンソールへ後から再接続できる仕組みや、初のRust製コンポーネントも入りました。2027年の各ディストリビューションに順次入っていく見込みです。",
-   "url": "https://www.phoronix.com/news/systemd-263",
-   "date": "2026-12-17T22:07:08.063000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Google ADK Python v2.17.0：分類を1回にまとめ、接続し直さず文脈を更新**",
-   "summary": "エージェントを作る側の手間が減ります。ClassifierNodeが複数の分類質問（動的な質問や独自ルーティング含む）を1回の呼び出しにまとめられ、Vertex AI Decisions APIにも対応。さらにアプリ全体をMCPサーバーとして公開でき、実行中セッションの文脈を再接続なしで更新できるようになりました。",
-   "url": "http://aiagentnews.io/stories/google-adk-python-v2-17-0-adds-vertex-ai-decisions-classifier-support-and-live",
-   "date": "2026-12-17T22:07:07.417000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Perplexityがコーディングエージェントに：ローカル／リモート／クラウドを横断**",
-   "summary": "Perplexity for Engineeringが公開され、MacアプリとCLI（macOS／Linux）から、手元のPC・SSH先のLinux/GPUサーバー・クラウドのどれでも同じエージェントに作業を任せられます。Claude Code／Codex／Cursorのスキル・MCP・セッションやSSH設定を取り込めるので、乗り換え時に環境を作り直す手間が減ります。対象はPro／Max／セルフサーブEnterpriseで、Windowsとブラウザ版は近日対応予定です。",
-   "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
-   "date": "2026-12-17T22:07:06.650000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Mistral 5 Nano／Flash プレビュー公開：100万トークン文脈のオープンモデルが安いAPIで**",
-   "summary": "使う側の変化は「長い文書や画像をまとめて読ませる処理を、安く・自前でも試せる」ことです。Nanoは95B（実働6.7B）で単体H100級でも動かせ、APIは入力100万トークンあたり$0.105／出力$0.30。Flashは422B（実働24B）で入力$0.21／出力$0.60。どちらも文脈長100万トークン、重みも公開（商用条件付きの改変MIT）で、Mistral Vibe有料ユーザーやOpenRouterからも使えます。",
-   "url": "https://s0u7a.net/en/blog/mistral-5-nano-flash-launch",
-   "date": "2026-12-17T22:07:05.895000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール2026開始、2027年1月4日まで**",
-   "summary": "12月17日10時（太平洋時間）から18日間開催で、Steam Awards 2026の投票も同時開始（投票は1月2日まで）。ウィッシュリスト品が20%以上割引になると通知メールが届くので、欲しいゲームを安く買うチャンスです。Steam Deck本体の割引は未発表です。",
-   "url": "https://www.kaowpodz.com/news/steam-winter-sale/",
-   "date": "2026-12-17T16:03:49.573000+00:00"
   }
  ]
 }
