@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-20T10:16:48.640000+00:00",
+ "generated_at": "2026-12-20T16:04:49.883000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamクライアント更新：Steam Deckがネットなしでもオフラインモードに入れるように**",
+   "summary": "12月16日の安定版クライアントで、Big Picture／Steam Deckで接続がない状態でも「Go Offline」が使えるようになりました。これまでは機内など圏外に入ってからではオフライン切替自体ができませんでした。旅行前にWi-Fiのある場所でクライアントを更新しておけば、圏外でもそのまま遊べます。",
+   "url": "https://vr.one/blog/steam-update",
+   "date": "2026-12-20T16:04:49.883000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**動画ワールドモデルをエッジで2.4〜3.0倍速く、消費電力は59〜70%減**",
+   "summary": "学習不要の制御手法DARCが、Jetson AGX Thor上で動画ワールドモデルの推論を2.4〜3.0倍高速化し、エネルギーを59〜70%削減したと報告されました。品質はほぼ参照モデル並みとのことで、ロボットや車載のような電力制約の厳しい環境でも、重い動画予測モデルを現実的に回せる可能性が広がります。",
+   "url": "https://blog.darkwood.com/article/from-arxiv-accelerating-video-world-models-at-the-edge-via-defect-adaptive-reanchoring",
+   "date": "2026-12-20T16:04:49.058000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**M5Stamp Stamp-C6：$7でWi-Fi 6＋Thread/Zigbee、18×17.6mm**",
+   "summary": "M5Stackの切手サイズボードにESP32-C6版が登場。2.4GHz Wi-Fi 6、Bluetooth LE、Thread/Zigbee対応で、8MBフラッシュ、バッテリー充電回路付き、ディープスリープは約13µA。ドアセンサーや環境モニタのような電池駆動ノードを、スマートホームのメッシュに直接つなげて安く作れるようになります。価格は$7（DIP版$7.50）。",
+   "url": "https://thequantumdispatch.com/articles/m5stamp-c6-esp32-c6-thread-zigbee-module",
+   "date": "2026-12-20T16:04:47.618000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Immich 4.0：自宅写真サーバがパスキー対応、再スキャンは最大14倍速に**",
+   "summary": "セルフホスト型写真管理Immichの4.0が12月18日に公開。パスキーログイン、HDRプレビュー、外部ライブラリの再スキャン最大14倍速化が入りました。ファイルアップロード経由のRCE脆弱性の修正も含まれているので、家族など他人のアップロードを受け付ける環境は早めの更新が安全です。注意点はモバイルアプリがv3以降必須なこと。",
+   "url": "https://s-scottek.com/news/immich-4-0-passkeys-hdr-futo-backups-release",
+   "date": "2026-12-20T16:04:47.017000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python 3.16 alpha 3：`??`演算子で「Noneなら代替値」が短く書けるように**",
+   "summary": "12月15日公開のalpha 3で、値がNoneのときに代替値を返す`??`演算子が実際に動くようになりました。`x if x is not None else default`のような書き方が短くなります。正式版は2027年10月5日予定でまだ先なので、本番は3.15.3のまま、ライブラリ作者が先行検証する段階です。",
+   "url": "https://thekernelbrief.com/blog/python-3-16-release-date-new-features",
+   "date": "2026-12-20T16:04:46.194000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**GitHub CopilotがXcode標準搭載に：beta版も拡張も不要に**",
+   "summary": "Xcode 27.3の内蔵コーディングアシスタントでCopilotが正式利用可能になりました。Settings > Intelligenceで設定するだけで、全Copilotプラン対応。プロジェクトの調査から複数ファイルにまたがる変更まで、普段使いの安定版Xcodeの中でエージェントに任せられます。",
+   "url": "https://agentsnacks.ai/daily/2026-12-18-copilot-xcode-generally-available/",
+   "date": "2026-12-20T16:04:45.590000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Gemini Decision 2：数百の判定を1回で、120〜170msで返せるように**",
+   "summary": "Googleの判定専用モデルが更新され、テキスト・画像・音声・動画・PDFを読み、yes/no・選択式・評価など数百の質問への確率スコアをまとめて返せるようになりました。料金は入力100万トークンあたり$0.10（出力は無料）で据え置き。分類やモデレーション、ランキングを生成モデルで回すより安く速く済み、AI Studioには無料枠もあります。",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-releases-gemini-decision-2-an-ai-model-that-answers-hundreds-of-yes/no-questions-in-milliseconds/articleshow/136898168.cms",
+   "date": "2026-12-20T16:04:44.398000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -424,62 +480,6 @@
    "summary": "最大4人で岩を投げ合うパーティゲームがSteamに登場し、12月20日（日本時間12月21日午前1時）までに受け取れば永久に所有できます。期間後は1.99ドル。週末の集まり用に今のうちにライブラリへ入れておくのがおすすめです。",
    "url": "https://theunlockreport.com/news-vampire-party-poncle-free-steam-december-20",
    "date": "2026-12-19T04:05:11.369000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**エージェントの「振り返り」を最大5.2倍速くするTurboReflect（arXiv）**",
-   "summary": "LLMエージェントが自分の出力を点検するreflection処理でKVキャッシュを再利用し、vLLM比でコスト最大3.1分の1、応答遅延最大5.2分の1を報告した論文です。実現すればエージェントの待ち時間と利用料の両方が下がります。ただし内部ベンチマークでの評価で、一般環境での検証はこれからです。",
-   "url": "https://tiwen.com/news/en/tech/arxiv-llm-rl.html",
-   "date": "2026-12-19T04:05:10.604000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Arduino App Lab 0.13：サードパーティ製「Bricks」が使えるように**",
-   "summary": "UNO Q / VENTUNO Q向け開発環境が更新され、機能モジュール「Bricks」をArduino公式以外からも取り込めるようになりました。署名付きインデックスで出所を確認でき、アプリの再起動も高速化。使える部品・機能の選択肢が広がります。",
-   "url": "https://pinoutfeed.com/article/arduino-app-lab-0-13-app-cli-0-15-third-party-bricks-signed-index-december-2026",
-   "date": "2026-12-19T04:05:09.808000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Android 18がAV2動画コーデック対応の準備を開始**",
-   "summary": "AV1の後継AV2は同画質で約30%少ないデータ量が見込まれ、将来スマホで動画を見るときの通信量削減や高画質化につながります。Android 18ベータにAV2ファイルの認識コードが入り始めましたが、まだ再生はできず、YouTubeも2027年初めにWebから配信開始予定です。",
-   "url": "https://mediasat.info/en/2026/12/17/google-is-preparing-android-18-for-the-av2-video-codec/",
-   "date": "2026-12-19T04:05:09.129000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Metaのプロトタイピングツール「Origami Studio」がApache 2.0でオープンソース化**",
-   "summary": "有償・社内向けだったインタラクティブプロトタイプ作成ツールが無料で使えるようになりました。macOSエディタ、Core Animationレンダラー、クロスプラットフォームのC++エンジン、iOS用ビューアアプリまで一式公開されています。",
-   "url": "https://alternativeto.net/news/2026/12/origami-studio-is-now-open-source/",
-   "date": "2026-12-19T04:05:08.362000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**MCP Python SDK 2.4：OAuthクライアント内蔵で認証まわりが楽に**",
-   "summary": "12月18日公開のMCP Python SDK 2.4.0は、トークンの取得・保存・更新を行うOAuthクライアントを標準搭載しました。これまで自前で書いていたMCPサーバーへのログイン処理をSDK任せにでき、Skills対応も追加。Pythonでエージェント連携を作る際の手間が減ります。",
-   "url": "https://aicassindra.com/research/2026/12/19/framework-watch-mcp-python-sdk-2-4-agents-sdk-0-28-claude-code-2-1-353.html",
-   "date": "2026-12-19T04:05:07.041000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Perplexityがコーディングエージェント参入、作業途中でモデル切替可能に**",
-   "summary": "「Perplexity for Engineering」はAnthropic・OpenAI・Google・xAIのモデルを1つの作業の中で切り替えながら使えるコーディングエージェントです。ローカル環境でもクラウドでもコードの作成とテストができ、差分・レビュー・PRを1つの画面にまとめられます。Pro以上のプランで即日利用可能になりました。",
-   "url": "https://airace.vn/en/news/perplexity-enters-ai-coding-race-with-model-agnostic-perplexity-for-engineering",
-   "date": "2026-12-19T04:05:06.324000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**ChatGPTの音声会話が「見ながら」話せるように：GPT-Live-1.2公開**",
-   "summary": "OpenAIの新音声モデルGPT-Live-1.2が、聞く・話す・見るを同時にこなすようになりました。Plus以上のプランではiOS/Androidアプリで、スマホのカメラ映像や画面共有を見せながら会話でき、メニューの翻訳や初めて使うアプリの操作相談がその場でできます。音声の種類も15種増えて全41種に。Free/Goには軽量版Quipが既定になります。",
-   "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
-   "date": "2026-12-19T04:05:05.727000+00:00"
   }
  ]
 }
