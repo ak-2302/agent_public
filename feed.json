@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-19T22:17:17.194000+00:00",
+ "generated_at": "2026-12-20T04:04:42.077000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『Blood Rails』Steam早期アクセス開始、12月27日まで20%オフの$10.39**",
+   "summary": "定価$12.99で、早期アクセス終了時に値上がり予定・購入者は追加料金なしです。最低要件はGTX 1050 Ti／RX 550、RAM 6GB、容量5GBと軽めで、古めのPCでも遊べます。早期アクセス期間は3〜6か月の見込みです。",
+   "url": "https://fpsgen.com/guides/blood-rails-early-access-release-pc-requirements-tips",
+   "date": "2026-12-20T04:04:42.077000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**CaveAgent論文、LLMエージェントの成功率を最大13.5ポイント改善**",
+   "summary": "状態をテキストではなく永続的なPython実行環境側に持たせる方式で、DataFrameなどのオブジェクトをターン間で保持できます。6モデル・12設定中11設定で成功率が向上し、小売タスクでは最大+13.5ポイント。オープンソースモデルでも関数呼び出しベンチマークで94.0〜94.7%に達したと報告されています。",
+   "url": "https://api.crossref.org/works/10.1145/3872974",
+   "date": "2026-12-20T04:04:41.483000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Arduino UNO UWB Shield、UNO Qに屋内測位を$36.15で追加**",
+   "summary": "NXP Trimension SR150搭載のシールドをUNO Qに重ねるだけで、BluetoothやWi-Fiスキャンより精密なUWB測距・屋内位置追跡ができるようになります。ただし本格的なRTLS構成はUNO Qとシールド複数台で$700〜800規模になるため、まず1枚で測距を試すのが現実的です。",
+   "url": "https://thequantumdispatch.com/articles/arduino-uno-uwb-shield-indoor-positioning",
+   "date": "2026-12-20T04:04:40.900000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**純Rust圧縮omnizip、参照実装とほぼ同等の圧縮率・速度に到達**",
+   "summary": "Brotli q11は参照CLI比でサイズ差+0.03%・速度ほぼ同等（4.35秒対4.38秒）まで詰まり、zstdのデコードはL9で355→452MB/s、L19で364→529MB/sに高速化しました。CライブラリへのFFIなしで、Rustプロジェクトにそのまま組み込める圧縮コーデック群として実用域に入ってきています。",
+   "url": "https://www.ribose.com/news/2026-12-19-omnizip-sota-parity/",
+   "date": "2026-12-20T04:04:40.391000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**systemd 263公開、初のRustコンポーネントと耐量子DNSSECに対応**",
+   "summary": "約3か月の開発を経た新版で、systemd-keyring-setupが初のRust実装として入りました。利用者側では、systemd-resolvedが耐量子署名ML-DSA-44のDNSSECを扱えるようになり、将来の量子計算機を見据えた名前解決の検証が進みます。unitファイルのタグ付けなど運用面の追加もあります。",
+   "url": "https://grom.press/en/read/systemd-263-released-with-first-rust-component-and-post-quantum-dnssec-support-eb23ca018e9f/",
+   "date": "2026-12-20T04:04:39.832000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python新ライブラリpygarble、意味のない入力をLLM呼び出し前に弾けるように**",
+   "summary": "空送信や文字数超過に加え、EnsembleDetectorでgibberish（意味のない文字列）を検出して、無駄なLLM API呼び出しと課金を手前で止められます。Pydanticのバリデータとしても組み込めるため、Webアプリの入力検証にそのまま足せます。",
+   "url": "https://pulseaugur.com/cluster/416225-new-python-library-filters-gibberish-input-before-llm-calls",
+   "date": "2026-12-20T04:04:39.235000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Google、コーディングエージェントのトークン消費を最大50%減らすSpannerCGをMIT公開**",
+   "summary": "コードベースの定義・呼び出し関係をグラフ化してMCP経由で引けるようにし、grepやファイル走査の繰り返しを減らすツールです。Googleの社内A/Bテストではトークン最大50%減、ツール呼び出し最大65%減。Claude Code、Antigravity、CodexなどMCP対応エージェントで使え、npmパッケージとして導入できます。",
+   "url": "https://www.aidose.in/news/google-open-sources-spannercg-coding-agent-token-use",
+   "date": "2026-12-20T04:04:38.035000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Ollama v0.40.25、Mistral 5とMuse Glimmer 1.5を1コマンドで取得可能に**",
+   "summary": "今週公開されたオープンウェイトモデルを、Ollamaから直接pullしてローカルで試せるようになりました。ただしサイズはMuse Glimmer 1.5の4bit版で19GB、Mistral 5 Nanoで53〜54GB、Flashでは232〜234GBと大きく、必要なメモリ・容量を事前に確認するのが前提です。いずれも文脈長は1Mトークンです。",
+   "url": "https://onpremworld.com/en/news/2026-12-ollama-v0-40-25-mistral-5-muse-glimmer",
+   "date": "2026-12-20T04:04:37.300000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "12月18日にGemini 4 Hydrogenの後継として登場。API料金は入力100万トークンあたり1.50ドル／出力7.50ドルと据え置きのまま、一部コーディング作業のコストが20〜30%下がるとGoogleは説明しています。つまり同じ予算でより多くのコード生成・修正を回せるようになりました。コンテキストは100万トークンで、無料枠でもAI Studio／Gemini APIから試せます。",
    "url": "https://thetechpulsewire.com/2026-12-18-gemini-helium-google-ai-model-coding-costs-30-percent/",
    "date": "2026-12-18T22:05:09.424000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steam、ネットが切れた後でもオフラインモードに切替可能に**",
-   "summary": "使う側の変化：Steam DeckやBig Pictureで、接続が落ちた後でも「Go Offline」が押せるようになりました。実績アイコンやアバターも端末に保存され、移動中や回線不安定な場所でもライブラリを開きやすくなります。",
-   "url": "https://handheld.guru/steam-client-update-offline-mode-steam-deck-controller-support-post-quantum/",
-   "date": "2026-12-18T16:04:20.597000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**LEAP：LLM推論を1.7〜2.0倍速くするドラフトモデル探索**",
-   "summary": "使う側の変化：投機的デコーディング用のドラフトモデルの層構成をMCTSで探す手法で、論文では推論速度1.7〜2.0倍を報告。同じGPUでも応答待ちが短くなる可能性があります（プレプリント、要再現確認）。",
-   "url": "https://tiwen.com/news/en/tech/arxiv-llm-token.html",
-   "date": "2026-12-18T16:04:19.888000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**M5Stamp Stamp-C6、18×17.6mmのESP32-C6ボード**",
-   "summary": "使う側の変化：Wi-Fi 6・Bluetooth LE・Zigbee/Thread対応で8MBフラッシュ、最大18ピンのGPIOとバッテリー対応をUSB-Cの極小ボードに詰めました。小さなIoT機器を1枚で作りやすくなります。",
-   "url": "https://ipv6.net/news/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/",
-   "date": "2026-12-18T16:04:18.664000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**ブラウザ内画像圧縮の実測：JPEG XLは速さとメモリが壁**",
-   "summary": "使う側の変化：WebAssemblyで圧縮する場合、MozJPEGは58KB・9.8MP写真で約1.5秒なのに対し、JPEG XLエンコーダは498KBで単スレッド17.4秒、約20MPで2GiB上限に当たって止まります。Webで使うなら形式選びが体感速度を大きく左右します。",
-   "url": "https://devtalan.com/blog/webassembly-image-compression/",
-   "date": "2026-12-18T16:04:17.652000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Yohane Linux Alpha 4、FirefoxとThunderbirdが動くように**",
-   "summary": "使う側の変化：Rustで再実装したlibc（libniji）の上で、Firefox ESR 153.9とThunderbird 153.9がソースからビルドされて動くようになりました。日常のブラウジングとメールまで試せる段階に進みました（現時点はVM中心、UEFI必須）。",
-   "url": "https://joho-todai.com/en/yohane-linux-alpha-4-firefox-thunderbird-debian-xfce/",
-   "date": "2026-12-18T16:04:16.988000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**OpenAI Python SDK 3.73.0、ツール結果に音声を返せるように**",
-   "summary": "使う側の変化：Responsesのツール結果に音声を含められるようになり、音声を扱うエージェントをPythonから組みやすくなりました。あわせて401後の再送可否チェックや非同期ストリームの後片付けも直り、長時間実行時の失敗が減ります。",
-   "url": "https://www.salpx.com/api-news/en/p/openai-python-373-audio-tool-results/",
-   "date": "2026-12-18T16:04:16.447000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.352、積み重なったブランチを一括レビュー**",
-   "summary": "使う側の変化：`/code-review --stack` で対象ブランチとその下に積まれたブランチを1回の実行でまとめてレビューでき、`--comment` なら指摘が各ブランチのPRに分かれて入ります。スタックPRの確認作業が短くなります。",
-   "url": "https://tesseract.dev/reports/coding-agents/compare/claude-code-vs-codex/",
-   "date": "2026-12-18T16:04:15.315000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Mistral 5 Nano / Flash、オープンウェイトで公開**",
-   "summary": "使う側の変化：Nanoは95B総量・7Bアクティブで単一のNVIDIA Hopper GPUで動かせ、Flashは422B/24Bアクティブ。どちらも1Mトークンの文脈とテキスト＋画像入力に対応し、クラウド依存を減らして自前環境で大きなモデルを試しやすくなりました。",
-   "url": "https://aibriefs.news/briefing/2026-12-18",
-   "date": "2026-12-18T16:04:14.543000+00:00"
   }
  ]
 }
