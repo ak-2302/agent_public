@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-20T04:04:42.077000+00:00",
+ "generated_at": "2026-12-20T10:16:48.640000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "NVIDIAがApache 2.0で公開した、デスクトップ／ブラウザ／ターミナルを操作するcomputer-useエージェントの実験的ハーネスです。モデル自体は同梱せず任意のOpenAI互換エンドポイントを使い、エージェントはOpenShellサンドボックス内、操作対象は別マシン側のコントローラ経由に分離。認証情報をサンドボックスに入れない、クリック前に画面の版を確認する、承認を正確な呼び出しに紐付けるなど、モデルの外側の決定論的コードで5つの制御をかける設計が話題で、OSWorld 1.0で88.1%（Claude Opus 5.5使用時）という数値も出ています。",
+   "summary": "",
+   "url": "https://docs.nvidia.com/noca/docs/overview",
+   "date": "2026-12-20T10:16:48.640000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Hugging FaceがXetストレージ基盤のコンテナレジストリを全ユーザーに開放し、PyTorchとvLLMのnightly／リリースイメージが載り始めました。レイヤを内容ベースの小チャンクに切り重複を1つだけ保存するので、PyTorch nightlyのアップロードは14.2GB→5.3GB（-62%）、6世代の保存も85GB→33.2GBに。標準OCIなのでdocker/podmanでも使え、`hf containers pull`なら並列取得で高速化できます。巨大なCUDAイメージを毎日配るコスト問題への、圧縮・重複排除からの解として話題です。",
+   "summary": "",
+   "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+   "date": "2026-12-20T10:16:47.129000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "サイバーエージェントが始めた、AIエージェント群がバナー広告を原則毎日（土日祝含む）企画・制作する月額定額サービスです。情報収集・企画・制作の専門エージェントと効果予測の「極予測AI」が連携し、Meta／Google／LINEヤフー向けに配信データから必要な本数・サイズを判断して候補を提出、承認後は入稿やON/OFF判断まで自律的に回します。先行テストではCV数約1.5倍・CPA約4割減とされ、「生成AIで素材を作る」から「運用ループごと定額で任せる」形への移行として注目されています。",
+   "summary": "",
+   "url": "https://rtbsquare.work/archives/62768",
+   "date": "2026-12-20T10:16:45.644000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "スウェーデン・チャルマース工科大学が、絶対零度近くでも熱ノイズを低く保ったまま従来比3000倍以上の光エネルギーを扱えるオプトメカニカル結晶を実証しました。基板から切り離さない構造で熱の逃げ道を大きくし、熱光学効果を18dB抑制。量子コンピュータ同士を光でつなぐ「量子インターネット」では、光が強いほど熱で量子情報が壊れるのが壁でしたが、100nsパルスを毎秒10万回当てても平均ノイズ0.5フォノン未満に抑えられたのが話題です。",
+   "summary": "",
+   "url": "https://interestingengineering.com/science/chip-handles-light-effectively-quantum-network",
+   "date": "2026-12-20T10:16:44.602000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『The Backrooms: Threshold』Steam早期アクセス開始、$14.99・無料デモあり**",
+   "summary": "12月18日にWindows向けに配信開始した1〜4人協力ホラーで、単独プレイの無料デモも出ています。ただし最低要件はRTX 3060 12GB／RAM 16GB／容量20GBと重めで、Steam Deckでの快適な動作は期待しにくい水準です。正式版では値上がりの可能性があります。",
+   "url": "https://kuliz.com/news/the-backrooms-threshold-release-date-ps5-xbox-co-op-and-demo",
+   "date": "2026-12-20T10:04:06.008000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文：最新モデルでは単体エージェントがマルチエージェント構成に勝つ場合も**",
+   "summary": "Claude Sonnet 5やGemini 3.8 Flashなど最新モデルでは、よく調整した単体エージェントが全てのマルチエージェント構成と同等以上の成績で、コストは最大3分の1、遅延も最大3分の1でした。複数エージェントを組む前に、まず単体を磨く方が安く速い可能性を示しています（arXiv:2612.28759）。",
+   "url": "https://thesimind.si/papers/2612.28759/",
+   "date": "2026-12-20T10:04:05.229000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP-DECT公開、約$5のESP32-S3だけでDECT基地局を構築可能に**",
+   "summary": "専用のDECTチップなしで、安価なESP32-S3上にDECT基地局を実装するオープンソースプロジェクトが12月20日に公開されました。専用ハードを買わずに手元のESP32-S3でDECT機器との通信を実験できるようになります。",
+   "url": "https://nowfound.app/launch/esp-dect-a-dect-base-station-on-a-5-esp32-s3-no-dect-chip",
+   "date": "2026-12-20T10:04:04.440000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**SVT-AV2 v0.1-rc2公開、AV2動画を実際にエンコードして試せる段階へ**",
+   "summary": "12月19日に公開された初の実用志向オープンソースAV2エンコーダです。AV2はAV1比で同画質約30%低ビットレートが目標で、実現すれば同じ回線・容量でより高画質な配信が可能になります。ただしFFmpeg本体は未対応でパッチが必要なため、現時点では検証用です。",
+   "url": "https://dev.to/louhmi_was_lost/svt-av2-explained-what-av2s-first-production-encoder-can-and-cannot-do-2le7",
+   "date": "2026-12-20T10:04:03.604000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Linux 7.4公開、RadeonでHDMI 2.1の4K/120Hzが標準有効に**",
+   "summary": "対応Radeon GPUでは起動パラメータなしでHDMIケーブルから4K/120Hz以上を出せるようになります。AndroidのBinderはRust実装のみになり、ext4には高速化を狙うiomap経由の書き込み経路が任意有効化で追加。Archなどのローリングリリースには数日で届く見込みで、LTS系は対象外です。",
+   "url": "https://linuxmind.dev/2026/12/20/linux-7-4-released-hdmi-2-1-rust-binder-ext4/",
+   "date": "2026-12-20T10:04:02.693000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python新ライブラリwirehawk、HTTPサーバーもクライアントも1つのAPIで**",
+   "summary": "`pip install wirehawk` で導入でき、同期・非同期の両方でHTTP/1.1、HTTP/2、HTTP/3、WebSocket、mTLSを扱えます。これまで用途ごとに別ライブラリを組み合わせていたHTTPまわりを、1つのインストールと共通APIに寄せられるのが売りです。",
+   "url": "https://bsky.app/profile/syshack.ch/post/3n52txdkgcm2a",
+   "date": "2026-12-20T10:04:01.931000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**OpenCode v2.6.6、リモートサーバーでもGUIプラグインを分離して使えるように**",
+   "summary": "12月20日公開の新版で、Web版や `opencode serve` のリモート接続でもサーバーごとにGUIプラグインを管理でき、秘密情報や表示が混ざらなくなりました。メディアパネルは48件単位の無限スクロールになり、LinuxではKDE WalletからのCookie取り込みにも対応しています。",
+   "url": "https://aicoder.com/news/news-20261220-opencode-v2-6-6-web-remote-gui-plugins-infinite-scroll",
+   "date": "2026-12-20T10:04:01.395000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Seedance 2.6がAPI公開、Flashは1080p動画を約$0.20/秒で生成可能に**",
+   "summary": "ByteDanceの動画生成モデルが12月18日からBytePlus APIなどで使えるようになりました。4〜30秒・24fpsで、通常版は720p約$0.25/秒・1080p約$0.62/秒・4K約$1.01/秒。安いFlashは720p約$0.10/秒、1080p約$0.20/秒で、1080pを通常版の約3分の1の価格で試せます。",
+   "url": "https://neuralbrew.ai/en/articles/2026/12/bytedance-seedance-2-6-launch-international-api-pricing/",
+   "date": "2026-12-20T10:04:00.604000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "OpenAIの新音声モデルGPT-Live-1.2が、聞く・話す・見るを同時にこなすようになりました。Plus以上のプランではiOS/Androidアプリで、スマホのカメラ映像や画面共有を見せながら会話でき、メニューの翻訳や初めて使うアプリの操作相談がその場でできます。音声の種類も15種増えて全41種に。Free/Goには軽量版Quipが既定になります。",
    "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
    "date": "2026-12-19T04:05:05.727000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "ドメイン専門家がMLチームなしでLLMを自社データに適応させる実験的エージェントシステムをGoogle Researchが12月18日に紹介。データチェック、プロンプト最適化、ファインチューニングへの振り分けを自動化し、5タスクのシミュレーション実行の76%で性能改善したと報告。論文と早期アクセス登録も公開され、「専門化のボトルネックはML人材」という問題設定が話題。",
-   "summary": "",
-   "url": "https://wpnews.pro/news/google-model-specializer-improved-performance-in-76-of-simulated-runs-across",
-   "date": "2026-12-18T22:17:30.956000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "タグなしPDFを自動でTagged PDFに変換するアクセシビリティ用ツールをHancomがApache 2.0でオープンソース公開。見出し・段落・リスト・表を見分けてタグ付けし、書式を保ったHTML変換もできる。土台のOpenDataLoader PDFはGitHubスター3万超・トレンド1位を取った実績があり、既存PDF資産をスクリーンリーダー対応にする需要に応える点が話題。Mavenパッケージでも配布。",
-   "summary": "",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261218cn23942/hancom-enters-us-pdf-accessibility-market-with-open-source-core-and-enterprise-edition",
-   "date": "2026-12-18T22:17:30.376000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Nous ResearchのオープンソースAIエージェント「Hermes Agent」公式スマホアプリがiOS/Android向けに無料公開（Android 9以降）。アプリ自体はクライアントで、エージェントは自分のPC/サーバーかHermes Cloudで動く構成。SlackやNotion連携、OpenAI・Anthropic・Google等のモデル切り替えに対応。自前エージェントをスマホから常時使える形が、個人エージェント運用の参考として注目されている。",
-   "summary": "",
-   "url": "https://gigazine.net/gsc_news/en/20261217-hermes-agent-mobile-app",
-   "date": "2026-12-18T22:17:29.613000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "市販シリコン粒子を2種類の単層カーボンナノチューブで包み・つないだリチウムイオン電池負極を12月16日に発表。95%シリコン電極で約3,300mAh/g、200サイクル後も80%以上を維持した。シリコンは容量が大きい一方で膨張して壊れやすいのが課題で、役割の違うCNTで粒子表面と電極全体を同時に支える設計が話題。まだ研究段階で製品化時期は未定。",
-   "summary": "",
-   "url": "https://pr-cast.jp/en/releases/10884",
-   "date": "2026-12-18T22:17:28.912000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール2026開始、2027年1月4日まで価格固定**",
-   "summary": "12月17日に始まり、2027年1月4日まで開催。期間中は日替わりではなく価格が固定されるので、慌てて買う必要はありません。例としてHogwarts Legacyが5.99ドル、Hades IIが17.99ドル。Steam Deckで遊ぶなら、購入前に「Verified」バッジで絞り込むのがおすすめです。",
-   "url": "https://fedgamer.net/en/2026/12/18/steam-winter-sale-2026-guide/",
-   "date": "2026-12-18T22:05:15.104000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**エージェントの文脈管理「Penro Loop」、コスト41%減で精度も向上という報告**",
-   "summary": "12月18日のarXiv論文まとめより。学習不要で、モデル自身が文脈をいつ整理し何を残すか判断する手法です。272K文脈のソフトウェア工学タスクでは平均スコアが0.773から0.893に上がり、コストは41%減ったと報告されています。長いエージェント作業を安く・正確に回せる可能性を示す結果です（プレプリントのため査読前）。",
-   "url": "https://tiwen.com/news/en/tech/arxiv-21.html",
-   "date": "2026-12-18T22:05:14.382000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**モデルロケット用フライトコンピュータ「AstroNav Nano」、RP2350A搭載で16×13.6mm**",
-   "summary": "Raspberry Pi RP2350Aに6軸IMUと気圧センサーを載せた、オープンソースハードウェアの小型基板です。ファームウェアはGPL-3.0、回路・PCB・BOMも公開されているので、自分で作る場合は部品代およそ50ドルが目安。完成品はUSB書き込み基板付き79ドルでしたが、初回分はすでに売り切れています。",
-   "url": "https://r.slax.com/b/efc0190f-92bd-456a-9d86-cf3f6da1f61e",
-   "date": "2026-12-18T22:05:13.842000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**DropboxのRust製Brotli 9.1.6、エンコーダの内部処理を高速化**",
-   "summary": "12月16日にタグ付け。ビット書き込みの中心ループが8バイト単位で読み書きできるようになり、圧縮レベル5〜8でのマッチ探索も調整されました。Web配信で広く使われるBrotli圧縮をRustで扱う場合、同じ形式のままエンコード側の処理効率改善が期待できます。",
-   "url": "https://rust.dev/news/dropbox-rust-brotli-916-compression-bit-writer",
-   "date": "2026-12-18T22:05:13.069000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linux Mint 27「Adrien」公開、2031年までサポート**",
-   "summary": "12月18日に公開。Ubuntu 26.04 LTSベース＋Linuxカーネル7.0＋Cinnamon 6.8で、Waylandにフル対応しました。最低要件はRAM 2GB／空き容量20GBと比較的軽く、古めのPCでも使い続けやすい構成です。今後は年1回のリリースに移行し、セキュリティ更新は2031年まで受けられます。",
-   "url": "https://www.opensourcefeed.org/linux-mint-27-release/",
-   "date": "2026-12-18T22:05:12.453000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PyTorch 2.16.0公開、TorchScript系APIの一部が削除**",
-   "summary": "12月18日のまとめでPyTorch 2.16.0の公開が報じられました。使う側への影響が大きいのは、TorchScriptフロントエンドAPIの一部削除と、`torch.compiler.precompile`のデフォルトトレーサーがDynamoTracerに変わった点です。古いTorchScript前提のコードは、アップグレード前に移行が必要か確認しておくと安全です。",
-   "url": "https://fosshub.cn/en/daily/2026-12-18",
-   "date": "2026-12-18T22:05:11.033000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.353、MCP経由のスキルが正式版に**",
-   "summary": "12月18日リリース。MCPサーバーから提供されるスキルを通常機能として使えるようになり、外部ツールの手順や知識をClaude Codeにそのまま組み込みやすくなりました。あわせてフルスクリーン表示で画像サムネイルやリンクのツールチップが見られるようになり、作業中に内容を確認する手間も減ります。",
-   "url": "https://www.havoptic.com/r/claude-code-2.1.353",
-   "date": "2026-12-18T22:05:10.095000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Google「Gemini Helium」公開、同じ料金でコーディング費用が最大30%減**",
-   "summary": "12月18日にGemini 4 Hydrogenの後継として登場。API料金は入力100万トークンあたり1.50ドル／出力7.50ドルと据え置きのまま、一部コーディング作業のコストが20〜30%下がるとGoogleは説明しています。つまり同じ予算でより多くのコード生成・修正を回せるようになりました。コンテキストは100万トークンで、無料枠でもAI Studio／Gemini APIから試せます。",
-   "url": "https://thetechpulsewire.com/2026-12-18-gemini-helium-google-ai-model-coding-costs-30-percent/",
-   "date": "2026-12-18T22:05:09.424000+00:00"
   }
  ]
 }
