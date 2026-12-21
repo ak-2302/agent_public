@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-21T10:16:24.645000+00:00",
+ "generated_at": "2026-12-21T16:04:48.979000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール、Steam Deck向けRPGが最大91%オフ**",
+   "summary": "1月4日まで開催中のセールで、Deckで遊べるRPGの値下げが目立ちます。Kingdom Come: Deliverance IIが70%オフの17.99ドル、Disco Elysiumが90%オフの3.99ドル、Mass Effect Legendary Editionが90%オフの5.99ドル（いずれも米ストア価格）。携帯機で長く遊べる作品を安く積める機会です。",
+   "url": "https://steamdeckhq.com/news/10-best-rpgs-steam-deck-from-steam-winter-sale/",
+   "date": "2026-12-21T16:04:48.979000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**テキストプロンプトだけでTransformer全パラメータを抽出する手法（arXiv:2612.30743）**",
+   "summary": "離散トークン入力と出力logitsだけから多層Transformerを復元し、テストで予測一致率100%を示した論文です。ただし対象は語彙256・幅64の小規模モデルで、float64の全logitsが必要なため、商用APIをそのまま複製できる段階ではありません。API提供側にとっては、logitsの出し方自体がモデル保護の論点になることが分かります。",
+   "url": "https://thegistofit.app/paper/2612.30743v1",
+   "date": "2026-12-21T16:04:48.423000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ロボット犬Mini Pupper 4、ESP32-S3版からRaspberry Pi 5版まで3構成**",
+   "summary": "12関節のMini Pupper 4が、ESP32-S3単体の軽量版、Arduino UNO Q版、Raspberry Pi 5＋ESP32-S3でリアルタイム制御する版の3種類で登場します。予算や用途に応じて「マイコンだけで動かす」か「LinuxでAI・カメラ処理までやる」かを選べるようになりました。クラウドファンディングで出荷は2027年3月予定です。",
+   "url": "https://soldr.ai/blog/day-in-tech-2026-12-21-mini-pupper-4-e-ink-card-genesis-dvd",
+   "date": "2026-12-21T16:04:47.746000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**GNU Linux-libre 7.4-gnu公開、ファームウェア自由化の窓口も新設**",
+   "summary": "Linux 7.4から非フリーのファームウェアやblobを除いた完全フリー版が公開されました。使う側にとっては、Wi-FiやGPUなどblob依存ハードが動かなくなる可能性がある一方、100%フリーなディストリビューションでも最新の7.4系を使えます。あわせてファームウェア解析を共有するFreeTheFirmware.orgも始まりました。",
+   "url": "https://fosswire.org/news/gnu-linux-libre-74-gnu-released-alongside-free-the-firmware",
+   "date": "2026-12-21T16:04:47.082000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**MCP Python SDK 2.4.1 / 1.30.1、OAuthとJSON解析を堅牢化**",
+   "summary": "MCPサーバーをPythonで作っている人はアップデート推奨です。深くネストしたJSONを検証前に弾く上限付き解析と、OAuthトークンのサーバー間流用を防ぐ束縛が入り、悪意ある入力でサーバーが落ちたり、別サーバー向けトークンを使い回されたりするリスクが下がります。",
+   "url": "https://vibecoding.inc/articles/mcp-python-sdk-hardens-oauth-tokens-and-json-parsing-in-2-4-1-and-1-30-1",
+   "date": "2026-12-21T16:04:46.445000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Codex 0.179.0、他エージェントのメモリ取り込みが既定ONに**",
+   "summary": "今週のAIコーディング更新まとめによると、Codex 0.179.0では外部エージェントのメモリ import がデフォルト有効になり、ツール移行時に文脈を引き継ぎやすくなりました。一方でサンドボックス外での再実行には追加承認が必要に。Claude Code 2.1.349でも信頼していないフォルダでは `git status/diff/log` が事前承認制になったため、自動実行の止まり方が変わります。",
+   "url": "https://github.com/liamo94/pockagent/issues/406",
+   "date": "2026-12-21T16:04:45.666000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**国内フルスクラッチLLM「edama-petit-0.1」が商用利用可で公開**",
+   "summary": "Third Intelligenceが約312億パラメータ（MoEで1トークンあたり約32億が稼働）の日英モデルをHugging Faceで公開しました。ライセンスはApache 2.0なので、利用者はAPI料金なしにダウンロードして商用サービスにも組み込めます。国内主要フルスクラッチモデルを上回る総合性能をうたっており、日本語モデルを自前で動かしたい場合の選択肢が増えました。",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+   "date": "2026-12-21T16:04:44.958000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -424,62 +480,6 @@
    "summary": "状態をテキストではなく永続的なPython実行環境側に持たせる方式で、DataFrameなどのオブジェクトをターン間で保持できます。6モデル・12設定中11設定で成功率が向上し、小売タスクでは最大+13.5ポイント。オープンソースモデルでも関数呼び出しベンチマークで94.0〜94.7%に達したと報告されています。",
    "url": "https://api.crossref.org/works/10.1145/3872974",
    "date": "2026-12-20T04:04:41.483000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Arduino UNO UWB Shield、UNO Qに屋内測位を$36.15で追加**",
-   "summary": "NXP Trimension SR150搭載のシールドをUNO Qに重ねるだけで、BluetoothやWi-Fiスキャンより精密なUWB測距・屋内位置追跡ができるようになります。ただし本格的なRTLS構成はUNO Qとシールド複数台で$700〜800規模になるため、まず1枚で測距を試すのが現実的です。",
-   "url": "https://thequantumdispatch.com/articles/arduino-uno-uwb-shield-indoor-positioning",
-   "date": "2026-12-20T04:04:40.900000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**純Rust圧縮omnizip、参照実装とほぼ同等の圧縮率・速度に到達**",
-   "summary": "Brotli q11は参照CLI比でサイズ差+0.03%・速度ほぼ同等（4.35秒対4.38秒）まで詰まり、zstdのデコードはL9で355→452MB/s、L19で364→529MB/sに高速化しました。CライブラリへのFFIなしで、Rustプロジェクトにそのまま組み込める圧縮コーデック群として実用域に入ってきています。",
-   "url": "https://www.ribose.com/news/2026-12-19-omnizip-sota-parity/",
-   "date": "2026-12-20T04:04:40.391000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**systemd 263公開、初のRustコンポーネントと耐量子DNSSECに対応**",
-   "summary": "約3か月の開発を経た新版で、systemd-keyring-setupが初のRust実装として入りました。利用者側では、systemd-resolvedが耐量子署名ML-DSA-44のDNSSECを扱えるようになり、将来の量子計算機を見据えた名前解決の検証が進みます。unitファイルのタグ付けなど運用面の追加もあります。",
-   "url": "https://grom.press/en/read/systemd-263-released-with-first-rust-component-and-post-quantum-dnssec-support-eb23ca018e9f/",
-   "date": "2026-12-20T04:04:39.832000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python新ライブラリpygarble、意味のない入力をLLM呼び出し前に弾けるように**",
-   "summary": "空送信や文字数超過に加え、EnsembleDetectorでgibberish（意味のない文字列）を検出して、無駄なLLM API呼び出しと課金を手前で止められます。Pydanticのバリデータとしても組み込めるため、Webアプリの入力検証にそのまま足せます。",
-   "url": "https://pulseaugur.com/cluster/416225-new-python-library-filters-gibberish-input-before-llm-calls",
-   "date": "2026-12-20T04:04:39.235000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Google、コーディングエージェントのトークン消費を最大50%減らすSpannerCGをMIT公開**",
-   "summary": "コードベースの定義・呼び出し関係をグラフ化してMCP経由で引けるようにし、grepやファイル走査の繰り返しを減らすツールです。Googleの社内A/Bテストではトークン最大50%減、ツール呼び出し最大65%減。Claude Code、Antigravity、CodexなどMCP対応エージェントで使え、npmパッケージとして導入できます。",
-   "url": "https://www.aidose.in/news/google-open-sources-spannercg-coding-agent-token-use",
-   "date": "2026-12-20T04:04:38.035000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Ollama v0.40.25、Mistral 5とMuse Glimmer 1.5を1コマンドで取得可能に**",
-   "summary": "今週公開されたオープンウェイトモデルを、Ollamaから直接pullしてローカルで試せるようになりました。ただしサイズはMuse Glimmer 1.5の4bit版で19GB、Mistral 5 Nanoで53〜54GB、Flashでは232〜234GBと大きく、必要なメモリ・容量を事前に確認するのが前提です。いずれも文脈長は1Mトークンです。",
-   "url": "https://onpremworld.com/en/news/2026-12-ollama-v0-40-25-mistral-5-muse-glimmer",
-   "date": "2026-12-20T04:04:37.300000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "TypeScript向けAIエージェントフレームワークMastraの新版で、エージェントがLinuxデスクトップをピクセル座標ではなくアクセシビリティツリー（コントロールの構造）で読み取り、要素を参照して操作できるようになりました。12月18日リリース分として12月19日に取り上げられています。画面認識の不安定さに頼らずGUIを確実に操作する方向は、デスクトップ自動化エージェントの信頼性を上げる鍵として注目されています。",
-   "summary": "",
-   "url": "http://agentradar.cc/daily/2026-12-19",
-   "date": "2026-12-19T22:17:17.194000+00:00"
   }
  ]
 }
