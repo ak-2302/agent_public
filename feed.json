@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-21T16:04:48.979000+00:00",
+ "generated_at": "2026-12-21T22:16:45.118000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "ワークフロー自動化のn8nが、AIエージェント向けにGuardrails（ガードレール）を追加しました。個人情報・秘密キー・許可外URL・ジェイルブレイク・話題逸脱など7種の既成チェックを、ユーザー入力／エージェント応答／ツール呼び出し／ツール結果に適用し、ブロック・マスク・人間レビューへ回す、をプロンプト任せでなく仕組みで強制できます。セッション・月額の予算上限も設定可能です（n8n 3.7、プレビュー）。",
+   "summary": "なぜ話題か: エージェントが顧客レコード更新や決済API呼び出しまで担うようになり、「モデルの記憶に頼らない強制力のある制御」とコスト上限が運用の必須条件になってきたためです。",
+   "url": "https://aiincontext.com/articles/n8n-adds-agent-guardrails-and-approval-controls-in-preview",
+   "date": "2026-12-21T22:16:45.118000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "MacBookのノッチに常駐し、Claude Code・Codex・OpenCode・pi・Cursorなどのコーディングエージェントが完了した／承認待ちになったことを知らせ、その場で許可・拒否や返答をして元のセッションへワンキーで戻れる、無料・MITライセンスのmacOSユーティリティです（Apple Silicon、macOS 15以降、ローカル動作）。",
+   "summary": "なぜ話題か: 複数エージェントを並行運用すると「どれが止まって待っているか」をターミナルタブ巡りで探す手間が増えます。ノッチという空きスペースを通知・承認UIに変えた発想がProduct Hunt上位に入るほど刺さっています。",
+   "url": "https://perchapp.dev/",
+   "date": "2026-12-21T22:16:44.436000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "港・工場・鉱山・AIデータセンターなどについて普通の言葉で質問すると、最近の衛星画像（光学・雲を透過するSARレーダー等）を探して変化を測り、日付付き画像を根拠に添えて回答する衛星インテリジェンスサービスです。12月20日にProduct Huntで公開され、無料プランはカード不要で月1,000クレジット（約10回答）から使えます。",
+   "summary": "なぜ話題か: 政府・軍・大企業向けだった衛星解析を個人でも使える形にした点が新しく、ニュースの裏取りや建設進捗の確認を「画像の証拠付き」でできるため話題になっています。",
+   "url": "https://chatgate.ai/post/aureum",
+   "date": "2026-12-21T22:16:43.633000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "チャルマース工科大学などのチームが、約1.5mの光フィードバック経路を螺旋状に畳んで小さなフォトニックチップに収め、駆動レーザーより周波数ゆらぎが15分の1の安定した光を生成するシステムを発表しました。",
+   "summary": "なぜ話題か: 高い周波数安定性・高出力・広い波長可変性を同時に満たすのは難しく、通常は大型の実験装置が必要でした。チップ化できれば自動運転センサー、衛星の光通信、携帯型の高精度計測器へ高性能レーザーを持ち出せるため注目されています。",
+   "url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+   "date": "2026-12-21T22:16:42.978000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール、Deck Verifiedの$10未満50本まとめ**",
+   "summary": "Steam Deckで快適に遊べることが確認済みのタイトルを、$10未満に絞って選べるようになっています。セールは1月4日までで、FF VII REMAKE INTERGRADEは82%オフです。",
+   "url": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-top-50-steam-deck-verified-games-under-10/",
+   "date": "2026-12-21T22:04:02.043000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LLM推論を「必要な分だけ」計算するPGRが提案**",
+   "summary": "プレプリント段階ですが、答えの確からしさを見て計算量を調整することで、同程度の精度を最大約3分の1のトークンで得た実験結果が報告されています。実現すれば、API利用料や応答待ち時間を下げられる可能性があります。",
+   "url": "https://tiwen.com/news/en/tech/arxiv-llm-8.html",
+   "date": "2026-12-21T22:04:01.203000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32／Picoに有線LANを足せる€4.95モジュール**",
+   "summary": "OlimexのUEXT-CH390は、Raspberry Pi Pico／Pico 2や対応ESP32ボードに10/100Mbpsの有線Ethernetを追加できます。Wi-Fiが不安定な場所のセンサーやHome Assistant連携を、安く有線化できる選択肢です。",
+   "url": "https://techmadesimple.net/posts/this-4-95-add-on-gives-esp32-and-raspberry-pi-pico-boards-wired-ethernet",
+   "date": "2026-12-21T22:04:00.008000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**AV2エンコーダ「SVT-AV2」0.1-rc2がテスト公開**",
+   "summary": "AV1より約30%効率が良いとされるAV2を、専用ハードウェアなしで実際に試せるようになりました。同じ画質なら通信量や保存容量を減らせる可能性がありますが、まだ商用配信向けの完成版ではありません。",
+   "url": "https://babelwire.ai/en/story/intel-backed-svt-av2-encoder-released-for-public-testing",
+   "date": "2026-12-21T22:03:59.430000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**GNU Linux-libre 7.4-gnu公開**",
+   "summary": "Linux 7.4をベースに、非フリーのファームウェアやマイクロコードを取り除いた版が使えるようになりました。完全フリー構成を目指す人は最新カーネルへ進めますが、Wi-FiやGPUなど一部ハードウェアは機能が制限される場合があります。",
+   "url": "https://www.fsfla.org/pipermail/linux-libre/2026-December/003684.html",
+   "date": "2026-12-21T22:03:58.534000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PyArrow 27.0.0公開、未信頼Parquetを読む人は要更新**",
+   "summary": "外部から受け取ったParquetを`to_pandas`で読む場合のセキュリティ問題が修正されました。一方でPython 3.11以上が必須になり、非推奨APIも削除されているので、古いスクリプトは更新前にテストが必要です。",
+   "url": "https://iceberglakehouse.com/posts/apache-arrow-27-upgrade-notes/",
+   "date": "2026-12-21T22:03:57.840000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.354でOpus／Sonnet 5.6が既定に**",
+   "summary": "アップデートするだけで、多くのプランで新しい5.6系が標準モデルになり、100万トークンのコンテキストで大きなリポジトリを一度に扱いやすくなります。料金はOpus $4／$20、Sonnet $2／$10（100万トークンあたり入力／出力）です。",
+   "url": "https://www.havoptic.com/r/claude-code-2.1.354",
+   "date": "2026-12-21T22:03:56.593000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Claude Opus 5.6／Sonnet 5.6、料金据え置きで登場**",
+   "summary": "無料アカウントの既定モデルがSonnet 5.6になり、払わなくても前世代Opus級に近い性能を使えるようになりました。API料金はOpusが入力$4／出力$20、Sonnetが$2／$10（いずれも100万トークンあたり）で据え置き、コンテキストはどちらも100万トークンです。",
+   "url": "https://chainaiwire.com/claude-opus-5-6-sonnet-5-6-price-cryptography-safeguards/",
+   "date": "2026-12-21T22:03:55.773000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
    "date": "2026-12-20T10:16:47.129000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "サイバーエージェントが始めた、AIエージェント群がバナー広告を原則毎日（土日祝含む）企画・制作する月額定額サービスです。情報収集・企画・制作の専門エージェントと効果予測の「極予測AI」が連携し、Meta／Google／LINEヤフー向けに配信データから必要な本数・サイズを判断して候補を提出、承認後は入稿やON/OFF判断まで自律的に回します。先行テストではCV数約1.5倍・CPA約4割減とされ、「生成AIで素材を作る」から「運用ループごと定額で任せる」形への移行として注目されています。",
-   "summary": "",
-   "url": "https://rtbsquare.work/archives/62768",
-   "date": "2026-12-20T10:16:45.644000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "スウェーデン・チャルマース工科大学が、絶対零度近くでも熱ノイズを低く保ったまま従来比3000倍以上の光エネルギーを扱えるオプトメカニカル結晶を実証しました。基板から切り離さない構造で熱の逃げ道を大きくし、熱光学効果を18dB抑制。量子コンピュータ同士を光でつなぐ「量子インターネット」では、光が強いほど熱で量子情報が壊れるのが壁でしたが、100nsパルスを毎秒10万回当てても平均ノイズ0.5フォノン未満に抑えられたのが話題です。",
-   "summary": "",
-   "url": "https://interestingengineering.com/science/chip-handles-light-effectively-quantum-network",
-   "date": "2026-12-20T10:16:44.602000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**『The Backrooms: Threshold』Steam早期アクセス開始、$14.99・無料デモあり**",
-   "summary": "12月18日にWindows向けに配信開始した1〜4人協力ホラーで、単独プレイの無料デモも出ています。ただし最低要件はRTX 3060 12GB／RAM 16GB／容量20GBと重めで、Steam Deckでの快適な動作は期待しにくい水準です。正式版では値上がりの可能性があります。",
-   "url": "https://kuliz.com/news/the-backrooms-threshold-release-date-ps5-xbox-co-op-and-demo",
-   "date": "2026-12-20T10:04:06.008000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文：最新モデルでは単体エージェントがマルチエージェント構成に勝つ場合も**",
-   "summary": "Claude Sonnet 5やGemini 3.8 Flashなど最新モデルでは、よく調整した単体エージェントが全てのマルチエージェント構成と同等以上の成績で、コストは最大3分の1、遅延も最大3分の1でした。複数エージェントを組む前に、まず単体を磨く方が安く速い可能性を示しています（arXiv:2612.28759）。",
-   "url": "https://thesimind.si/papers/2612.28759/",
-   "date": "2026-12-20T10:04:05.229000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP-DECT公開、約$5のESP32-S3だけでDECT基地局を構築可能に**",
-   "summary": "専用のDECTチップなしで、安価なESP32-S3上にDECT基地局を実装するオープンソースプロジェクトが12月20日に公開されました。専用ハードを買わずに手元のESP32-S3でDECT機器との通信を実験できるようになります。",
-   "url": "https://nowfound.app/launch/esp-dect-a-dect-base-station-on-a-5-esp32-s3-no-dect-chip",
-   "date": "2026-12-20T10:04:04.440000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**SVT-AV2 v0.1-rc2公開、AV2動画を実際にエンコードして試せる段階へ**",
-   "summary": "12月19日に公開された初の実用志向オープンソースAV2エンコーダです。AV2はAV1比で同画質約30%低ビットレートが目標で、実現すれば同じ回線・容量でより高画質な配信が可能になります。ただしFFmpeg本体は未対応でパッチが必要なため、現時点では検証用です。",
-   "url": "https://dev.to/louhmi_was_lost/svt-av2-explained-what-av2s-first-production-encoder-can-and-cannot-do-2le7",
-   "date": "2026-12-20T10:04:03.604000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linux 7.4公開、RadeonでHDMI 2.1の4K/120Hzが標準有効に**",
-   "summary": "対応Radeon GPUでは起動パラメータなしでHDMIケーブルから4K/120Hz以上を出せるようになります。AndroidのBinderはRust実装のみになり、ext4には高速化を狙うiomap経由の書き込み経路が任意有効化で追加。Archなどのローリングリリースには数日で届く見込みで、LTS系は対象外です。",
-   "url": "https://linuxmind.dev/2026/12/20/linux-7-4-released-hdmi-2-1-rust-binder-ext4/",
-   "date": "2026-12-20T10:04:02.693000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python新ライブラリwirehawk、HTTPサーバーもクライアントも1つのAPIで**",
-   "summary": "`pip install wirehawk` で導入でき、同期・非同期の両方でHTTP/1.1、HTTP/2、HTTP/3、WebSocket、mTLSを扱えます。これまで用途ごとに別ライブラリを組み合わせていたHTTPまわりを、1つのインストールと共通APIに寄せられるのが売りです。",
-   "url": "https://bsky.app/profile/syshack.ch/post/3n52txdkgcm2a",
-   "date": "2026-12-20T10:04:01.931000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**OpenCode v2.6.6、リモートサーバーでもGUIプラグインを分離して使えるように**",
-   "summary": "12月20日公開の新版で、Web版や `opencode serve` のリモート接続でもサーバーごとにGUIプラグインを管理でき、秘密情報や表示が混ざらなくなりました。メディアパネルは48件単位の無限スクロールになり、LinuxではKDE WalletからのCookie取り込みにも対応しています。",
-   "url": "https://aicoder.com/news/news-20261220-opencode-v2-6-6-web-remote-gui-plugins-infinite-scroll",
-   "date": "2026-12-20T10:04:01.395000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Seedance 2.6がAPI公開、Flashは1080p動画を約$0.20/秒で生成可能に**",
-   "summary": "ByteDanceの動画生成モデルが12月18日からBytePlus APIなどで使えるようになりました。4〜30秒・24fpsで、通常版は720p約$0.25/秒・1080p約$0.62/秒・4K約$1.01/秒。安いFlashは720p約$0.10/秒、1080p約$0.20/秒で、1080pを通常版の約3分の1の価格で試せます。",
-   "url": "https://neuralbrew.ai/en/articles/2026/12/bytedance-seedance-2-6-launch-international-api-pricing/",
-   "date": "2026-12-20T10:04:00.604000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**『Blood Rails』Steam早期アクセス開始、12月27日まで20%オフの$10.39**",
-   "summary": "定価$12.99で、早期アクセス終了時に値上がり予定・購入者は追加料金なしです。最低要件はGTX 1050 Ti／RX 550、RAM 6GB、容量5GBと軽めで、古めのPCでも遊べます。早期アクセス期間は3〜6か月の見込みです。",
-   "url": "https://fpsgen.com/guides/blood-rails-early-access-release-pc-requirements-tips",
-   "date": "2026-12-20T04:04:42.077000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**CaveAgent論文、LLMエージェントの成功率を最大13.5ポイント改善**",
-   "summary": "状態をテキストではなく永続的なPython実行環境側に持たせる方式で、DataFrameなどのオブジェクトをターン間で保持できます。6モデル・12設定中11設定で成功率が向上し、小売タスクでは最大+13.5ポイント。オープンソースモデルでも関数呼び出しベンチマークで94.0〜94.7%に達したと報告されています。",
-   "url": "https://api.crossref.org/works/10.1145/3872974",
-   "date": "2026-12-20T04:04:41.483000+00:00"
   }
  ]
 }
