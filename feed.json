@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-22T16:04:52.085000+00:00",
+ "generated_at": "2026-12-22T22:16:54.720000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Metaが、自分のMuseと家族・友人・同僚のMuse同士を接続し、カレンダー照合や夕食・旅行の調整、フォローアップをエージェント同士で進められる機能を公開しました。会話は暗号化され、共有ルールで出してよい情報を接続ごとに決められ、やり取りは本人がリアルタイムで追えます。個人エージェントが単体から「エージェント同士の交渉」へ進む転換点として話題です。",
+   "summary": "",
+   "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+   "date": "2026-12-22T22:16:54.720000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "ウェブサイトをブラウザで操作（またはエージェントに操作）させ、通信をHARに記録して、サイトが実際に使うエンドポイント向けの型付きAPIクライアントをPython/TypeScript/Goなど10言語で生成するOSSです。Claude CodeやCodex、Cursorからスキルとして呼べる点と、スクレイピングではなく直接APIを叩くコードが得られる点が開発者の間で伸びています（GitHubスター約7,100）。",
+   "summary": "",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "date": "2026-12-22T22:16:54.143000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "テキストで使える個人AIアシスタントInstinctが、米国のiMessage/RCS上でAmazonの「Alexa for Shopping」経由の商品推薦を出せるようになりました（12月21日開始、アカウント連携不要、購入はAmazon側で完了）。Amazonが外部の個人AIエージェントに公式に店内推薦を開いた初の事例とされ、買い物の入口がアプリから会話へ移る流れとして注目されています。",
+   "summary": "",
+   "url": "https://9to5amazon.com/amazon-instinct-alexa-for-shopping-imessage-how-it-works/",
+   "date": "2026-12-22T22:16:53.547000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "シュトゥットガルト大などのチームが、通信波長（Cバンド）の量子ドット光子を約400mの構内ファイバー経由でCMOS互換シリコンチップ上の制御Zゲートに入れ、86.7%の忠実度で2量子ビットのクラスター状態を作ったと報告しました。既存の通信用ファイバーと量産しやすいシリコンフォトニクスで量子ネットワークを組める可能性を示す点が話題です。",
+   "summary": "",
+   "url": "https://chipdispatch.com/articles/stuttgart-team-entangles-c-band-quantum-dot-photons-on-silicon",
+   "date": "2026-12-22T22:16:52.651000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**通常$30の『Prey』Steamキーが12月23日に無料配布、先着順**",
+   "summary": "Lenovo Legion Gaming Communityで日本時間12月24日午前2時（米中部時間12月23日11時）開始。Lenovo製品は不要ですが、無料のLegionアカウントとメール確認済みTwitchアカウントが必要です。過去回は約30分でキーが尽きたため、開始直後の取得が前提になります。受け取ればライブラリに永久に残ります。",
+   "url": "https://gamerant.com/steam-free-games-promo-prey-lgc-december-23-2026/",
+   "date": "2026-12-22T22:05:54.835000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**ArtRL：課題自体を書き換える強化学習で9Bモデルの成功率が22.2%→40.2%に**",
+   "summary": "学習中のモデルの得手不得手に合わせて課題の難しさを自動調整する手法で、種課題はわずか1,235件。固定課題のRL（31.0%）や15K課題で学習した比較手法（26.5%）を上回りました。少ない課題データでも小型エージェントを強くできる可能性を示します。",
+   "url": "https://bsky.app/profile/paper.bsky.social/post/3n57qw6e43g2z",
+   "date": "2026-12-22T22:05:53.800000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**セルラー通信を後付けしやすいTelit CMB100モデムがMouserで入手可能に**",
+   "summary": "5G NR RedCap／LTE Cat 4／Cat 1 bis／Cat M1の各版があり、認証や開発の手間を減らしてIoT機器へ携帯回線を足せます。開発キットはSTM32搭載で、約2,000種のmikroBUS Clickボードからセンサーや表示器を足して試作できます。",
+   "url": "https://www.mwrf.com/directory/communication/wireless/press-release/55426772/telit-cinterions-cmb100-embedded-modems-now-available-at-mouser-reduce-development-complexity-and-time-to-market",
+   "date": "2026-12-22T22:05:53.121000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**写真はAVIFでJPEGより37.8%小さく、低速回線では表示が2.40秒→1.63秒に**",
+   "summary": "2026年12月22日公開の比較研究では、同じ知覚品質でAVIFが写真37.8%・文字画像77.1%削減、JPEG XLが28.0%・58.4%削減でした。1920×1080写真を1Mbit/sで読む試算ではAVIFで約0.77秒速くなります。ただしAVIFのエンコードはJPEGの約105倍遅いので、事前変換できるWeb配信用向きです。",
+   "url": "https://journal.utripoli.edu.ly/index.php/Alqalam/article/view/2242",
+   "date": "2026-12-22T22:05:52.652000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**M1〜M6 MacでLinuxを直接起動できるAurora Siliconベータ公開**",
+   "summary": "仮想マシンではなくmacOSと並べてインストールし、電源ボタン長押しで起動OSを選べます。Fedora・Debian・Ubuntu系など6種類から選べ、M6やA18 Pro搭載MacBook Neoにも対応。ただしベータ版で機種ごとに使える機能が違うため、macOS 27.2以降＋事前バックアップが前提です。",
+   "url": "https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/",
+   "date": "2026-12-22T22:05:51.988000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Streamlit 1.69、ダッシュボード用の `st.card` が追加**",
+   "summary": "見出し・アイコン・説明・右上の小さな操作部品までまとめたカードを、CSSを書かずに置けるようになりました。日付ピッカーでは選べる日／選べない日を指定でき、予約画面などで休業日を最初から選べなくできます。",
+   "url": "https://docs.streamlit.io/develop/quick-reference/release-notes",
+   "date": "2026-12-22T22:05:51.298000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Copilot CLI、一回だけ許可した操作が黙って再利用される穴を塞ぐ**",
+   "summary": "v1.0.130-2で、一回限りのツール承認は繰り返すたびに再確認されるようになりました。あわせてコマンド審査の上限が48,000文字まで広がり、長いコマンドが一律に拒否されて作業が止まる場面が減ります。Claude Opus/Sonnet 5.6もCLIから選べます。",
+   "url": "https://vibecoding.inc/articles/github-copilot-cli-tightens-permission-approvals-and-raises-command-review-limit",
+   "date": "2026-12-22T22:05:50.537000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**1Bの視覚言語モデルがNPUボードで197 tok/s、画像の初回応答は約0.4秒**",
+   "summary": "MiniCPM-V 4.7 1BのAXERA AX8860向けGGUF版が公開され、4bit版は約641MiB。カメラ映像をサーバーへ送らず手元の小型ボードで説明させるような用途でも、画像＋テキストで約159 tok/s出るため、実用的な応答速度でローカル推論できます。Apache-2.0です。",
+   "url": "https://ginigen-ai-edge-ai-news.static.hf.space/a/minicpm-v-4-7-1b-on-axera-ax8860-npu-197-tok-s-decode-and-0-4-s-image-prefill-2026-12-22.html",
+   "date": "2026-12-22T22:05:49.829000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://medium.com/@lssmj2014/the-harness-becomes-the-product-day-312-1e648999bcaf",
    "date": "2026-12-21T10:16:24.645000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Googleが、リポジトリを一度インデックスして共有コードグラフ化し、MCP経由でコーディングエージェントに問い合わせさせるオープンソースツールを公開した。社内A/Bテストではエージェントのトークン使用量が最大50%減、ツール呼び出しが最大65%減とされ、Claude CodeやCodexなどから使える。エージェントの探索コストを下げる基盤として注目されている。",
-   "summary": "",
-   "url": "https://newscrawler.org/en/e/spannercg-open-source-tool-that-cuts-coding-agent/",
-   "date": "2026-12-21T10:16:23.373000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "自宅PCをそのまま専用サーバーにして、外部クラウドに預けず許可した端末同士だけでファイル転送・ビデオ通話・署名・ローカルAI（約815MBの「たまごAI」など）を使える無料アプリのβ版が12月20日に公開された。macOS・Windows先行で、情報漏洩対策として「データを外に出さない」設計を個人向けにまとめた点が目新しい。",
-   "summary": "",
-   "url": "http://www.excite.co.jp/news/article/prtimes_2026-12-21-188490-35/",
-   "date": "2026-12-21T10:16:22.414000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "延世大学が、電圧でカルシウムイオンの分布を動かして発光色をシアン〜赤に変え、電源を切っても室温で約30時間その色（＝情報）を保持できる窒化ガリウム系の光メモリ材料を開発し、Nature Photonicsに掲載された。イオン移動によるメモリ機構を電気の世界から光の世界へ広げた点が話題で、保存と計算を同じ素子で行う光インメモリコンピューティングへの応用が期待されている。",
-   "summary": "",
-   "url": "https://dongascience.com/en/news/81500",
-   "date": "2026-12-21T10:16:21.808000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamベータ、Workshopが0 B表示になる不具合を修正**",
-   "summary": "12月20日のクライアントベータで、空のappinfo.vdfで起動したときにWorkshopコンテンツが消えたように見え、再ダウンロードを繰り返す問題に対処しました。Flatpak版SteamでProtonゲーム起動時にVulkanで落ちる問題の修正も追加されています。安定版への反映時期は未発表です。",
-   "url": "https://poptopic.com.au/news/steam-beta-targets-workshops-0-b-problem/",
-   "date": "2026-12-21T10:03:35.308000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**コーディングエージェント、環境が少し変わると成功率99%→48.3%に**",
-   "summary": "TwinEnv-Benchは93タスクを条件違いのLinux環境で対にして評価し、9モデル・5,022軌跡で、基準環境99.0%の成功が変化後48.3%まで落ちることを示しました。使う側にとっては、デモで動いても自分の環境差で失敗しうるという具体的な目安になります。",
-   "url": "https://huggingface.co/papers/2612.28863",
-   "date": "2026-12-21T10:03:34.583000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-P4をRaspberry Pi CM4／CM5用キャリアで使えるモジュール**",
-   "summary": "RELOCのSCINTIX P4は、既存のCM4／CM5キャリア基板を流用してリアルタイムMCUとして使える設計です。ESP32-P4（RISC-V 2コア最大400MHz）にESP32-C6を組み合わせ、Wi-Fi 6とBluetooth 5 LEにも対応。価格は未確定でクラウドファンディング準備中ですが、回路図やBOMの公開も予定されています。",
-   "url": "https://www.hackster.io/news/reloc-s-scintix-p4-puts-espressif-s-powerful-esp32-p4-into-almost-any-raspberry-pi-cm4-cm5-carrier-2bf72684e6c3",
-   "date": "2026-12-21T10:03:33.632000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**AV2エンコーダーSVT-AV2がテスト公開、AV1より約30%小さい動画へ**",
-   "summary": "Intel支援のオープンソース実装v0.1-rc2が使えるようになりました。AOMediaによればAV2は同画質でAV1より約30%効率が良く、YouTubeは2027年にもWeb再生への導入を計画しています。まだ本番向けではありませんが、自分の素材で容量削減を実測できる段階になりました。",
-   "url": "https://cdsnews.com/article/av2-encoder-released-for-testing-as-youtube-targets-2027-streaming-626620/",
-   "date": "2026-12-21T10:03:32.810000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linux 7.4公開：AMD GPUでHDMI 2.1が既定有効に**",
-   "summary": "対応ディスプレイなら4K 120Hzなどを追加設定なしで使いやすくなりました。Nintendo Switch 2コントローラー対応や携帯ゲーム機の電源制御改善、BtrfsのZstd伸長高速化も入っています。普段のLinux／Steam Deck系環境でも、表示と周辺機器まわりがそのまま良くなる更新です。",
-   "url": "https://www.gamingonlinux.com/2026/12/linux-kernel-7-4-is-out-now-with-amd-hdmi-2-1-enabled-by-default-and-more-gaming-handheld-improvements/",
-   "date": "2026-12-21T10:03:30.914000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python 3.16.0a3：`??`演算子と15〜30倍速いuuid生成を試せる**",
-   "summary": "12月15日公開のalpha 3で、Noneのときの代替値を書く `value ?? fallback`（PEP 824）や、正規表現の集合演算・Unicodeプロパティ対応が入りました。C実装化で `uuid4()`／`uuid7()` は約15〜30倍速くなっています。本番はまだ3.15.3推奨で、正式版は2027年10月5日予定です。",
-   "url": "https://daily.steinslab.io/en/lang/2026-12-21-python-weekly-2026-w52/",
-   "date": "2026-12-21T10:03:30.011000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code、MCPサーバー経由のSkillsが正式版に**",
-   "summary": "2.1.353でSkills from MCP serversがGAになり、Pro／Max／Ultraでは既定で有効になりました。チームの手順をローカルファイルで配らなくても、MCPサーバー側で共有できます。2.1.352では積み重なったブランチをまとめて見る `/code-review --stack` も追加され、レビューの往復が減ります。",
-   "url": "https://aitamer.news/posts/anthropic-claude-code-2-1-352-353-mcp-skills-ga-stacked-code-review/",
-   "date": "2026-12-21T10:03:29.463000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**国産AIモデルも1つのAPIキー・日本円管理で使えるように**",
-   "summary": "「ロリポップ！AIゲートウェイ byGMOペパボ」が12月21日から順次、Sakana Namazu、Sarashina3 mini、PLaMo 3.1 Primeなど国内4社のモデルに対応します。Claude・ChatGPT・Geminiと合わせて、契約やキーを増やさず日本語特化モデルを試し比べられるようになります。",
-   "url": "https://pepabo.com/news/press/202612211300/",
-   "date": "2026-12-21T10:03:28.699000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Humble：Steam Deck対応7本が14.99ドル（通常合計143.93ドル）**",
-   "summary": "Handheld Verified Collectionが12/20開始、2027/1/9まで。3本9.99ドル／7本14.99ドルの2段階で、Deckでそのまま遊べる作品をまとめて安く買える。",
-   "url": "https://digitalnewzpost.com/article/humble-bundle-sells-seven-steam-deck-games-for-15/",
-   "date": "2026-12-21T04:05:38.168000+00:00"
   }
  ]
 }
