@@ -1,6 +1,166 @@
 {
- "generated_at": "2026-12-22T04:04:27.273000+00:00",
+ "generated_at": "2026-12-22T16:04:52.085000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**SteamOS 3.10.3 Beta：AMD HDMI 2.1のVRR/FRL/ALLMとNVIDIAメッシュシェーダー対応**",
+   "summary": "Steam Deck等で外部モニターの高リフレッシュ・可変リフレッシュが使いやすくなり、Linux 7.3やPlasma 6.8.2も入りました。Betaのため日常使いは同日公開の安定版3.9.10が無難で、試す場合は更新チャンネルの切り替えが必要です。",
+   "url": "https://innovative-production.jp/en/news/steamos-3-10-3-beta-linux-7-3-hdmi-2-1-vrr-mesh-shaders",
+   "date": "2026-12-22T16:04:52.085000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**拡散モデルの生成ステップ数を減らせる理論的上限を証明**",
+   "summary": "画像生成AIが毎ステップ全体を調べなくてもよいことを示し、必要なクエリ数を次元に対してほぼ平方根オーダーまで下げられる結果です。すぐ速くなる実装ではなく正確なスコア推定が前提ですが、将来の生成高速化・低コスト化の設計指針になります。",
+   "url": "https://thegistofit.app/paper/2612.31494v1",
+   "date": "2026-12-22T16:04:51.640000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**mikroSDK 2.21.1：Ethernet APIを統一、Renesas RAでもUSBが使えるように**",
+   "summary": "内蔵Ethernetでも外付けコントローラでも同じnet_api.hで書けるようになり、ボードを変えてもネットワークコードを書き直す手間が減ります。必要RAMは32KB以上（内蔵ドライバは48KB）で、IPv6やTLSが必要な場合は2027年3月末まで旧スタックも選べます。",
+   "url": "https://www.mikroe.com/blog/mikrosdk-update-v2211",
+   "date": "2026-12-22T16:04:50.727000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**小さなテキスト行はZstd辞書で2.87倍→5.49倍に圧縮、展開も約2倍速**",
+   "summary": "平均1.9KBの文書2万件（37.9MB）の計測で、16KBの学習辞書を使うと1件あたり662→346バイト、展開速度は314→649MB/sになりました。短いレコードを個別に圧縮する保存形式では、辞書を足すだけで容量と読み出し速度の両方が改善する可能性があります。",
+   "url": "https://hellotrei.vercel.app/blog/data-compute/zstd-dictionary-compression-for-text-parquet-corpora",
+   "date": "2026-12-22T16:04:50.024000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Mesa 26.3.3：Linux GPUドライバの過去最大級の安定版修正**",
+   "summary": "AMD RADVではAnti-Lagで60→20fpsに落ちる不具合やBlenderの線描画、Intel ANVではCounter-Strike 2のGPUハングなどが直りました。新機能なしの修正版なので、Linuxでゲームや3Dを使う人はディストリ経由の更新で安定性が上がります。次回26.3.4は12月30日予定です。",
+   "url": "https://linuxiac.com/mesa-26-3-3-released-with-amd-anti-lag-intel-vulkan-gaming-fixes/",
+   "date": "2026-12-22T16:04:49.465000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**pymilvus 3.0.6に認証情報窃取コード混入、PyPIから削除済み**",
+   "summary": "12月22日に公開された3.0.6はimport時に環境変数などを集めるコードを含んでいましたが、バグで送信はされなかったと報告されています。入れてしまった環境は3.0.5へ固定し、イメージやvenvを作り直すのが安全です。RAG系でAPIキーを同居させている環境ほど要確認です。",
+   "url": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
+   "date": "2026-12-22T16:04:48.156000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code 0.31.0：作業フォルダ外を読むときはAUTOでも手動確認に**",
+   "summary": "AIコーディングCLIが、ワークスペース外のパスへのアクセスを自動承認しなくなり、意図しないファイル読み取りを止めやすくなりました。あわせてセッション全文検索が入り、過去の作業を探しやすくなっています。管理サーバーはMySQL 8+にも対応し、チーム運用の選択肢が広がりました。",
+   "url": "https://vibecoding.inc/articles/qwen-code-cli-v0-31-0-adds-mysql-support-and-stricter-approval",
+   "date": "2026-12-22T16:04:47.592000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Kimi K3.2 Flash登場：1Mトークン文脈のままAPI価格は入力$0.30／出力$1.20（100万トークンあたり）**",
+   "summary": "Moonshot初の高速・低価格モデルで、画像・動画入力にも対応します。大量の文書抽出や分類を安く回しやすくなりますが、APIとオープンウェイトは数週間後で、現在はKimiアプリ等での提供です。キャッシュ入力は$0.006と98%安く、同じ資料を繰り返し読む用途で効きます。",
+   "url": "https://nerdleveltech.com/kimi-k3-2-flash-benchmarks-price-charts",
+   "date": "2026-12-22T16:04:13.016000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Earendilが12月21日にpublic alpha公開したオープンソースの「agentic OS」で、自分のマシン／常時稼働サーバーに置き、ブラウザからチームや家族とコーディング・カレンダー・自作エージェントアプリを共有できます。基盤Pi Durableは週240万ダウンロードとされ、Viewer〜Adminの権限とプラグイン方式が特徴です。あわせて2,500万ドルのシード調達も発表されました。",
+   "summary": "なぜ話題か: 単体エージェントから「複数人＋複数エージェントが同じ作業空間でソフトを作って回す」形への移行を示す事例として注目されています。",
+   "url": "https://agentplaybox.com/news/pi-roam-open-source-agentic-os-launch/",
+   "date": "2026-12-22T10:16:41.961000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Alibabaのオープンソース coding agent CLIの12月22日リリースで、MySQL対応のmanaged serving、チャット連携アダプタ追加、セッション全文検索が入りました。特にAUTO承認モードでもワークスペース外へのアクセスは手動確認必須になり、無人実行の暴走を止めやすくなっています。",
+   "summary": "なぜ話題か: GitHub stars 31,000超の無料代替（Claude Code/Cursor系）として、機能追加より「承認境界を厳しくした」点が自律コーディング運用の現実解として注目されています。",
+   "url": "https://vibecoding.inc/articles/qwen-code-cli-v0-31-0-adds-mysql-support-and-stricter-approval",
+   "date": "2026-12-22T10:16:41.219000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Grady Labsが12月21日に発表した常時稼働AIで、画面上で「指さした場所」と音声指示を組み合わせて1つの指示として実行します。Chrome（Mac/Windows）向けに初期ユーザーへ提供開始、ウェイトリスト受付中で、画面はライブストリーム処理して保存しない設計とされています。",
+   "summary": "なぜ話題か: モデル性能ではなく「指示の入口」を変える試みで、Claude/ChatGPT/Geminiなどブラウザ上のAIと組み合わせて使える点、プライバシー前提の常時画面理解が議論されています。",
+   "url": "https://startup.versaroc.co.jp/en/articles/grady-solaira-always-on-ai-launch-20261222",
+   "date": "2026-12-22T10:16:40.650000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "NTU Singaporeが、電気信号で光の波長変換（第二高調波発生）を制御でき、電圧を外しても設定を保持できるシリコンフォトニクスチップを発表しました。数十マイクロメートル級の素子で周波数を2倍・波長を半分にでき、NbOBr₂という極薄強誘電体を窒化シリコン回路に組み込んだのが鍵です。",
+   "summary": "なぜ話題か: 光通信やセンシングだけでなく、データセンター／AI向け光配線に「後から電気で書き換えられる非線形光変換」を足せる可能性があり、光コンピューティングや量子情報処理への部品として注目されています。",
+   "url": "https://phys.org/news/2026-12-scientists-electrically-programmable-conversion-chip.html",
+   "date": "2026-12-22T10:16:39.677000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamに無料ゲーム11本が追加（12月22日）**",
+   "summary": "ウィンターセール開催中に、AlderunやBeaked!など11本が無料でライブラリに追加できます。お金をかけずに年末年始に遊ぶ候補を増やせます。",
+   "url": "https://screenrant.com/steam-11-free-games-keep-forever-december-22-2026/",
+   "date": "2026-12-22T10:03:31.923000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**失敗から学ぶエージェント改善手法「RHE」**",
+   "summary": "モデルの重みを更新せず、実行時の失敗を行動ルーブリックに変えてハーネス側を進化させる手法が提案されました。SWE-bench VerifiedとAppWorldで、既存の自己改善手法を上回ったと報告されています。",
+   "url": "https://huggingface.co/papers/2612.33053",
+   "date": "2026-12-22T10:03:31.030000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**CircuitPython 11.0.1リリース**",
+   "summary": "ESP32ボードで並列ディスプレイ使用時に起きていたブートループや画面真っ黒の問題が修正されました。一部RP2350ボードではPicoDVIが標準ディスプレイとして使えるようになっています。",
+   "url": "https://horizonreader.com/a/2067854-circuitpython-11-0-1-released",
+   "date": "2026-12-22T10:03:30.360000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**AV2の実用エンコーダ「SVT-AV2」が試験公開**",
+   "summary": "AV1比で約30%の圧縮効率向上が見込まれるAV2を、実際に試せるオープンソース実装v0.1-rc2が登場。Linux／macOS／Windows、x86-64／Arm64で動きますが、まだ本番向けではありません。",
+   "url": "https://pbxscience.com/svt-av2-arrives-aomedia-opens-a-production-focused-av2-encoder-to-public-testing/",
+   "date": "2026-12-22T10:03:29.870000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Linux 7.4リリース、AMDでHDMI 2.1が有効に**",
+   "summary": "AMDGPUでHDMI 2.1 FRL・FreeSync・VRR・ALLMに対応し、対応GPUとモニターなら4K/120Hz出力などが使えます。Switch 2コントローラーやApple M4の初期対応も入りました。",
+   "url": "https://serverhost.com/blog/linux-7-4-released-with-hdmi-2-1-support-for-amd-apple-m4-support-and-more/",
+   "date": "2026-12-22T10:03:29.274000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**uv 0.14、キャッシュの重複排除が既定に**",
+   "summary": "コンテンツアドレス方式のキャッシュが標準有効になり、同じwheelを複数環境で共有してディスク使用量を減らせます。システムの証明書ストアも既定で使えるようになりました。",
+   "url": "https://dockwarelabs.dockfinity.com/discovery/2026-12-18",
+   "date": "2026-12-22T10:03:28.637000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Mac向けAIコーディング環境「AgentPad」がベータ公開**",
+   "summary": "Claude・OpenAI・Geminiを同時接続でき、iPhone／iPadシミュレータやブラウザを内蔵。ベータ中も終了後も基本無料で、並列セッション等のProは買い切り49ドル、macOS 15以降対応です。",
+   "url": "https://icreat.ai/ai-news/story/b8f0d8cb-a492-41e2-afca-bb2b9a334aa7",
+   "date": "2026-12-22T10:03:27.961000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Claude Opus 5.6／Sonnet 5.6が登場、料金据え置き**",
+   "summary": "価格は前世代と同じまま、コーディング・分析・画像理解が強化されました。Sonnet 5.6は無料ユーザーの既定モデルになり、追加料金なしで日常作業の精度が上がります。",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-opus-56-and-claude-sonnet-56/article71844224.ece",
+   "date": "2026-12-22T10:03:27.202000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -320,166 +480,6 @@
    "summary": "Handheld Verified Collectionが12/20開始、2027/1/9まで。3本9.99ドル／7本14.99ドルの2段階で、Deckでそのまま遊べる作品をまとめて安く買える。",
    "url": "https://digitalnewzpost.com/article/humble-bundle-sells-seven-steam-deck-games-for-15/",
    "date": "2026-12-21T04:05:38.168000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**Flint：未知の3D物理パズルでAI成功率25.6%→98.1%（半年）**",
-   "summary": "ルール説明なしの283環境で試行錯誤させるベンチマーク。2026年5月のClaude Opus 4.8は25.6%、11月のGemini 4 Neonは98.1%で人間平均92.9%超え。ロボットやゲームAIが「触って仕組みを理解する」能力の伸びを示す結果。",
-   "url": "https://takahiromiki.com/arxiv-digest/paper.html?id=2612.29393&lang=en",
-   "date": "2026-12-21T04:05:37.404000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-P4-Pi：Raspberry Pi型で17.99ドルのESP32ボード**",
-   "summary": "400MHzデュアルコアRISC-VのESP32-P4＋Wi-Fi 6/Bluetooth 5用ESP32-C6、32MB PSRAM・16MB Flash、MIPIカメラ/ディスプレイ、100Mbps Ethernet（PoE可）。SBCの形でマイコンのリアルタイム制御とエッジAIを両立できる。",
-   "url": "https://www.hackster.io/news/an-esp32-powerhouse-in-a-raspberry-pi-form-factor-b692f832659a",
-   "date": "2026-12-21T04:05:36.791000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**HandBrake 1.12：GPUで10bit H.264変換、音声フィルタ11種追加**",
-   "summary": "NVIDIA Blackwellで10bit H.264（NVENC）、Intel QSVでVP9のハードウェア変換に対応し、AMD VCNデコードも実験的追加。4K AV1／1080p30 VP9プリセット付きで、動画圧縮がCPU任せより速く回せる。Linux/macOS/Windows対応。",
-   "url": "https://linuxiac.com/handbrake-1-12-video-transcoder-adds-amd-hardware-decoding-11-audio-filters/",
-   "date": "2026-12-21T04:05:36.057000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Exment v7.3.19：国産OSSノーコードDBがAI連携を同梱**",
-   "summary": "GPL-3.0でユーザー数課金なし、導入4万件超。v7.3.19（12/21）でAIから使える公式プラグイン3種を同梱し、社内DBをAIエージェントに触らせやすくなった。",
-   "url": "https://exment.net/en/",
-   "date": "2026-12-21T04:05:35.257000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**ONNX 1.24.0：Python 3.15 free-threaded対応が進む**",
-   "summary": "最低Pythonが3.11に上がり、3.15テストとfree-threaded（cp315t）wheelが追加。GILなしPythonでもモデル変換・推論まわりをそのまま試しやすくなる一方、3.10環境は更新が必要。",
-   "url": "https://archestack.com/releases/",
-   "date": "2026-12-21T04:05:34.825000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**llx：4MB未満・起動17msのコーディングエージェント**",
-   "summary": "Rust製CLIでバイナリ4MB未満、待機メモリ24MB（Claude Code 183MB・Codex 93MBとの比較、12/19計測）。低スペック機や常駐用途でも軽く回せるのが売りで、MITライセンス。",
-   "url": "https://www.clawdbytes.com/article/2026-12-21-i-built-llx-to-be-the-fastest-most-efficient-coding-agent-on-the-market",
-   "date": "2026-12-21T04:05:33.824000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**VoiceStudio：音声クローン・吹き替えが646言語でローカル無料に**",
-   "summary": "約3秒の音声からクローンでき、動画吹き替え・文字起こし・オーディオブックまで手元のPCで完結。最小約8GB RAM・GPU不要（macOS/Windows/Linux）で、アカウントもAPI料金もなし。ただし既定エンジンの重みは非商用ライセンスなので商用利用は要確認。",
-   "url": "https://ai-master.dev/en/article/voicestudio-lalternative-open-source-100-locale-a-elevenlabs-cloning-doublage-et",
-   "date": "2026-12-21T04:05:33.075000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "フレームワーク更新、脆弱性修正、flaky test、チケットからPR作成まで、後回しになりがちな開発作業を常時稼働のAIエージェント群に任せられる「ソフトウェア工場」プラットフォームです。エージェントは自社のコードと規格に基づいて作業し、設定した承認ゲートで必ず止まるため、人間が承認したものだけが出荷されます。12月18日のProduct Huntローンチで上位に入り、完全自律ではなく承認前提で設計されている点が信頼面で話題です。無料プランあり。",
-   "summary": "",
-   "url": "https://www.producthunt.com/products/revolte/launches/revolte-2-0-3",
-   "date": "2026-12-20T22:17:13.485000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "ClickHouseが、やりたい調査ワークフローを言葉で説明するだけで、ライブのテレメトリと業務データをSQLで結合した対話型アプリを生成する「Observability Apps」をベータ公開しました。生成コードとSQLは確認でき、バージョン履歴・コードのエクスポート・Terraform管理にも対応し、クエリは閲覧者の権限で読み取り専用実行されます。固定ダッシュボードではなく「調査そのものをアプリ化する」発想が開発者の間で注目されています。",
-   "summary": "",
-   "url": "https://clickhouse.com/blog/announcing-observability-apps-in-beta",
-   "date": "2026-12-20T22:17:12.925000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "散らかったメモや長いChatGPTの回答、音声入力を貼るだけで、目標・分岐・次の一手からなる「計画ツリー」に整理してくれるビジュアルプランナーです。同じ計画をリストやボードでも表示でき、MCP経由でChatGPT/Claudeから読み書きもできます。12月17日にProduct HuntでProduct of the Day 1位（今週最多票）となり、個人利用はカード不要で無料、チーム向けも席数課金なしの月額29ドル定額という価格設定が話題です。",
-   "summary": "",
-   "url": "https://www.producthunt.com/products/layer-4",
-   "date": "2026-12-20T22:17:11.185000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "UC Santa CruzとIntelが、行列乗算をやめて三値の重みと再帰演算に置き換えた最大27億パラメータの言語モデルを、脳型チップLoihi 2上で約100トークン/秒・わずか2.5Wで動かしたと発表しました。GPU上のTransformer比で96%超の省エネとされ、Nature Computational Scienceに掲載された査読付き研究です。話題の理由は、AI推論をデータセンターから電池駆動デバイスへ移せる可能性を具体的な数値で示した点にあります。",
-   "summary": "",
-   "url": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
-   "date": "2026-12-20T22:17:10.284000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamセール、007 First Lightが50%オフなど**",
-   "summary": "12月21日時点のSteamセールでは『007 First Light』が50%オフのA$49.97（通常A$99.95）、『ACE COMBAT 8: WINGS OF THEVE』が30%オフのA$76.96（通常A$109.95）で、どちらもシドニー時間1月5日午前5時まで。豪ドル表記なので、日本ストアの価格は購入前に確認してください。",
-   "url": "https://playtopia.com.au/news/gaming-news-monday-21-december",
-   "date": "2026-12-20T22:05:19.414000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**ロボットが自分で遊んで学ぶ論文、人の実演は1〜2時間で開始**",
-   "summary": "人の遠隔操作データ1〜2時間から模倣学習し、その後はロボット自身が試行錯誤して学習データを集める手法です。シミュレーション3環境と実機1環境で、同量の人手データだけの場合と同等以上の予測・計画性能を示しており、ロボット学習で一番手間のかかるデータ収集を減らせる可能性があります。",
-   "url": "https://takahiromiki.com/arxiv-digest/paper.html?id=2612.29261&lang=en",
-   "date": "2026-12-20T22:05:18.708000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-C5、Wi-Fiと安全監視を1チップで担う例が公開**",
-   "summary": "小さい第2コアでハードウェア自己テストとハング時のリセットを行い、別途用意していた安全監視用マイコンを省ける構成が示されました。部品点数と基板面積を減らせますが、認証対象は自己テスト用ライブラリのみで、製品自体の承認は別途必要です。Zephyr 4.5／4.4利用者は132件のセキュリティ修正を含む更新計画も要確認です。",
-   "url": "https://mikus.io/signals/2026-12-20-this-week-in-embedded/",
-   "date": "2026-12-20T22:05:17.987000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**高速圧縮MinLZのRust実装、Go版と同じ形式で使えるように**",
-   "summary": "RustからもMinLZ形式を読み書きでき、辞書やランダムアクセス用インデックス付きストリームも利用できます。公開ベンチではSIMD版が圧縮率2.51倍・圧縮537MB/s・展開6,527MB/sで、zstd-1（2.49倍・317MB/s・1,064MB/s）より特に展開が速く、似た小さいレコードを大量に扱う用途で待ち時間を減らせます。",
-   "url": "https://github.com/minio/minlz-rs",
-   "date": "2026-12-20T22:05:17.376000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**セルフホストAI「Khoj」2.0、調査を途中で軌道修正可能に**",
-   "summary": "自分のノート・Web・コードを並行検索し、終わる前に追加指示で方向を変えられるようになりました。MCPツール接続、長期メモリ、複数人向けサインインも追加。一方でプロジェクトは保守モードに入り、pip版はPython 3.10非対応、内蔵オフラインchatも廃止されるので、更新前に移行先の確認が必要です。",
-   "url": "https://winterflow.io/catalog/khoj/releases/2.0.0/",
-   "date": "2026-12-20T22:05:16.220000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Pythonライブラリ isthisai 0.5.0、検出対象が拡大**",
-   "summary": "Antigravity・Codex・Gemini・Cursor向けの検出器が追加され、より多くのAIツールの利用を判定できるようになりました。コアの依存はpsutilだけになり、CLIは任意のcli extraへ分離されたので、ライブラリとして組み込むときのインストールも軽くなります。",
-   "url": "https://pulseaugur.com/cluster/416958-python-isthisai-library-updates-with-new-ai-model-detectors",
-   "date": "2026-12-20T22:05:15.434000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**OpenCode v2.6.7、検索と差分確認がひとつの画面に**",
-   "summary": "デスクトップ版に種類タブ・プロジェクト絞り込み付きの統合検索が入り、ファイル差分もその場で開閉できるようになりました。CLIでは実行中の画像・動画ジョブの進捗が入力欄に見えるほか、性能改善が89コミット分入っており、待ち時間や探し物の手間が減ります。",
-   "url": "https://aicoder.com/news/news-20261221-opencode-v2-6-7-unified-search-rune-perf-cli-rs",
-   "date": "2026-12-20T22:05:14.913000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**GPT-Live-1.2、会話しながらカメラ映像も見られるように**",
-   "summary": "OpenAIの音声モデルが、聞いて話すだけでなくカメラや画面共有を同時に見られるようになりました。API料金は音声のみ1分0.05ドル、映像付きでも1分0.07ドル、待機中は1分0.02ドルで、組み立てやフォーム入力をその場で案内する用途が作りやすくなります（裏側の推論モデル料金は別）。",
-   "url": "https://www.datastudios.org/post/openai-gpt-live-1-2-live-video-api-pricing-0-07-per-minute-chatgpt",
-   "date": "2026-12-20T22:05:14.213000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamクライアント更新：Steam Deckがネットなしでもオフラインモードに入れるように**",
-   "summary": "12月16日の安定版クライアントで、Big Picture／Steam Deckで接続がない状態でも「Go Offline」が使えるようになりました。これまでは機内など圏外に入ってからではオフライン切替自体ができませんでした。旅行前にWi-Fiのある場所でクライアントを更新しておけば、圏外でもそのまま遊べます。",
-   "url": "https://vr.one/blog/steam-update",
-   "date": "2026-12-20T16:04:49.883000+00:00"
   }
  ]
 }
