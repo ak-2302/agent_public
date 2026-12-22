@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-21T22:16:45.118000+00:00",
+ "generated_at": "2026-12-22T04:04:27.273000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール2026開催中、1月5日午前3時まで**",
+   "summary": "1年で最大のセールで、例として『仁王3』9,680円→3,968円（59%オフ）、『FINAL FANTASY VII REBIRTH』6,578円→986円（85%オフ）、『Battlefield 6』9,800円→2,450円（75%オフ）。終了は2027年1月5日午前3時（日本時間）なので、1月4日の夜までに買うのが安全です。",
+   "url": "https://spyks42.com/steam-sale/",
+   "date": "2026-12-22T04:04:27.273000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**SpecLM：未完成の下書きで投機実行し、エージェント群を最大2.5倍高速化**",
+   "summary": "後段エージェントが前段の完成を待って遊ぶ問題に対し、未完成ドラフト上で先行実行して差分だけ取り込む方式を提案。Claude Code＋Opus 5.5の4エージェントで、精度を保ちながらTerminal-Bench Science 2.34倍、Lean証明2.50倍などの高速化を報告しています。",
+   "url": "https://tech.xcreator.org/en/digest/2026-12-22/4/",
+   "date": "2026-12-22T04:04:26.444000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**東芝、セキュリティ強化MCU「M4Vグループ」の量産開始**",
+   "summary": "80MHz Cortex-M4＋64KBデータフラッシュを搭載し、外部アクセス制御・メモリ保護・実行制御の多層セキュリティでソフトウェア資産を守ります。ブラシレスDCモータ制御回路も内蔵し、家電・インバータ・ポンプ・工場自動化にそのまま組み込める4パッケージ（LQFP64/48/44、VQFN48）展開です。",
+   "url": "https://www.electronics-journal.com/news/118997-arm-cortex-m4-microcontrollers-for-secure-system-control",
+   "date": "2026-12-22T04:04:25.672000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**JPEG XLがChrome/Firefoxで表示可能に、でも写真はAVIFが最軽量**",
+   "summary": "Chrome 155（10月6日）とFirefox 158（10月13日）がJPEG XLを既定で表示できるようになり、Safariのみだった状況が変わりました。44枚の写真での実測では合計JPEG 12.7MBに対しJPEG XL 8.8MB（31%削減）、AVIF 7.8MB（39%削減）で、Webサイトの写真は当面AVIF＋フォールバックが有利です。",
+   "url": "https://pagecore.net/blog/jpeg-xl-vs-avif-webp/",
+   "date": "2026-12-22T04:04:24.914000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Linuxカーネル7.4公開、AMD GPUでHDMI 2.1が既定有効に**",
+   "summary": "AMD GPU搭載機で4K 120Hz出力が標準で使えるようになり、VRR/FreeSyncにも対応します。あわせてGit 2.98も公開され、pushの高速化などGit 3.0へ向けた移行が進んでいます。普段のPCやゲーム用ハンドヘルドで、表示まわりがそのまま快適になる更新です。",
+   "url": "https://fosshub.cn/en/daily/2026-12-22",
+   "date": "2026-12-22T04:04:24.263000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Neon FunctionsがPython 3.14をネイティブ対応**",
+   "summary": "FastAPIやDjangoなどのASGIアプリを、Postgresと同じブランチ・リージョンにサーバーレスでデプロイできるようになりました。既存のuvプロジェクトなら `neon functions add api` から追加でき、Node.jsとPythonを同じ基盤で混在させられます。",
+   "url": "https://cloud.fan/items/wfycq9s523b41sdc0fohqvmj6",
+   "date": "2026-12-22T04:04:23.701000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.354、既定モデルがOpus/Sonnet 5.6に**",
+   "summary": "アップデートするだけで、多くのプランでOpus 5.6／Sonnet 5.6が既定になり、どちらも100万トークンのコンテキストで使えます。価格はOpus $4/$20、Sonnet $2/$10（100万トークンあたり）で据え置きなので、同じ予算でより大きなコードベースを一度に渡せるようになりました。",
+   "url": "https://tesseract.dev/reports/coding-agents/month/2026-12/",
+   "date": "2026-12-22T04:04:23.109000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Claude Opus 5.6 / Sonnet 5.6が登場、無料版の既定も更新**",
+   "summary": "Sonnet 5.6がclaude.ai無料版の新しい既定モデルになり、課金しなくても最新モデルを使えるようになりました。API価格は前世代据え置きで、Sonnet 5.6が入力$2／出力$10（100万トークンあたり）、Opus 5.6が入力$4／出力$20です。視覚・空間推理が強化され、同じパズルをOpus 5.6が5回とも13〜17分で完成させた例も紹介されています。",
+   "url": "https://aitimeline.news/Daily/2026-12-22-X%E6%97%A5%E6%8A%A5/",
+   "date": "2026-12-22T04:04:22.488000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "12月16日の安定版クライアントで、Big Picture／Steam Deckで接続がない状態でも「Go Offline」が使えるようになりました。これまでは機内など圏外に入ってからではオフライン切替自体ができませんでした。旅行前にWi-Fiのある場所でクライアントを更新しておけば、圏外でもそのまま遊べます。",
    "url": "https://vr.one/blog/steam-update",
    "date": "2026-12-20T16:04:49.883000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**動画ワールドモデルをエッジで2.4〜3.0倍速く、消費電力は59〜70%減**",
-   "summary": "学習不要の制御手法DARCが、Jetson AGX Thor上で動画ワールドモデルの推論を2.4〜3.0倍高速化し、エネルギーを59〜70%削減したと報告されました。品質はほぼ参照モデル並みとのことで、ロボットや車載のような電力制約の厳しい環境でも、重い動画予測モデルを現実的に回せる可能性が広がります。",
-   "url": "https://blog.darkwood.com/article/from-arxiv-accelerating-video-world-models-at-the-edge-via-defect-adaptive-reanchoring",
-   "date": "2026-12-20T16:04:49.058000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**M5Stamp Stamp-C6：$7でWi-Fi 6＋Thread/Zigbee、18×17.6mm**",
-   "summary": "M5Stackの切手サイズボードにESP32-C6版が登場。2.4GHz Wi-Fi 6、Bluetooth LE、Thread/Zigbee対応で、8MBフラッシュ、バッテリー充電回路付き、ディープスリープは約13µA。ドアセンサーや環境モニタのような電池駆動ノードを、スマートホームのメッシュに直接つなげて安く作れるようになります。価格は$7（DIP版$7.50）。",
-   "url": "https://thequantumdispatch.com/articles/m5stamp-c6-esp32-c6-thread-zigbee-module",
-   "date": "2026-12-20T16:04:47.618000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Immich 4.0：自宅写真サーバがパスキー対応、再スキャンは最大14倍速に**",
-   "summary": "セルフホスト型写真管理Immichの4.0が12月18日に公開。パスキーログイン、HDRプレビュー、外部ライブラリの再スキャン最大14倍速化が入りました。ファイルアップロード経由のRCE脆弱性の修正も含まれているので、家族など他人のアップロードを受け付ける環境は早めの更新が安全です。注意点はモバイルアプリがv3以降必須なこと。",
-   "url": "https://s-scottek.com/news/immich-4-0-passkeys-hdr-futo-backups-release",
-   "date": "2026-12-20T16:04:47.017000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python 3.16 alpha 3：`??`演算子で「Noneなら代替値」が短く書けるように**",
-   "summary": "12月15日公開のalpha 3で、値がNoneのときに代替値を返す`??`演算子が実際に動くようになりました。`x if x is not None else default`のような書き方が短くなります。正式版は2027年10月5日予定でまだ先なので、本番は3.15.3のまま、ライブラリ作者が先行検証する段階です。",
-   "url": "https://thekernelbrief.com/blog/python-3-16-release-date-new-features",
-   "date": "2026-12-20T16:04:46.194000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**GitHub CopilotがXcode標準搭載に：beta版も拡張も不要に**",
-   "summary": "Xcode 27.3の内蔵コーディングアシスタントでCopilotが正式利用可能になりました。Settings > Intelligenceで設定するだけで、全Copilotプラン対応。プロジェクトの調査から複数ファイルにまたがる変更まで、普段使いの安定版Xcodeの中でエージェントに任せられます。",
-   "url": "https://agentsnacks.ai/daily/2026-12-18-copilot-xcode-generally-available/",
-   "date": "2026-12-20T16:04:45.590000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Gemini Decision 2：数百の判定を1回で、120〜170msで返せるように**",
-   "summary": "Googleの判定専用モデルが更新され、テキスト・画像・音声・動画・PDFを読み、yes/no・選択式・評価など数百の質問への確率スコアをまとめて返せるようになりました。料金は入力100万トークンあたり$0.10（出力は無料）で据え置き。分類やモデレーション、ランキングを生成モデルで回すより安く速く済み、AI Studioには無料枠もあります。",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-releases-gemini-decision-2-an-ai-model-that-answers-hundreds-of-yes/no-questions-in-milliseconds/articleshow/136898168.cms",
-   "date": "2026-12-20T16:04:44.398000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "NVIDIAがApache 2.0で公開した、デスクトップ／ブラウザ／ターミナルを操作するcomputer-useエージェントの実験的ハーネスです。モデル自体は同梱せず任意のOpenAI互換エンドポイントを使い、エージェントはOpenShellサンドボックス内、操作対象は別マシン側のコントローラ経由に分離。認証情報をサンドボックスに入れない、クリック前に画面の版を確認する、承認を正確な呼び出しに紐付けるなど、モデルの外側の決定論的コードで5つの制御をかける設計が話題で、OSWorld 1.0で88.1%（Claude Opus 5.5使用時）という数値も出ています。",
-   "summary": "",
-   "url": "https://docs.nvidia.com/noca/docs/overview",
-   "date": "2026-12-20T10:16:48.640000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Hugging FaceがXetストレージ基盤のコンテナレジストリを全ユーザーに開放し、PyTorchとvLLMのnightly／リリースイメージが載り始めました。レイヤを内容ベースの小チャンクに切り重複を1つだけ保存するので、PyTorch nightlyのアップロードは14.2GB→5.3GB（-62%）、6世代の保存も85GB→33.2GBに。標準OCIなのでdocker/podmanでも使え、`hf containers pull`なら並列取得で高速化できます。巨大なCUDAイメージを毎日配るコスト問題への、圧縮・重複排除からの解として話題です。",
-   "summary": "",
-   "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
-   "date": "2026-12-20T10:16:47.129000+00:00"
   }
  ]
 }
