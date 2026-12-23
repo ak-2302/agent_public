@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-23T10:16:18.767000+00:00",
+ "generated_at": "2026-12-23T16:03:53.593000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Proton Experimental更新、Metro ReduxのDLSSカクつきなどを修正**",
+   "summary": "12月22日のProton Experimentalで、Metro ReduxのDLSS使用時のスタッター、Steam FrameでのAge of Empires IIフリーズ、Quake Liveの文字表示が修正されました。Star Mining Co.も新たにプレイ可能に。Experimentalを選んでいるSteam Deck／Linuxユーザーは自動更新で試せます。",
+   "url": "https://steamdeckhq.com/news/proton-experimental-update-fixes-metro-redux/",
+   "date": "2026-12-23T16:03:53.593000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**事前学習なしでLLM生成を2.0〜2.7倍速くする手法**",
+   "summary": "生成しながら小さな下書きモデルをその場で学習する「Just-in-Time Speculative Decoding」が提案されました。0.6B〜70Bの7モデルで2.0〜2.7倍の高速化を報告し、対象モデルごとに下書きモデルを事前学習する必要がありません。既存モデルをそのまま速く使える可能性があります。",
+   "url": "https://aitechnews.digital/story/just-in-time-speculative-decoding-d29cec8b4c66/",
+   "date": "2026-12-23T16:03:52.765000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**RP2350搭載カートリッジで実機スーパーファミコンが全画面3D 60fps**",
+   "summary": "Raspberry Pi RP2350を載せた拡張カートリッジが、実機で全画面3Dゲームを60fpsで動かすデモを公開しました。従来は難しかった滑らかな3D表現を、元の本体とコントローラのまま遊べるようになります。価格は未発表で、Kickstarterが来年初めに予定されています。",
+   "url": "https://circuitdigest.com/news/rp2350-enhancement-cartridge-runs-full-screen-3d-games-on-a-super-nintendo-at-60-fps",
+   "date": "2026-12-23T16:03:51.859000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**AV2エンコーダSVT-AV2 0.1-rc2公開、AV1より約30%高効率**",
+   "summary": "AOMediaのオープンソースAV2エンコーダがLinux／macOS／Windowsで試せるようになりました。AV2はAV1より約30%圧縮効率が高いとされ、同じ画質なら動画ファイルや配信帯域を減らせる可能性があります。現時点はVOD向けで、リアルタイム配信には未対応です。",
+   "url": "https://ofbyandfor.org/av2-video-encoder.html",
+   "date": "2026-12-23T16:03:50.801000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**MicrosoftのLiteBox 0.2、LinuxアプリをWindowsで隔離実行しやすく**",
+   "summary": "Rust製のオープンソース「ライブラリOS」LiteBoxが0.2になりました。Linuxプログラムを未改変のままWindows 10／11でサンドボックス実行する仕組みで、シンボリックリンク対応やファイルシステムの互換性、ネットワーク追跡が改善。信頼できないLinuxツールをWindows側で安全に試す選択肢が広がります。",
+   "url": "https://newshot.cc/article/20261223/microsoft-releases-open-source-library-os-litebox-0-2-run-linux-apps-on-win10",
+   "date": "2026-12-23T16:03:49.491000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**pymilvus利用者は3.0.7へ更新を、不正版3.0.6の代替が公開**",
+   "summary": "PyPIで配布されたpymilvus 3.0.6に認証情報窃取コードが混入していた問題で、クリーンな3.0.7が12月23日に公開されました。3.0.6を使った環境は、依存関係やCIキャッシュ、コンテナイメージまで確認して3.0.7へ置き換える必要があります。",
+   "url": "https://corgea.com/research/pymilvus-3-0-6-pypi-compromise-credential-stealer-december-2026",
+   "date": "2026-12-23T16:03:48.739000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Codex CLI 0.180.0、推論の強さをコマンドで指定可能に**",
+   "summary": "`codex exec`や`codex review`で`--effort`を指定できるようになり、レビューだけ強く考える、といった使い分けがしやすくなりました。長時間のMCPタスクの進捗もライブ表示され、workspace-writeでは自動承認レビューが既定になります。CIや自動化で待ち時間と承認の手間を調整しやすくなります。",
+   "url": "https://innovative-production.jp/en/news/openai-codex-cli-0-180-0-release-166-prs-auto-review-mcp-vs-claude-code-gemini-cli",
+   "date": "2026-12-23T16:03:47.809000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Claude Opus 5.6／Sonnet 5.6が登場、料金据え置きで性能アップ**",
+   "summary": "Anthropicの最新モデルが使えるようになりました。価格は前世代と同じ水準で、Opus 5.6は入力$4／出力$20（100万トークンあたり）、Sonnet 5.6は$2／$10、どちらも100万トークンの文脈に対応します。同じ予算で、より長い資料やコードを一度に読ませて作業できるようになります。",
+   "url": "https://malpass.co/top-ai-stories-2026-12-23/",
+   "date": "2026-12-23T16:03:46.913000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "価格は前世代と同じまま、コーディング・分析・画像理解が強化されました。Sonnet 5.6は無料ユーザーの既定モデルになり、追加料金なしで日常作業の精度が上がります。",
    "url": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-opus-56-and-claude-sonnet-56/article71844224.ece",
    "date": "2026-12-22T10:03:27.202000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール2026開催中、1月5日午前3時まで**",
-   "summary": "1年で最大のセールで、例として『仁王3』9,680円→3,968円（59%オフ）、『FINAL FANTASY VII REBIRTH』6,578円→986円（85%オフ）、『Battlefield 6』9,800円→2,450円（75%オフ）。終了は2027年1月5日午前3時（日本時間）なので、1月4日の夜までに買うのが安全です。",
-   "url": "https://spyks42.com/steam-sale/",
-   "date": "2026-12-22T04:04:27.273000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**SpecLM：未完成の下書きで投機実行し、エージェント群を最大2.5倍高速化**",
-   "summary": "後段エージェントが前段の完成を待って遊ぶ問題に対し、未完成ドラフト上で先行実行して差分だけ取り込む方式を提案。Claude Code＋Opus 5.5の4エージェントで、精度を保ちながらTerminal-Bench Science 2.34倍、Lean証明2.50倍などの高速化を報告しています。",
-   "url": "https://tech.xcreator.org/en/digest/2026-12-22/4/",
-   "date": "2026-12-22T04:04:26.444000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**東芝、セキュリティ強化MCU「M4Vグループ」の量産開始**",
-   "summary": "80MHz Cortex-M4＋64KBデータフラッシュを搭載し、外部アクセス制御・メモリ保護・実行制御の多層セキュリティでソフトウェア資産を守ります。ブラシレスDCモータ制御回路も内蔵し、家電・インバータ・ポンプ・工場自動化にそのまま組み込める4パッケージ（LQFP64/48/44、VQFN48）展開です。",
-   "url": "https://www.electronics-journal.com/news/118997-arm-cortex-m4-microcontrollers-for-secure-system-control",
-   "date": "2026-12-22T04:04:25.672000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**JPEG XLがChrome/Firefoxで表示可能に、でも写真はAVIFが最軽量**",
-   "summary": "Chrome 155（10月6日）とFirefox 158（10月13日）がJPEG XLを既定で表示できるようになり、Safariのみだった状況が変わりました。44枚の写真での実測では合計JPEG 12.7MBに対しJPEG XL 8.8MB（31%削減）、AVIF 7.8MB（39%削減）で、Webサイトの写真は当面AVIF＋フォールバックが有利です。",
-   "url": "https://pagecore.net/blog/jpeg-xl-vs-avif-webp/",
-   "date": "2026-12-22T04:04:24.914000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linuxカーネル7.4公開、AMD GPUでHDMI 2.1が既定有効に**",
-   "summary": "AMD GPU搭載機で4K 120Hz出力が標準で使えるようになり、VRR/FreeSyncにも対応します。あわせてGit 2.98も公開され、pushの高速化などGit 3.0へ向けた移行が進んでいます。普段のPCやゲーム用ハンドヘルドで、表示まわりがそのまま快適になる更新です。",
-   "url": "https://fosshub.cn/en/daily/2026-12-22",
-   "date": "2026-12-22T04:04:24.263000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Neon FunctionsがPython 3.14をネイティブ対応**",
-   "summary": "FastAPIやDjangoなどのASGIアプリを、Postgresと同じブランチ・リージョンにサーバーレスでデプロイできるようになりました。既存のuvプロジェクトなら `neon functions add api` から追加でき、Node.jsとPythonを同じ基盤で混在させられます。",
-   "url": "https://cloud.fan/items/wfycq9s523b41sdc0fohqvmj6",
-   "date": "2026-12-22T04:04:23.701000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.354、既定モデルがOpus/Sonnet 5.6に**",
-   "summary": "アップデートするだけで、多くのプランでOpus 5.6／Sonnet 5.6が既定になり、どちらも100万トークンのコンテキストで使えます。価格はOpus $4/$20、Sonnet $2/$10（100万トークンあたり）で据え置きなので、同じ予算でより大きなコードベースを一度に渡せるようになりました。",
-   "url": "https://tesseract.dev/reports/coding-agents/month/2026-12/",
-   "date": "2026-12-22T04:04:23.109000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Claude Opus 5.6 / Sonnet 5.6が登場、無料版の既定も更新**",
-   "summary": "Sonnet 5.6がclaude.ai無料版の新しい既定モデルになり、課金しなくても最新モデルを使えるようになりました。API価格は前世代据え置きで、Sonnet 5.6が入力$2／出力$10（100万トークンあたり）、Opus 5.6が入力$4／出力$20です。視覚・空間推理が強化され、同じパズルをOpus 5.6が5回とも13〜17分で完成させた例も紹介されています。",
-   "url": "https://aitimeline.news/Daily/2026-12-22-X%E6%97%A5%E6%8A%A5/",
-   "date": "2026-12-22T04:04:22.488000+00:00"
   }
  ]
 }
