@@ -1,6 +1,166 @@
 {
- "generated_at": "2026-12-22T22:16:54.720000+00:00",
+ "generated_at": "2026-12-23T10:16:18.767000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "メールやSlackの仕分け、約束の追跡、カレンダー調整、自分の文体での返信下書きまで行う、事前構築済みの自律型エージェントです。専用の仮想コンピュータ上で常時動き、セットアップは5分未満とされています。チャットで指示を待つ助手ではなく、実アカウントを横断して先回りする「同僚型エージェント」を大手が製品化した例として話題で、現在はPerplexity Max向けに提供されています。",
+   "summary": "",
+   "url": "https://vibecoding.inc/articles/perplexity-launches-executive-assistant-a-pre-built-ai-agent-teammate",
+   "date": "2026-12-23T10:16:18.767000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Google公式のAgent Skills集で、Google Cloudや各種Google製品の作業手順をSKILL.mdとしてAIエージェントに渡せるリポジトリです。npx skills add google/skills の1コマンドでClaude CodeやCodexなどに導入でき、エージェントがGoogle製品の使い方を推測で進める問題を公式手順で減らせる点が話題です。Apache-2.0で公開され、スターは約2.7万まで伸びています。",
+   "summary": "",
+   "url": "https://github.com/google/skills",
+   "date": "2026-12-23T10:16:18.025000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "テキストや画像から歩き回れる3D世界を生成し、家具などをBlenderで個別に動かせる編集可能なシーンとして書き出せるモデルです。8Kパノラマ生成→視点合成→3D Gaussianシーン化という流れで、生成して終わりではなく「後から直せる」点が話題になっています。自社評価では総合3.07/5で競合を上回る一方、形状品質は2.66と課題も正直に示されており、ブラウザゲームのデモ5本まで公開されているのが面白いところです。",
+   "summary": "",
+   "url": "https://news.sulat.com/2026/12/23/tencent-hy-world-3/",
+   "date": "2026-12-23T10:16:17.385000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "透明な細胞など目に見えない位相情報を、もつれた光子対と2枚のメタサーフェスで可視化する微小システムがOpticaに発表されました。従来は機械的に動かす大型光学系が必要だった位相勾配イメージングを、チップ統合できるサイズまで縮小し、温度制御や機械走査なしで使える点が話題です。実験では参照物との類似度約90%を達成しており、量子センシングを実験室の外へ持ち出す一歩として注目されています。",
+   "summary": "",
+   "url": "https://www.scimex.org/newsfeed/tiny-quantum-light-system-reveals-the-invisible",
+   "date": "2026-12-23T10:16:10.116000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Proton Experimental更新：遊べるゲームと不具合修正が追加**",
+   "summary": "12月22日版でStar Mining Co.が新たにプレイ可能になり、Metro ReduxのDLSS時スタッター、Age of Empires II: Definitive EditionのSteam Frameでのフリーズなどが修正されました。SteamのダウンロードにProton Experimentalの更新として届きます。",
+   "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
+   "date": "2026-12-23T10:03:30.089000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文：事前学習なしでLLM生成を2.0〜2.7倍速くする手法**",
+   "summary": "Just-in-Time Speculative Decodingは、生成中に軽量な下書きモデルをその場で学習します。0.6B〜70Bの7モデルで2.0〜2.7倍の高速化が報告され、専用の下書きモデルを用意しなくても既存モデルへ適用できる可能性があります（arXivプレプリント）。",
+   "url": "https://digestai.news/story/researchers-propose-just-in-time-speculative-decoding-for-faster-llm-g",
+   "date": "2026-12-23T10:03:29.459000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**CircuitPython 11.0.1：ESP32の起動ループ修正、RP2350で表示が扱いやすく**",
+   "summary": "並列ディスプレイ搭載ESP32で起きていたブートループと画面真っ暗の問題が修正されました。AdafruitのRP2350ボード3種ではPicoDVI出力が`board.DISPLAY`として使えるようになり、表示まわりのコードを共通化しやすくなります。",
+   "url": "https://pinoutfeed.com/article/circuitpython-11-0-1-picodvi-board-display-esp32-boot-loop-fix-december-2026",
+   "date": "2026-12-23T10:03:28.789000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**オープンソースのAV2エンコーダ「SVT-AV2」RC公開**",
+   "summary": "AOMediaのSVT-AV2 0.1-rc2がLinux／macOS／Windowsで試せるようになりました。AV2はAV1比で約30％高い圧縮効率がうたわれ、同じ画質なら動画の通信量・保存容量を減らせる可能性があります。ただしRC版で、リアルタイム配信やHDRメタデータ等は未対応です。",
+   "url": "https://www.ghacks.net/2026/12/22/svt-av2-open-source-av2-encoder-release-candidate/",
+   "date": "2026-12-23T10:03:27.910000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Linux 7.4公開：AMD RadeonでHDMI 2.1が既定有効に**",
+   "summary": "対応Radeonでは追加設定なしでHDMI 2.1出力、VRR／FreeSync、ALLMが使えるようになり、4K高リフレッシュのTV・モニター接続がしやすくなります。Radeon内蔵GPU向けPerfOptも既定有効で、ローカルAI推論の高速化が期待できます。配布は各ディストリビューション経由です。",
+   "url": "https://www.notebookcheck.net/Linux-7-4-ships-with-default-AMD-HDMI-2-1-and-Steam-Frame-VR.1485154.0.html",
+   "date": "2026-12-23T10:03:27.089000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PyMilvus 3.0.6に認証情報窃取コード、PyPIから削除**",
+   "summary": "12月22日に約30分だけ公開された3.0.6には、import時にクラウド・Git・AIツールの認証情報を狙うコードが含まれていました。現在PyPIの最新安定版は3.0.5です。該当版を入れた環境は、バージョン確認と認証情報のローテーションを検討してください。",
+   "url": "https://www.isec.news/2026/12/23/malicious-pymilvus-release-targets-developer-credentials/",
+   "date": "2026-12-23T10:03:26.339000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Codex CLI 0.180.0：スクリプト実行で思考量を指定可能に**",
+   "summary": "`codex exec`／`codex review`に`--effort`が追加され、CIや自動化でもコマンドごとに推論の深さを切り替えられます。対象のworkspace-writeセッションでは承認レビューが既定で自動化されるため、アップグレード前に設定確認が必要です。",
+   "url": "https://usineagentique.fr/en/articles/codex-cli-0-180-effort-revue-automatique.html",
+   "date": "2026-12-23T10:03:25.431000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Moonshot AI、Kimi K3.2 Flashを発表：APIが大幅に安く**",
+   "summary": "100万トークンの文脈、画像・動画入力に対応し、APIは入力100万トークンあたり$0.30、出力$1.20（キャッシュ入力$0.006）。従来のK3.1 Pro比で入力約85％・出力約88％安く、長文や動画を扱う処理を低コストで回しやすくなります。APIと重み公開は今後数週間予定です。",
+   "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/272973",
+   "date": "2026-12-23T10:03:24.659000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで2本が12月24日まで無料、受け取ればそのまま所有**",
+   "summary": "犬を探す冒険『Farmer Pug Dash』と、60超のステージがある精密プラットフォーマー『Escape Initiative』が対象です。期間内にライブラリへ入れておけば、冬セールで買うかどうか迷わず積めます。",
+   "url": "https://screenrant.com/steam-free-games-december-24-2026/",
+   "date": "2026-12-23T04:04:18.144000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**ARTISAN：未知のAIチップ向けカーネルを1.16〜3.43倍高速化**",
+   "summary": "LLMエージェントが専門家のカーネルとの差から最適化の勘所を実機で学ぶ手法で、未見のTrainium 2カーネル40本すべてを検証付きで高速化しました。新しいアクセラレータでも、手作業のチューニング待ちなしに性能を引き出せる可能性が広がります。",
+   "url": "https://readsearch.ai/paper/arxiv/2612.36066v1",
+   "date": "2026-12-23T04:04:17.303000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**約12ドルのESP32-S31でLinuxが動く時代に**",
+   "summary": "320MHzデュアルコアRISC-VのESP32-S31やESP32-P4でLinux起動が確認され、1GB版でも約45ドルのRaspberry Piより安く小さなLinux機を作れる可能性が出てきました。ただしメモリは桁違いに少なく、Ethernetや画面は追加部品が要るため、Piの完全な置き換えではありません。",
+   "url": "https://www.howtogeek.com/native-linux-esp32-redefine-raspberry-pi-in-2027/",
+   "date": "2026-12-23T04:04:16.626000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Kitten Red：zlib並みの小ささで、展開は約5.1GB/s**",
+   "summary": "Silesiaコーパスで出力は元の31.45%とzlib -9の31.92%より小さく、展開はzlibの約10倍速でした。一度作って何度も読むゲーム素材などでは読み込み待ちを減らせますが、圧縮は0.29MB/sと遅く、現状x86専用です。",
+   "url": "https://news.0xhw.com/en/posts/show-hn-kitten-red-compression-ratios-close-to-zlib-9-lz4-like-decode-f0c7d4c2",
+   "date": "2026-12-23T04:04:15.138000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Windows/Linux両対応の無料ファイルマネージャーfolderfox**",
+   "summary": "Rust製でGPU描画、2ペイン表示にプレビュー、Git連携、ディスク使用量マップ、クラウドまで1つのネイティブアプリにまとめています。MITライセンスで全機能無料なので、OS標準のファイル管理に物足りない人が乗り換えを試しやすくなりました。",
+   "url": "https://licitpro.fr/en/resource/folderfox",
+   "date": "2026-12-23T04:04:14.326000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**OpenAI Python SDK 3.75.0、429の長い待機で処理がぶら下がらなくなる**",
+   "summary": "サーバー指定の再試行待ちが期限を超える場合は先に打ち切るようになり、締切のあるバッチやAPI処理が想定外に長引くのを避けられます。費用データもモデル系統やAPIソースで絞り込めるようになりました。",
+   "url": "https://www.vibeleaderboard.ai/intel/6f3b42fd-d369-49c2-a266-258827e8b6c4",
+   "date": "2026-12-23T04:04:13.636000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**DevinがiPhone/iPadアプリに、PRのマージまでスマホで完結**",
+   "summary": "クラウドで作業が続くため、アプリを閉じてもセッションは止まりません。判断が必要なときはプッシュ通知が来て、変更レビューとマージまでPCを開かずにできます。アプリ内課金はPro月25.99ドル、Max月259.99ドルです。",
+   "url": "https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/",
+   "date": "2026-12-23T04:04:12.875000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**1Mトークン文脈のParticle-1、OpenRouterで無料に**",
+   "summary": "入力100万トークンあたり0.07ドル・出力0.5ドルだった価格が0ドルになりました。約104万トークンの文脈をそのまま使えるので、長い文書やコードを渡す試作を料金を気にせず回せます。",
+   "url": "https://overfeed.news/news/2026-12-23-particle-1",
+   "date": "2026-12-23T04:04:12.187000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -320,166 +480,6 @@
    "summary": "Sonnet 5.6がclaude.ai無料版の新しい既定モデルになり、課金しなくても最新モデルを使えるようになりました。API価格は前世代据え置きで、Sonnet 5.6が入力$2／出力$10（100万トークンあたり）、Opus 5.6が入力$4／出力$20です。視覚・空間推理が強化され、同じパズルをOpus 5.6が5回とも13〜17分で完成させた例も紹介されています。",
    "url": "https://aitimeline.news/Daily/2026-12-22-X%E6%97%A5%E6%8A%A5/",
    "date": "2026-12-22T04:04:22.488000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "ワークフロー自動化のn8nが、AIエージェント向けにGuardrails（ガードレール）を追加しました。個人情報・秘密キー・許可外URL・ジェイルブレイク・話題逸脱など7種の既成チェックを、ユーザー入力／エージェント応答／ツール呼び出し／ツール結果に適用し、ブロック・マスク・人間レビューへ回す、をプロンプト任せでなく仕組みで強制できます。セッション・月額の予算上限も設定可能です（n8n 3.7、プレビュー）。",
-   "summary": "なぜ話題か: エージェントが顧客レコード更新や決済API呼び出しまで担うようになり、「モデルの記憶に頼らない強制力のある制御」とコスト上限が運用の必須条件になってきたためです。",
-   "url": "https://aiincontext.com/articles/n8n-adds-agent-guardrails-and-approval-controls-in-preview",
-   "date": "2026-12-21T22:16:45.118000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "MacBookのノッチに常駐し、Claude Code・Codex・OpenCode・pi・Cursorなどのコーディングエージェントが完了した／承認待ちになったことを知らせ、その場で許可・拒否や返答をして元のセッションへワンキーで戻れる、無料・MITライセンスのmacOSユーティリティです（Apple Silicon、macOS 15以降、ローカル動作）。",
-   "summary": "なぜ話題か: 複数エージェントを並行運用すると「どれが止まって待っているか」をターミナルタブ巡りで探す手間が増えます。ノッチという空きスペースを通知・承認UIに変えた発想がProduct Hunt上位に入るほど刺さっています。",
-   "url": "https://perchapp.dev/",
-   "date": "2026-12-21T22:16:44.436000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "港・工場・鉱山・AIデータセンターなどについて普通の言葉で質問すると、最近の衛星画像（光学・雲を透過するSARレーダー等）を探して変化を測り、日付付き画像を根拠に添えて回答する衛星インテリジェンスサービスです。12月20日にProduct Huntで公開され、無料プランはカード不要で月1,000クレジット（約10回答）から使えます。",
-   "summary": "なぜ話題か: 政府・軍・大企業向けだった衛星解析を個人でも使える形にした点が新しく、ニュースの裏取りや建設進捗の確認を「画像の証拠付き」でできるため話題になっています。",
-   "url": "https://chatgate.ai/post/aureum",
-   "date": "2026-12-21T22:16:43.633000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "チャルマース工科大学などのチームが、約1.5mの光フィードバック経路を螺旋状に畳んで小さなフォトニックチップに収め、駆動レーザーより周波数ゆらぎが15分の1の安定した光を生成するシステムを発表しました。",
-   "summary": "なぜ話題か: 高い周波数安定性・高出力・広い波長可変性を同時に満たすのは難しく、通常は大型の実験装置が必要でした。チップ化できれば自動運転センサー、衛星の光通信、携帯型の高精度計測器へ高性能レーザーを持ち出せるため注目されています。",
-   "url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
-   "date": "2026-12-21T22:16:42.978000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール、Deck Verifiedの$10未満50本まとめ**",
-   "summary": "Steam Deckで快適に遊べることが確認済みのタイトルを、$10未満に絞って選べるようになっています。セールは1月4日までで、FF VII REMAKE INTERGRADEは82%オフです。",
-   "url": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-top-50-steam-deck-verified-games-under-10/",
-   "date": "2026-12-21T22:04:02.043000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**LLM推論を「必要な分だけ」計算するPGRが提案**",
-   "summary": "プレプリント段階ですが、答えの確からしさを見て計算量を調整することで、同程度の精度を最大約3分の1のトークンで得た実験結果が報告されています。実現すれば、API利用料や応答待ち時間を下げられる可能性があります。",
-   "url": "https://tiwen.com/news/en/tech/arxiv-llm-8.html",
-   "date": "2026-12-21T22:04:01.203000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32／Picoに有線LANを足せる€4.95モジュール**",
-   "summary": "OlimexのUEXT-CH390は、Raspberry Pi Pico／Pico 2や対応ESP32ボードに10/100Mbpsの有線Ethernetを追加できます。Wi-Fiが不安定な場所のセンサーやHome Assistant連携を、安く有線化できる選択肢です。",
-   "url": "https://techmadesimple.net/posts/this-4-95-add-on-gives-esp32-and-raspberry-pi-pico-boards-wired-ethernet",
-   "date": "2026-12-21T22:04:00.008000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**AV2エンコーダ「SVT-AV2」0.1-rc2がテスト公開**",
-   "summary": "AV1より約30%効率が良いとされるAV2を、専用ハードウェアなしで実際に試せるようになりました。同じ画質なら通信量や保存容量を減らせる可能性がありますが、まだ商用配信向けの完成版ではありません。",
-   "url": "https://babelwire.ai/en/story/intel-backed-svt-av2-encoder-released-for-public-testing",
-   "date": "2026-12-21T22:03:59.430000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**GNU Linux-libre 7.4-gnu公開**",
-   "summary": "Linux 7.4をベースに、非フリーのファームウェアやマイクロコードを取り除いた版が使えるようになりました。完全フリー構成を目指す人は最新カーネルへ進めますが、Wi-FiやGPUなど一部ハードウェアは機能が制限される場合があります。",
-   "url": "https://www.fsfla.org/pipermail/linux-libre/2026-December/003684.html",
-   "date": "2026-12-21T22:03:58.534000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PyArrow 27.0.0公開、未信頼Parquetを読む人は要更新**",
-   "summary": "外部から受け取ったParquetを`to_pandas`で読む場合のセキュリティ問題が修正されました。一方でPython 3.11以上が必須になり、非推奨APIも削除されているので、古いスクリプトは更新前にテストが必要です。",
-   "url": "https://iceberglakehouse.com/posts/apache-arrow-27-upgrade-notes/",
-   "date": "2026-12-21T22:03:57.840000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.354でOpus／Sonnet 5.6が既定に**",
-   "summary": "アップデートするだけで、多くのプランで新しい5.6系が標準モデルになり、100万トークンのコンテキストで大きなリポジトリを一度に扱いやすくなります。料金はOpus $4／$20、Sonnet $2／$10（100万トークンあたり入力／出力）です。",
-   "url": "https://www.havoptic.com/r/claude-code-2.1.354",
-   "date": "2026-12-21T22:03:56.593000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Claude Opus 5.6／Sonnet 5.6、料金据え置きで登場**",
-   "summary": "無料アカウントの既定モデルがSonnet 5.6になり、払わなくても前世代Opus級に近い性能を使えるようになりました。API料金はOpusが入力$4／出力$20、Sonnetが$2／$10（いずれも100万トークンあたり）で据え置き、コンテキストはどちらも100万トークンです。",
-   "url": "https://chainaiwire.com/claude-opus-5-6-sonnet-5-6-price-cryptography-safeguards/",
-   "date": "2026-12-21T22:03:55.773000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール、Steam Deck向けRPGが最大91%オフ**",
-   "summary": "1月4日まで開催中のセールで、Deckで遊べるRPGの値下げが目立ちます。Kingdom Come: Deliverance IIが70%オフの17.99ドル、Disco Elysiumが90%オフの3.99ドル、Mass Effect Legendary Editionが90%オフの5.99ドル（いずれも米ストア価格）。携帯機で長く遊べる作品を安く積める機会です。",
-   "url": "https://steamdeckhq.com/news/10-best-rpgs-steam-deck-from-steam-winter-sale/",
-   "date": "2026-12-21T16:04:48.979000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**テキストプロンプトだけでTransformer全パラメータを抽出する手法（arXiv:2612.30743）**",
-   "summary": "離散トークン入力と出力logitsだけから多層Transformerを復元し、テストで予測一致率100%を示した論文です。ただし対象は語彙256・幅64の小規模モデルで、float64の全logitsが必要なため、商用APIをそのまま複製できる段階ではありません。API提供側にとっては、logitsの出し方自体がモデル保護の論点になることが分かります。",
-   "url": "https://thegistofit.app/paper/2612.30743v1",
-   "date": "2026-12-21T16:04:48.423000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ロボット犬Mini Pupper 4、ESP32-S3版からRaspberry Pi 5版まで3構成**",
-   "summary": "12関節のMini Pupper 4が、ESP32-S3単体の軽量版、Arduino UNO Q版、Raspberry Pi 5＋ESP32-S3でリアルタイム制御する版の3種類で登場します。予算や用途に応じて「マイコンだけで動かす」か「LinuxでAI・カメラ処理までやる」かを選べるようになりました。クラウドファンディングで出荷は2027年3月予定です。",
-   "url": "https://soldr.ai/blog/day-in-tech-2026-12-21-mini-pupper-4-e-ink-card-genesis-dvd",
-   "date": "2026-12-21T16:04:47.746000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**GNU Linux-libre 7.4-gnu公開、ファームウェア自由化の窓口も新設**",
-   "summary": "Linux 7.4から非フリーのファームウェアやblobを除いた完全フリー版が公開されました。使う側にとっては、Wi-FiやGPUなどblob依存ハードが動かなくなる可能性がある一方、100%フリーなディストリビューションでも最新の7.4系を使えます。あわせてファームウェア解析を共有するFreeTheFirmware.orgも始まりました。",
-   "url": "https://fosswire.org/news/gnu-linux-libre-74-gnu-released-alongside-free-the-firmware",
-   "date": "2026-12-21T16:04:47.082000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**MCP Python SDK 2.4.1 / 1.30.1、OAuthとJSON解析を堅牢化**",
-   "summary": "MCPサーバーをPythonで作っている人はアップデート推奨です。深くネストしたJSONを検証前に弾く上限付き解析と、OAuthトークンのサーバー間流用を防ぐ束縛が入り、悪意ある入力でサーバーが落ちたり、別サーバー向けトークンを使い回されたりするリスクが下がります。",
-   "url": "https://vibecoding.inc/articles/mcp-python-sdk-hardens-oauth-tokens-and-json-parsing-in-2-4-1-and-1-30-1",
-   "date": "2026-12-21T16:04:46.445000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Codex 0.179.0、他エージェントのメモリ取り込みが既定ONに**",
-   "summary": "今週のAIコーディング更新まとめによると、Codex 0.179.0では外部エージェントのメモリ import がデフォルト有効になり、ツール移行時に文脈を引き継ぎやすくなりました。一方でサンドボックス外での再実行には追加承認が必要に。Claude Code 2.1.349でも信頼していないフォルダでは `git status/diff/log` が事前承認制になったため、自動実行の止まり方が変わります。",
-   "url": "https://github.com/liamo94/pockagent/issues/406",
-   "date": "2026-12-21T16:04:45.666000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**国内フルスクラッチLLM「edama-petit-0.1」が商用利用可で公開**",
-   "summary": "Third Intelligenceが約312億パラメータ（MoEで1トークンあたり約32億が稼働）の日英モデルをHugging Faceで公開しました。ライセンスはApache 2.0なので、利用者はAPI料金なしにダウンロードして商用サービスにも組み込めます。国内主要フルスクラッチモデルを上回る総合性能をうたっており、日本語モデルを自前で動かしたい場合の選択肢が増えました。",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
-   "date": "2026-12-21T16:04:44.958000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Google Researchの、エージェントの「ハーネス」（システムプロンプト・メモリ・ツール案内・スキル等8要素）をタスク実行中に自動で書き換えて改善する研究フレームワーク。正解ラベルなしに、提案→試行→合成のループでハーネス自体をチューニングする点が新しく、モデルではなく周辺システムが性能を決めるという流れを象徴する存在として話題になっている。",
-   "summary": "",
-   "url": "https://medium.com/@lssmj2014/the-harness-becomes-the-product-day-312-1e648999bcaf",
-   "date": "2026-12-21T10:16:24.645000+00:00"
   }
  ]
 }
