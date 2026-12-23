@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-23T16:03:53.593000+00:00",
+ "generated_at": "2026-12-23T22:16:27.208000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "n8n Labsのオープンソース個人エージェントNodに、仕事ごとに専用Botを作れるマルチエージェント機能が追加された。各Botはチャット・アバター・モデル・指示を別々に持てる一方、記憶と保管庫（vault）は共有し、実行前には確認を求める設計だ。単体エージェントから役割分担するチームへ進みつつ、勝手に動かない安全側の設計を保っている点が注目されている。",
+   "summary": "",
+   "url": "https://siloadout.com/releases/2026-12-23-nod-multi-agent-teams-n8n-labs/",
+   "date": "2026-12-23T22:16:27.208000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Expoチームが、AIエージェントが書き・デバッグしやすいことを前提にしたRustベースのクロスプラットフォームフレームワークExact（プレビュー）を発表した。専用の強型付け言語Contractで書き、コンパイラエラーが構文をその場で教え、エージェント向けにUIツリーやレイアウト、スクリーンショットを調べるツールも内蔵する。1つのコードベースでiOS/Android/Web/macOS/Linux等を狙いWebランタイムは約20KBと小さく、「エージェントネイティブな言語・フレームワーク」という新しい設計思想が議論を呼んでいる。",
+   "summary": "",
+   "url": "https://dailyaibrief.com/news/expo-exact-agent-native-cross-platform-framework-Kt0o3PWF",
+   "date": "2026-12-23T22:16:26.039000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "CognitionのAIコーディングエージェントDevinのiOS版がリリースされ、スマホからクラウド上のコーディングセッション開始、音声でのやり取り、プッシュ通知、PRの確認・マージができるようになった。Devin自体はクラウド側で動き続けるためノートPCを閉じても作業が止まらず、コーディングエージェントが机の前から離れて持ち歩けるようになった象徴として話題になっている。Android版はオープンテスト中とされる。",
+   "summary": "",
+   "url": "https://ai123.com/newshub/21528",
+   "date": "2026-12-23T22:16:24.579000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "Chalmers工科大学などが、約1.5mの光フィードバック経路をらせん状に小さなフォトニックチップへ収め、生成光の周波数ゆらぎを駆動レーザーの15分の1まで抑えたレーザーシステムをNature Communicationsで発表した。安定性・出力・波長柔軟性の両立が難しかった分野で、ファイバー系に匹敵する安定性をチップ上で実現した点が話題で、自動運転センサーや宇宙通信、携帯型の精密測定への応用が期待される。",
+   "summary": "",
+   "url": "https://www.nanotechnologyworld.org/post/new-laser-system-on-a-chip-delivers-extreme-precision",
+   "date": "2026-12-23T22:16:23.137000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamクライアント更新、Workshop MODの再ダウンロード問題を修正**",
+   "summary": "MODが0B表示になったり、繰り返しダウンロードされたり、ゲームに認識されなかったりする不具合が修正されました。更新は自動で配信されるため、該当していた人はSteamを再起動するだけで直る可能性があります。LinuxのFlatpak環境でProtonゲームがVulkanで落ちる問題や、Windowsの古いゲームでオーバーレイが出ない問題も修正されています。",
+   "url": "https://fieldofgamers.com/news/steam-client-update-december-22-workshop-0b-fix/",
+   "date": "2026-12-23T22:03:52.036000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**AIエージェントの記憶を半分以下のトークンで保存する研究**",
+   "summary": "長期記憶の書き込み専用に学習した9BモデルMemoraX W1では、記憶として保存するトークン量を52.1%削減しながら、質問応答スコアの低下は92.49から89.36の3.13ポイントにとどまりました。実現すれば、長く使うエージェントほど記憶の保存・読み出しコストを抑えつつ、過去のやり取りを覚え続けやすくなります。",
+   "url": "https://arxiv.org/abs/2612.37536v1",
+   "date": "2026-12-23T22:03:51.052000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Mini Pupper 4、ESP32-S3からRaspberry Pi 5まで頭脳を選べるロボット犬**",
+   "summary": "オープンソースの4足ロボットキットがKickstarterで目標を大きく上回り、ESP32-S3版は早期価格398ドル、Arduino UNO Q版は458ドルから。ESP32-S3版は約405gで、後から計算ボードを交換して性能を上げられます。出荷予定は2027年3月で、クラウドファンディングのため遅延の可能性はあります。",
+   "url": "https://theroboticsmedia.com/article/mangdang-mini-pupper-4-kickstarter",
+   "date": "2026-12-23T22:03:50.326000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**HandBrake 1.12、GPUで動画圧縮できる範囲が拡大**",
+   "summary": "NVIDIA Blackwellでは10bit H.264のNVENCエンコード、Intel QSVではVP9エンコードに対応し、対応GPUがあればCPUより速く動画を小さくできます。AMD VCNのハードウェアデコードは実験的機能です。内部ライブラリもFFmpeg 9.1やSVT-AV1 4.3.1に更新され、AV1変換の効率改善も期待できます。",
+   "url": "https://fossnoobs.com/posts/handbrake-1-12-released/",
+   "date": "2026-12-23T22:03:49.634000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Talos Linux 1.15、Kubernetesなしで仮想マシンも動かせるように**",
+   "summary": "Talos Hypervisorが正式版になり、KubernetesやKubeVirtなしでも同じホストでVM・コンテナ・Kubernetesを併用できるようになりました。x86とarm64に対応し、MPL 2.0のオープンソースです。ただし現時点ではVMのライブマイグレーションやスナップショット、Windows 11ゲスト向けvTPMは未対応なので、用途は選ぶ必要があります。",
+   "url": "https://www.siderolabs.com/blog/talos-hypervisor-is-generally-available",
+   "date": "2026-12-23T22:03:48.841000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**NVIDIA Triton Inference Server v2.76.0、Python 3.14環境へ移行**",
+   "summary": "ベースイメージがUbuntu 26.04＋Python 3.14になり、新しいPython環境で推論サーバーを運用しやすくなりました。一方でPython gRPCクライアントは破壊的変更があり、protobuf 7.35.1以上・grpcio 1.86.0以上が必要です。アップグレード前に依存関係を更新しないと接続できなくなる可能性があるので注意です。",
+   "url": "https://pulseaugur.com/cluster/422997-nvidia-triton-inference-server-v2-76-0-ships-with-python-3-14-breaking-grpc",
+   "date": "2026-12-23T22:03:48.128000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Perplexity for EngineeringがWindowsでも使えるように**",
+   "summary": "これまでMacアプリとmacOS/Linux CLI中心だったコーディングエージェントがWindowsにも展開され、ローカルPC・リモート機・クラウドでコード作成やテスト、PR準備を任せられるようになりました。Pro（月20ドル）／Max（月200ドル）に含まれ追加料金はありませんが、利用量はプランのComputer枠を消費します。段階的展開の可能性があるため、表示されない場合は少し待つのがよさそうです。",
+   "url": "https://toolscout-e2i.pages.dev/posts/perplexity-for-engineering-windows-coding-agent-local-remote-cloud",
+   "date": "2026-12-23T22:03:47.265000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**GLM-5.4の重みが公開、自前サーバーでも動かせるように**",
+   "summary": "Z.aiが約754BパラメータのGLM-5.4の重みをHugging Faceで公開しました。テキスト・画像・動画・ファイル入力、最大100万トークンの文脈に対応し、APIは入力100万トークンあたり1.40ドル（キャッシュ時0.26ドル）・出力4.40ドル。ただし重みは約780GBで複数GPUサーバー級の機材が必要なため、個人PCでそのまま動くものではなく、ライセンスもMIT等ではなく独自ライセンスです。",
+   "url": "https://flaviocopes.com/glm-5-4/",
+   "date": "2026-12-23T22:03:46.179000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "Moonshot初の高速・低価格モデルで、画像・動画入力にも対応します。大量の文書抽出や分類を安く回しやすくなりますが、APIとオープンウェイトは数週間後で、現在はKimiアプリ等での提供です。キャッシュ入力は$0.006と98%安く、同じ資料を繰り返し読む用途で効きます。",
    "url": "https://nerdleveltech.com/kimi-k3-2-flash-benchmarks-price-charts",
    "date": "2026-12-22T16:04:13.016000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Earendilが12月21日にpublic alpha公開したオープンソースの「agentic OS」で、自分のマシン／常時稼働サーバーに置き、ブラウザからチームや家族とコーディング・カレンダー・自作エージェントアプリを共有できます。基盤Pi Durableは週240万ダウンロードとされ、Viewer〜Adminの権限とプラグイン方式が特徴です。あわせて2,500万ドルのシード調達も発表されました。",
-   "summary": "なぜ話題か: 単体エージェントから「複数人＋複数エージェントが同じ作業空間でソフトを作って回す」形への移行を示す事例として注目されています。",
-   "url": "https://agentplaybox.com/news/pi-roam-open-source-agentic-os-launch/",
-   "date": "2026-12-22T10:16:41.961000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Alibabaのオープンソース coding agent CLIの12月22日リリースで、MySQL対応のmanaged serving、チャット連携アダプタ追加、セッション全文検索が入りました。特にAUTO承認モードでもワークスペース外へのアクセスは手動確認必須になり、無人実行の暴走を止めやすくなっています。",
-   "summary": "なぜ話題か: GitHub stars 31,000超の無料代替（Claude Code/Cursor系）として、機能追加より「承認境界を厳しくした」点が自律コーディング運用の現実解として注目されています。",
-   "url": "https://vibecoding.inc/articles/qwen-code-cli-v0-31-0-adds-mysql-support-and-stricter-approval",
-   "date": "2026-12-22T10:16:41.219000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Grady Labsが12月21日に発表した常時稼働AIで、画面上で「指さした場所」と音声指示を組み合わせて1つの指示として実行します。Chrome（Mac/Windows）向けに初期ユーザーへ提供開始、ウェイトリスト受付中で、画面はライブストリーム処理して保存しない設計とされています。",
-   "summary": "なぜ話題か: モデル性能ではなく「指示の入口」を変える試みで、Claude/ChatGPT/Geminiなどブラウザ上のAIと組み合わせて使える点、プライバシー前提の常時画面理解が議論されています。",
-   "url": "https://startup.versaroc.co.jp/en/articles/grady-solaira-always-on-ai-launch-20261222",
-   "date": "2026-12-22T10:16:40.650000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "NTU Singaporeが、電気信号で光の波長変換（第二高調波発生）を制御でき、電圧を外しても設定を保持できるシリコンフォトニクスチップを発表しました。数十マイクロメートル級の素子で周波数を2倍・波長を半分にでき、NbOBr₂という極薄強誘電体を窒化シリコン回路に組み込んだのが鍵です。",
-   "summary": "なぜ話題か: 光通信やセンシングだけでなく、データセンター／AI向け光配線に「後から電気で書き換えられる非線形光変換」を足せる可能性があり、光コンピューティングや量子情報処理への部品として注目されています。",
-   "url": "https://phys.org/news/2026-12-scientists-electrically-programmable-conversion-chip.html",
-   "date": "2026-12-22T10:16:39.677000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamに無料ゲーム11本が追加（12月22日）**",
-   "summary": "ウィンターセール開催中に、AlderunやBeaked!など11本が無料でライブラリに追加できます。お金をかけずに年末年始に遊ぶ候補を増やせます。",
-   "url": "https://screenrant.com/steam-11-free-games-keep-forever-december-22-2026/",
-   "date": "2026-12-22T10:03:31.923000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**失敗から学ぶエージェント改善手法「RHE」**",
-   "summary": "モデルの重みを更新せず、実行時の失敗を行動ルーブリックに変えてハーネス側を進化させる手法が提案されました。SWE-bench VerifiedとAppWorldで、既存の自己改善手法を上回ったと報告されています。",
-   "url": "https://huggingface.co/papers/2612.33053",
-   "date": "2026-12-22T10:03:31.030000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**CircuitPython 11.0.1リリース**",
-   "summary": "ESP32ボードで並列ディスプレイ使用時に起きていたブートループや画面真っ黒の問題が修正されました。一部RP2350ボードではPicoDVIが標準ディスプレイとして使えるようになっています。",
-   "url": "https://horizonreader.com/a/2067854-circuitpython-11-0-1-released",
-   "date": "2026-12-22T10:03:30.360000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**AV2の実用エンコーダ「SVT-AV2」が試験公開**",
-   "summary": "AV1比で約30%の圧縮効率向上が見込まれるAV2を、実際に試せるオープンソース実装v0.1-rc2が登場。Linux／macOS／Windows、x86-64／Arm64で動きますが、まだ本番向けではありません。",
-   "url": "https://pbxscience.com/svt-av2-arrives-aomedia-opens-a-production-focused-av2-encoder-to-public-testing/",
-   "date": "2026-12-22T10:03:29.870000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linux 7.4リリース、AMDでHDMI 2.1が有効に**",
-   "summary": "AMDGPUでHDMI 2.1 FRL・FreeSync・VRR・ALLMに対応し、対応GPUとモニターなら4K/120Hz出力などが使えます。Switch 2コントローラーやApple M4の初期対応も入りました。",
-   "url": "https://serverhost.com/blog/linux-7-4-released-with-hdmi-2-1-support-for-amd-apple-m4-support-and-more/",
-   "date": "2026-12-22T10:03:29.274000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**uv 0.14、キャッシュの重複排除が既定に**",
-   "summary": "コンテンツアドレス方式のキャッシュが標準有効になり、同じwheelを複数環境で共有してディスク使用量を減らせます。システムの証明書ストアも既定で使えるようになりました。",
-   "url": "https://dockwarelabs.dockfinity.com/discovery/2026-12-18",
-   "date": "2026-12-22T10:03:28.637000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Mac向けAIコーディング環境「AgentPad」がベータ公開**",
-   "summary": "Claude・OpenAI・Geminiを同時接続でき、iPhone／iPadシミュレータやブラウザを内蔵。ベータ中も終了後も基本無料で、並列セッション等のProは買い切り49ドル、macOS 15以降対応です。",
-   "url": "https://icreat.ai/ai-news/story/b8f0d8cb-a492-41e2-afca-bb2b9a334aa7",
-   "date": "2026-12-22T10:03:27.961000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Claude Opus 5.6／Sonnet 5.6が登場、料金据え置き**",
-   "summary": "価格は前世代と同じまま、コーディング・分析・画像理解が強化されました。Sonnet 5.6は無料ユーザーの既定モデルになり、追加料金なしで日常作業の精度が上がります。",
-   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-opus-56-and-claude-sonnet-56/article71844224.ece",
-   "date": "2026-12-22T10:03:27.202000+00:00"
   }
  ]
 }
