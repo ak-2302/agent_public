@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-24T16:03:46.828000+00:00",
+ "generated_at": "2026-12-24T22:16:34.753000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Microsoftの研究者が発表した、AIコーディングエージェントが作業を一時停止して自分自身の制御ソフトウェア（ハーネス）を書き換えられる実験的フレームワークです。プロンプト規則や実行ロジック、障害対応ツールを途中で改良でき、4時間のベンチマークでは最強ベースラインの1.54倍を上回る1.70倍の高速化を記録しました。固定された枠組みで動く従来型と違い、エージェントが自分の働き方自体を最適化する方向性が注目されています（本番向けの安全策はまだ不足と明記されています）。",
+   "summary": "",
+   "url": "https://catamist.com/articles/microsoft-researchers-introduce-boxbox-framework-for-self-modifying-ai-agents",
+   "date": "2026-12-24T22:16:34.753000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Linux PC上の5種類のコーディングエージェントのセッションを、ブラウザの1タブで検索・再開できる無料オープンソースツールです。ブラウザ内ターミナルを使い、Tailscale経由でスマホからプロンプトに応答することもでき、ホスト型同期は使いません。複数のエージェントを並行運用する開発者が増える中、散らばったセッションをローカル完結で一元管理できる点が話題です。",
+   "summary": "",
+   "url": "https://nowfound.app/launch/relais-all-agent-sessions-in-one-browser-tab",
+   "date": "2026-12-24T22:16:34.180000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "香港国際空港のDUTY ZERO by cdfに導入された、VinoBuzzのAIワイン案内サービスです。旅行者の食事の予定や予算に合わせて在庫のあるワイン・シャンパンを提案し、なぜその一本が合うのかまで説明します。年間最大1500万人の国際線旅行者に届く規模で、実店舗の買い物に「味覚を持つ」AIエージェントを24時間置く試みとして注目されています。",
+   "summary": "",
+   "url": "https://www.channelnewsasia.com/media-release/duty-zero-cdf-and-vinobuzz-launch-ai-wine-service-hong-kong-international-airport-6735506",
+   "date": "2026-12-24T22:16:33.408000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "STMicroelectronicsが発表した、AIデータセンター向け光インターコネクト用半導体プラットフォームです。レーザー用のInP、光を制御するシリコンフォトニクス、高速電気信号用のBiCMOS、管理用マイコン向けeNVMの4技術を一つの供給網にまとめ、Almae Technologiesのレーザー技術も取り込みました。AI基盤の拡張で銅配線から光接続への移行が進む中、光エンジンの設計・製造・供給を一括で担える点が話題です。",
+   "summary": "",
+   "url": "https://www.dqindia.com/semiconductors/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-12922028",
+   "date": "2026-12-24T22:16:32.780000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Wall World Strategy、無料タワーディフェンス追加＆Deck Verified化**",
+   "summary": "コロニー運営をせず防衛だけ遊べる専用モードが無料アップデートで入り、Steam Deckでも公式に快適に遊べるVerified表示になりました。英国ストアでは12月24日時点で£17.49→£10.49（40%オフ）です。",
+   "url": "https://respawning.co.uk/gaming-news/wall-world-strategy-free-tower-defense-steam-deck-update/",
+   "date": "2026-12-24T22:03:55.873000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**SGIP、人の次の移動先を14.5%小さい誤差で予測**",
+   "summary": "DGISTの研究で、動きと部屋の配置だけから到達先と姿勢を予測。経路誤差は642mm→549mm、到達点誤差は659mm→576mmに減り、GPU1枚で毎秒約7.5回予測できます。人と並んで働くロボットやVRキャラが、先回りして動きやすくなる成果です。",
+   "url": "https://dongascience.com/en/news/81570",
+   "date": "2026-12-24T22:03:55.250000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**CMRX、最小1KB RAMで動くメモリ保護付きRTOS**",
+   "summary": "MPU搭載Cortex-M0+〜M33向けに、アプリやドライバ同士を自動で隔離。最小構成はRAM 1KB・Flash 8KB、フル構成でも約2KB／13KBで、小さいマイコンでも1箇所の暴走が全体を壊しにくくなります。RP2350のRISC-V対応は初期段階、MITライセンスです。",
+   "url": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/",
+   "date": "2026-12-24T22:03:54.603000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Supergif、GIFを約3割小さくできるRust製エンコーダ**",
+   "summary": "従来どおりのGIF89a形式のまま、開発者ベンチではgifski比25.8%・FFmpeg比30.7%小さい結果に。受け手に特別な再生ソフトは不要で、macOS/Linuxで使えます。変換中は動画全体をメモリに保持するため、まず短い動画向きです。",
+   "url": "https://gigazine.net/gsc_news/en/20261224-supergif",
+   "date": "2026-12-24T22:03:53.825000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**AppFlowy Desktop 0.16.0、長文の見出し一覧と繰り返しテンプレート追加**",
+   "summary": "オープンソースのワークスペースで、長い文書を右側のアウトラインから移動でき、データベース行を毎日／毎週／毎月／毎年自動作成できるようになりました。Windows/macOS/Linux版があり、セルフホスト利用者はCloud v0.23.0以降への更新が先に必要です。",
+   "url": "https://freewares.org/news/appflowy-0-16-document-outline-recurring-database-rows",
+   "date": "2026-12-24T22:03:53.014000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**verified-json 0.1.0、Pythonでも重複キーJSONを入口で拒否**",
+   "summary": "標準のjsonが最後の値を黙って残す重複キーを、アプリに渡る前に弾ける厳格パーサがPyPIに登場。C/Go/Java/TypeScript版もあり、サービス間で解釈がずれる事故を防ぎやすくなります。MITライセンスです。",
+   "url": "https://runtimewire.com/article/verified-json-strict-parser-lean-duplicate-keys",
+   "date": "2026-12-24T22:03:52.398000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.358、Windows Git Bashの削除確認を改善**",
+   "summary": "`cd out && rm -rf *` のように削除先が明示されないコマンドを、auto modeで一律に確認・拒否せず内容を判定するようになりました。安全な掃除作業の中断が減る一方、危険な削除は引き続き止められます。",
+   "url": "https://www.claudehub.fr/en/blog/claude-code-2-1-358-git-bash-windows-rm-classifier/",
+   "date": "2026-12-24T22:03:51.681000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Tencent Hy4.1 flash、1Mトークン文脈の重みを公開**",
+   "summary": "220B総パラメータ／約12BアクティブのマルチモーダルMoEで、APIは入力$0.07・出力$0.281／100万トークンと前版据え置き。長い資料や画像付き作業を安く回しやすくなりますが、ライセンスはApache/MITではなくTencent Hy Licenseです。",
+   "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+   "date": "2026-12-24T22:03:50.849000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "Anthropicの最新モデルが使えるようになりました。価格は前世代と同じ水準で、Opus 5.6は入力$4／出力$20（100万トークンあたり）、Sonnet 5.6は$2／$10、どちらも100万トークンの文脈に対応します。同じ予算で、より長い資料やコードを一度に読ませて作業できるようになります。",
    "url": "https://malpass.co/top-ai-stories-2026-12-23/",
    "date": "2026-12-23T16:03:46.913000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "メールやSlackの仕分け、約束の追跡、カレンダー調整、自分の文体での返信下書きまで行う、事前構築済みの自律型エージェントです。専用の仮想コンピュータ上で常時動き、セットアップは5分未満とされています。チャットで指示を待つ助手ではなく、実アカウントを横断して先回りする「同僚型エージェント」を大手が製品化した例として話題で、現在はPerplexity Max向けに提供されています。",
-   "summary": "",
-   "url": "https://vibecoding.inc/articles/perplexity-launches-executive-assistant-a-pre-built-ai-agent-teammate",
-   "date": "2026-12-23T10:16:18.767000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Google公式のAgent Skills集で、Google Cloudや各種Google製品の作業手順をSKILL.mdとしてAIエージェントに渡せるリポジトリです。npx skills add google/skills の1コマンドでClaude CodeやCodexなどに導入でき、エージェントがGoogle製品の使い方を推測で進める問題を公式手順で減らせる点が話題です。Apache-2.0で公開され、スターは約2.7万まで伸びています。",
-   "summary": "",
-   "url": "https://github.com/google/skills",
-   "date": "2026-12-23T10:16:18.025000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "テキストや画像から歩き回れる3D世界を生成し、家具などをBlenderで個別に動かせる編集可能なシーンとして書き出せるモデルです。8Kパノラマ生成→視点合成→3D Gaussianシーン化という流れで、生成して終わりではなく「後から直せる」点が話題になっています。自社評価では総合3.07/5で競合を上回る一方、形状品質は2.66と課題も正直に示されており、ブラウザゲームのデモ5本まで公開されているのが面白いところです。",
-   "summary": "",
-   "url": "https://news.sulat.com/2026/12/23/tencent-hy-world-3/",
-   "date": "2026-12-23T10:16:17.385000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "透明な細胞など目に見えない位相情報を、もつれた光子対と2枚のメタサーフェスで可視化する微小システムがOpticaに発表されました。従来は機械的に動かす大型光学系が必要だった位相勾配イメージングを、チップ統合できるサイズまで縮小し、温度制御や機械走査なしで使える点が話題です。実験では参照物との類似度約90%を達成しており、量子センシングを実験室の外へ持ち出す一歩として注目されています。",
-   "summary": "",
-   "url": "https://www.scimex.org/newsfeed/tiny-quantum-light-system-reveals-the-invisible",
-   "date": "2026-12-23T10:16:10.116000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Proton Experimental更新：遊べるゲームと不具合修正が追加**",
-   "summary": "12月22日版でStar Mining Co.が新たにプレイ可能になり、Metro ReduxのDLSS時スタッター、Age of Empires II: Definitive EditionのSteam Frameでのフリーズなどが修正されました。SteamのダウンロードにProton Experimentalの更新として届きます。",
-   "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
-   "date": "2026-12-23T10:03:30.089000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文：事前学習なしでLLM生成を2.0〜2.7倍速くする手法**",
-   "summary": "Just-in-Time Speculative Decodingは、生成中に軽量な下書きモデルをその場で学習します。0.6B〜70Bの7モデルで2.0〜2.7倍の高速化が報告され、専用の下書きモデルを用意しなくても既存モデルへ適用できる可能性があります（arXivプレプリント）。",
-   "url": "https://digestai.news/story/researchers-propose-just-in-time-speculative-decoding-for-faster-llm-g",
-   "date": "2026-12-23T10:03:29.459000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**CircuitPython 11.0.1：ESP32の起動ループ修正、RP2350で表示が扱いやすく**",
-   "summary": "並列ディスプレイ搭載ESP32で起きていたブートループと画面真っ暗の問題が修正されました。AdafruitのRP2350ボード3種ではPicoDVI出力が`board.DISPLAY`として使えるようになり、表示まわりのコードを共通化しやすくなります。",
-   "url": "https://pinoutfeed.com/article/circuitpython-11-0-1-picodvi-board-display-esp32-boot-loop-fix-december-2026",
-   "date": "2026-12-23T10:03:28.789000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**オープンソースのAV2エンコーダ「SVT-AV2」RC公開**",
-   "summary": "AOMediaのSVT-AV2 0.1-rc2がLinux／macOS／Windowsで試せるようになりました。AV2はAV1比で約30％高い圧縮効率がうたわれ、同じ画質なら動画の通信量・保存容量を減らせる可能性があります。ただしRC版で、リアルタイム配信やHDRメタデータ等は未対応です。",
-   "url": "https://www.ghacks.net/2026/12/22/svt-av2-open-source-av2-encoder-release-candidate/",
-   "date": "2026-12-23T10:03:27.910000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Linux 7.4公開：AMD RadeonでHDMI 2.1が既定有効に**",
-   "summary": "対応Radeonでは追加設定なしでHDMI 2.1出力、VRR／FreeSync、ALLMが使えるようになり、4K高リフレッシュのTV・モニター接続がしやすくなります。Radeon内蔵GPU向けPerfOptも既定有効で、ローカルAI推論の高速化が期待できます。配布は各ディストリビューション経由です。",
-   "url": "https://www.notebookcheck.net/Linux-7-4-ships-with-default-AMD-HDMI-2-1-and-Steam-Frame-VR.1485154.0.html",
-   "date": "2026-12-23T10:03:27.089000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PyMilvus 3.0.6に認証情報窃取コード、PyPIから削除**",
-   "summary": "12月22日に約30分だけ公開された3.0.6には、import時にクラウド・Git・AIツールの認証情報を狙うコードが含まれていました。現在PyPIの最新安定版は3.0.5です。該当版を入れた環境は、バージョン確認と認証情報のローテーションを検討してください。",
-   "url": "https://www.isec.news/2026/12/23/malicious-pymilvus-release-targets-developer-credentials/",
-   "date": "2026-12-23T10:03:26.339000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Codex CLI 0.180.0：スクリプト実行で思考量を指定可能に**",
-   "summary": "`codex exec`／`codex review`に`--effort`が追加され、CIや自動化でもコマンドごとに推論の深さを切り替えられます。対象のworkspace-writeセッションでは承認レビューが既定で自動化されるため、アップグレード前に設定確認が必要です。",
-   "url": "https://usineagentique.fr/en/articles/codex-cli-0-180-effort-revue-automatique.html",
-   "date": "2026-12-23T10:03:25.431000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Moonshot AI、Kimi K3.2 Flashを発表：APIが大幅に安く**",
-   "summary": "100万トークンの文脈、画像・動画入力に対応し、APIは入力100万トークンあたり$0.30、出力$1.20（キャッシュ入力$0.006）。従来のK3.1 Pro比で入力約85％・出力約88％安く、長文や動画を扱う処理を低コストで回しやすくなります。APIと重み公開は今後数週間予定です。",
-   "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/272973",
-   "date": "2026-12-23T10:03:24.659000+00:00"
   }
  ]
 }
