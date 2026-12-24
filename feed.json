@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-24T10:16:37.438000+00:00",
+ "generated_at": "2026-12-24T16:03:46.828000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール開催中、1月4日まで**",
+   "summary": "Hogwarts Legacy 90%オフ$5.99、Cyberpunk 2077 70%オフ$17.99、Red Dead Redemption 2 75%オフ$14.99など。1月4日10:00 PT（日本時間1月5日3:00）終了なので、欲しいゲームは年末のうちにチェックを。",
+   "url": "https://games.toolnaps.com/k/steam-winter-sale-2026",
+   "date": "2026-12-24T16:03:46.828000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**物体の向き推定AI「DORE」、精度85.5%・28.5ms**",
+   "summary": "POSTECHのDOREは3D形状の対称性を考慮して物体の向きを推定し、従来73.7%→85.5%に精度向上、1個あたり28.5msで処理。物流ロボットが部品の向きを速く正確に掴めるようになり、ピッキングの失敗が減らせます。NeurIPS 2026発表。",
+   "url": "https://dongascience.com/en/news/81567",
+   "date": "2026-12-24T16:03:46.090000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**$5のESP32-S3がSIMなしでLTE端末に？NoModemが話題**",
+   "summary": "モデムチップもSIMもなしに、Wi-Fi無線をソフトウェア定義LTEにして実IP・UDP/TCPソケットを通すNoModemがGitHubの組込トレンド1位に。安いESP32-S3ボードだけでセルラー接続の実験ができるようになる可能性があります。",
+   "url": "https://upstar.dev/t/embedded?n=35",
+   "date": "2026-12-24T16:03:45.454000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Brotli／zstd／gzip実測：用途で最適解がはっきり**",
+   "summary": "実測ではBrotli 11がgzip 6より14〜20%小さい代わりにCPUは66〜123倍、zstd 3はgzip 6の約1/5のCPUで済みました。静的ファイルはBrotli 11、毎回圧縮するAPI応答はzstd 3〜6かBrotli 4〜5にすると、転送量とサーバー負荷を両方下げられます。",
+   "url": "https://loadfocus.com/blog/brotli-vs-gzip/",
+   "date": "2026-12-24T16:03:44.591000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Runway、生成AIをターミナルから使う無料OSS CLI公開**",
+   "summary": "Apache 2.0のRunway CLIで、動画・画像・音声・3D生成をコマンドラインから実行でき、料金付きカタログも読めます。GUIを開かずスクリプトやエージェントに組み込んで生成を自動化しやすくなりました。",
+   "url": "https://vibehacker.com/news/runway-releases-an-open-source-cli-for-generating-video-images-audio-and-3d-from",
+   "date": "2026-12-24T16:03:43.730000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**⚠️ pymilvus 3.0.6に認証情報窃取コード混入**",
+   "summary": "PyPIのpymilvus 3.0.6（月330万DL級）が乗っ取られ、import時にクラウドやGit、AIツールの認証情報を集めるコードが入っていました。幸いバグで送信はされなかったとされますが、使っている人は3.0.5に固定し、該当環境の認証情報ローテーションが推奨されています。",
+   "url": "https://www.cloudoengine.ai/blog/ai-news-2026-12-24/",
+   "date": "2026-12-24T16:03:42.958000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**DevinがiPhone／iPadアプリに**",
+   "summary": "AIコーディングエージェントDevinがApp Storeで使えるようになりました。クラウドで動き続けるので、PCを閉じても作業が止まらず、外出先からスマホで進捗確認や音声指示ができます。無料DL、Proは月$25.99〜。",
+   "url": "https://theaiinsider.tech/2026/12/24/cognition-brings-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "date": "2026-12-24T16:03:42.154000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Tencent Hy4.1 flash公開、100万トークン級が激安に**",
+   "summary": "12月24日公開の画像＋テキスト対応モデルはコンテキスト約105万トークンで、OpenRouter価格は入力$0.035／出力$0.14（100万トークンあたり）。長文や画像を丸ごと渡す処理を、従来のフロンティアモデルよりずっと安く回せるようになりました。",
+   "url": "https://tesseract.dev/reports/ai-models/2026-12/",
+   "date": "2026-12-24T16:03:41.151000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "100万トークンの文脈、画像・動画入力に対応し、APIは入力100万トークンあたり$0.30、出力$1.20（キャッシュ入力$0.006）。従来のK3.1 Pro比で入力約85％・出力約88％安く、長文や動画を扱う処理を低コストで回しやすくなります。APIと重み公開は今後数週間予定です。",
    "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/272973",
    "date": "2026-12-23T10:03:24.659000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamで2本が12月24日まで無料、受け取ればそのまま所有**",
-   "summary": "犬を探す冒険『Farmer Pug Dash』と、60超のステージがある精密プラットフォーマー『Escape Initiative』が対象です。期間内にライブラリへ入れておけば、冬セールで買うかどうか迷わず積めます。",
-   "url": "https://screenrant.com/steam-free-games-december-24-2026/",
-   "date": "2026-12-23T04:04:18.144000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**ARTISAN：未知のAIチップ向けカーネルを1.16〜3.43倍高速化**",
-   "summary": "LLMエージェントが専門家のカーネルとの差から最適化の勘所を実機で学ぶ手法で、未見のTrainium 2カーネル40本すべてを検証付きで高速化しました。新しいアクセラレータでも、手作業のチューニング待ちなしに性能を引き出せる可能性が広がります。",
-   "url": "https://readsearch.ai/paper/arxiv/2612.36066v1",
-   "date": "2026-12-23T04:04:17.303000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**約12ドルのESP32-S31でLinuxが動く時代に**",
-   "summary": "320MHzデュアルコアRISC-VのESP32-S31やESP32-P4でLinux起動が確認され、1GB版でも約45ドルのRaspberry Piより安く小さなLinux機を作れる可能性が出てきました。ただしメモリは桁違いに少なく、Ethernetや画面は追加部品が要るため、Piの完全な置き換えではありません。",
-   "url": "https://www.howtogeek.com/native-linux-esp32-redefine-raspberry-pi-in-2027/",
-   "date": "2026-12-23T04:04:16.626000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Kitten Red：zlib並みの小ささで、展開は約5.1GB/s**",
-   "summary": "Silesiaコーパスで出力は元の31.45%とzlib -9の31.92%より小さく、展開はzlibの約10倍速でした。一度作って何度も読むゲーム素材などでは読み込み待ちを減らせますが、圧縮は0.29MB/sと遅く、現状x86専用です。",
-   "url": "https://news.0xhw.com/en/posts/show-hn-kitten-red-compression-ratios-close-to-zlib-9-lz4-like-decode-f0c7d4c2",
-   "date": "2026-12-23T04:04:15.138000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Windows/Linux両対応の無料ファイルマネージャーfolderfox**",
-   "summary": "Rust製でGPU描画、2ペイン表示にプレビュー、Git連携、ディスク使用量マップ、クラウドまで1つのネイティブアプリにまとめています。MITライセンスで全機能無料なので、OS標準のファイル管理に物足りない人が乗り換えを試しやすくなりました。",
-   "url": "https://licitpro.fr/en/resource/folderfox",
-   "date": "2026-12-23T04:04:14.326000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**OpenAI Python SDK 3.75.0、429の長い待機で処理がぶら下がらなくなる**",
-   "summary": "サーバー指定の再試行待ちが期限を超える場合は先に打ち切るようになり、締切のあるバッチやAPI処理が想定外に長引くのを避けられます。費用データもモデル系統やAPIソースで絞り込めるようになりました。",
-   "url": "https://www.vibeleaderboard.ai/intel/6f3b42fd-d369-49c2-a266-258827e8b6c4",
-   "date": "2026-12-23T04:04:13.636000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**DevinがiPhone/iPadアプリに、PRのマージまでスマホで完結**",
-   "summary": "クラウドで作業が続くため、アプリを閉じてもセッションは止まりません。判断が必要なときはプッシュ通知が来て、変更レビューとマージまでPCを開かずにできます。アプリ内課金はPro月25.99ドル、Max月259.99ドルです。",
-   "url": "https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/",
-   "date": "2026-12-23T04:04:12.875000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**1Mトークン文脈のParticle-1、OpenRouterで無料に**",
-   "summary": "入力100万トークンあたり0.07ドル・出力0.5ドルだった価格が0ドルになりました。約104万トークンの文脈をそのまま使えるので、長い文書やコードを渡す試作を料金を気にせず回せます。",
-   "url": "https://overfeed.news/news/2026-12-23-particle-1",
-   "date": "2026-12-23T04:04:12.187000+00:00"
   }
  ]
 }
