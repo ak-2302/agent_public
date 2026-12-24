@@ -1,6 +1,166 @@
 {
- "generated_at": "2026-12-23T22:16:27.208000+00:00",
+ "generated_at": "2026-12-24T10:16:37.438000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Microsoft Agent Framework 1.29、OpenAI Agents SDK 0.28、Claude Agent SDK、Vercel HarnessAgent v2、Google ADK for Java 2.0が12月中旬に相次いで出揃い、実際にインストールして確認した検証記事です。大手各社が同じ時期にエージェント実行基盤を更新したことで、競争軸が「モデル性能」から「ハーネスと予算・権限管理」へ移りつつある流れが見えます。",
+   "summary": "",
+   "url": "https://assetledgerdaily.cyou/agent-frameworks-december-2026-installed-checked/",
+   "date": "2026-12-24T10:16:37.438000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "リポジトリのアーキテクチャ境界や不変条件、設計判断を型付きファイルに書き、コードと結び付けて機械的に検査できるようにするRust製OSSです。12月10日の公開後1週間で約500スター、npmは週約6,400ダウンロードまで伸び、日本の開発者の投稿が拡散のきっかけになった点も面白いところです。「Markdownのスープ」ではなく機械が検証できる仕様という切り口が、AIコーディング時代に刺さっています。",
+   "summary": "",
+   "url": "https://stringers.io/en/github/gh_0xff-ai__ael.html",
+   "date": "2026-12-24T10:16:36.735000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "12月22日のProduct Hunt AI部門で306票を集めて首位になった無料Chrome拡張で、RedditやTikTok、YouTube、Instagramの実際の口コミを商品ページ上に表示します。ECのレビューが広告やサクラで読みにくくなる中、買う前に生の声を横断して確認できる点が話題になっています。",
+   "summary": "",
+   "url": "https://makeaieverywhere.com/startups/ph/2026-12-22",
+   "date": "2026-12-24T10:16:35.919000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "TSMCとNYCUが単層MoS₂の上に0.42nmの酸化アルミニウム層を加え、電子の流れを保ちながらゲート制御を強めた研究が12月23日に紹介されています。シリコンの微細化が限界に近づく中で、原子1層級の材料を実用トランジスタに近づける一手として注目されています。",
+   "summary": "",
+   "url": "https://aisamosa.com/topics/breakthroughs/",
+   "date": "2026-12-24T10:16:35.207000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamに無料ゲーム8本が追加、最大16人協力の釣りゲームなど**",
+   "summary": "12月24日から、3対3サッカーTPS『Unbelievaboom!』、早期アクセスのアクションRPG『Pickle & Biscuit』、最大16人で遊べる『Fishpals』など8本が無料でダウンロードできます。冬セール中の出費を抑えつつ、年末に試せる新作が増えました。",
+   "url": "https://screenrant.com/steam-8-free-games-december-24-2026/",
+   "date": "2026-12-24T10:03:33.642000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LLMの微調整はbfloat16の方が忘れにくい、最大16.3ポイント差**",
+   "summary": "重みや勾配、オプティマイザ状態をfloat32ではなくbfloat16で保持すると、テストした全ての本格SFT構成で元の技能の忘却が減り、新しい課題の精度を必ずしも落としませんでした。精度を下げることがメモリ節約だけでなく、既存能力を守る手段にもなる可能性を示しています。",
+   "url": "https://sciai.net/en/blog/2026-12-24-ai-tech-briefing/",
+   "date": "2026-12-24T10:03:32.910000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-S31搭載Featherボードが27ドル、Wi-Fi 6とThread／Zigbeeを小型基板に**",
+   "summary": "FeatherS31[D]は320MHzデュアルコアRISC-V、Wi-Fi 6、Bluetooth 5.4、802.15.4を52.3×22.9mmのFeather形式に収め、CircuitPythonをプリインストールしています。既存のFeather用アクセサリを活かして無線センサーやスマートホーム機器を試作しやすくなりますが、CircuitPythonのS31対応はまだアルファです。",
+   "url": "https://www.wevolver.com/article/esp32-s31-feather-board-separate-analog-supply",
+   "date": "2026-12-24T10:03:32.345000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**SVT-AV1 4.3.1は同じ画質でCPU負荷を削減、SVT-AV2も公開テスト開始**",
+   "summary": "今すぐ使えるAV1側は、4.2.0と比べて同じ圧縮効率で必要な処理量が減りました。次世代AV2は同画質でAV1より約30%少ないビットレートが目標で、Windows／Linux／macOS、x86-64／Arm64で試せますが、まだ再生環境はほぼありません。",
+   "url": "https://hardwaregeeks.com/2026/12/23/svt-av2-encoder-public-testing-av1-4-3-1/",
+   "date": "2026-12-24T10:03:31.683000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**AppFlowy Desktop 0.16.0、文書アウトラインと繰り返しテンプレートを追加**",
+   "summary": "エディタ右側に文書の見出し一覧が出るようになり、データベース用テンプレートを毎日・毎週・毎月・毎年で繰り返せるようになりました。Notion代替をローカル中心で使いたい人にとって、長いメモの移動と定例記録の作成が楽になります。",
+   "url": "https://fosshub.cn/en/daily/2026-12-24",
+   "date": "2026-12-24T10:03:31.083000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**OpenAI Agents SDK for Python 0.30.0、実行中のエージェントへ追加指示できるように**",
+   "summary": "RunInputQueueで追加入力や軌道修正を送れるようになり、推論期限後に再開するベータ機能も加わりました。長い作業を止めて最初からやり直さず、途中で方向を直せるようになります。ただし保存済み実行の互換性など挙動変更があるため、更新前に確認が必要です。",
+   "url": "https://aiagentnews.io/stories/openai-agents-sdk-for-python-0-30-0-adds-live-input-and-resumable-reasoning",
+   "date": "2026-12-24T10:03:30.432000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code 0.31.1、Telegram連携とセッションの持ち運びに対応**",
+   "summary": "12月24日公開の最新版で、管理型Telegramアダプタ、セッションのインポート／エクスポート、ACPセッションでのMCPイベント、永続的なGoal Stagesが加わりました。Apache-2.0でOpenAI／Anthropic／Gemini／QwenのAPIを使えるため、モデルを替えながら作業履歴を持ち運びやすくなります。",
+   "url": "https://agentradar.cc/blog/qwen-code-vs-codex",
+   "date": "2026-12-24T10:03:29.814000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Tencent Hy4.1 Flash、100万トークン文脈で入力約0.035ドル／100万トークン**",
+   "summary": "12月24日に公開されたテキスト・画像・動画入力対応モデルで、文脈は約102万トークン、Tencent Cloudでは入力0.50元・出力2.00元／100万トークンです。長い資料や動画をまとめて渡す処理を、かなり安く試せる選択肢が増えました。",
+   "url": "https://ai.gotry.io/news",
+   "date": "2026-12-24T10:03:29.116000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**SteamでDLC 4本が無料配布中、最速は12月25日まで**",
+   "summary": "通常24.20ドルのWorld of Warshipsスターターパック（12月25日10時PTまで）など、本体が必要な追加コンテンツ4本が100%オフで受け取れば所有できます。冬セールは1月4日10時PTまでなので、対象ゲームを持っている人は先にライブラリへ入れておくのがお得です。",
+   "url": "https://happygamer.com/free-games-on-steam-right-now-200090/",
+   "date": "2026-12-24T04:03:48.979000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LLMは長く考えさせるより、内部で繰り返す方が自信の当てが良くなる**",
+   "summary": "6つのベンチマークで、思考の文章を長くするより内部ループを増やす方が、間違った答えへの自信をより下げることが分かりました。余分な文章を出さずに計算を増やせるため、将来「自信がないときだけ人に聞く」AIを安く作れる可能性が広がります。ただし過信自体は残っています。",
+   "url": "https://docs.cubence.ai/en/news/2026-12-24/20261224-looped-reasoning-improves-llm-self-assessment",
+   "date": "2026-12-24T04:03:48.458000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-P4ボードが26.99ドルから、2.4/5GHz両対応Wi-Fi 6に**",
+   "summary": "WaveshareのESP32-P4-WIFI6-DBは無線モジュールをESP32-C5に替えてデュアルバンドWi-Fi 6、Bluetooth 5.0 LE、Zigbee/Thread用802.15.4に対応しました。400MHzデュアルコアRISC-Vで、画面・カメラ・スピーカー付き構成も選べるため、HMIや音声AIの試作を1枚で始めやすくなります。",
+   "url": "https://pctldr.com/news/monitors/waveshare-esp32-p4-wifi6-db-dual-band/",
+   "date": "2026-12-24T04:03:47.722000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**xeno-codec：数値列を最大7.49倍に圧縮し、展開せずに検索も**",
+   "summary": "AVX2を使う数値カラム圧縮ライブラリで、実データでは1.93〜7.49倍の圧縮率と1.35〜6.74GB/sの展開速度を報告しています。MITライセンスでC ABIとPythonバインディング付きなので、センサー値や時系列を小さく速く扱いたい個人開発にも試しやすくなりました。",
+   "url": "https://jqjo.com/2026-12-23/us/technology/en/xenocodec-Delivers-AVX2-Compression/1349714",
+   "date": "2026-12-24T04:03:47.164000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**GNU Coreutils 9.13、wc -mが最大14倍・cut -cが10倍速に**",
+   "summary": "Linuxの定番コマンド群の更新で、文字数カウントはASCIIで14倍、UTF-8で7倍、cut -cはUTF-8で10倍、teeは最大1.6倍速くなりました。普段のシェルスクリプトやログ処理が、書き換えなしにそのまま速くなります。",
+   "url": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
+   "date": "2026-12-24T04:03:46.477000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Datasette Edit、SQLiteをブラウザで直接編集できるように**",
+   "summary": "これまで閲覧・公開が中心だったDatasetteに、データベースの作成・修正・クリーニング用のWeb画面が加わりました。SQLを書かずに小さなデータの手直しができるので、個人の記録や試作データの整備が楽になります。",
+   "url": "https://www.swipebyte.app/news/datasette-edit-enables-modifying-sqlite-database-files-7d7006cd-d5bb-4733-bb0d-0fd42fa4ce32",
+   "date": "2026-12-24T04:03:45.850000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**OpenAI、コードレビュー／CI診断／セキュリティレビューの既製エージェントをAPIに**",
+   "summary": "社内で使っている指示やスキルを取り入れた3種がAgents APIベータに追加されました。いずれも読み取り専用で、マージや修正、再実行はできないため、CIに組み込んでも勝手にコードを変える心配なく指摘だけを受け取れます。",
+   "url": "https://medium.com/@joshwilsonwill/openai-put-its-own-code-reviewers-in-the-api-they-cannot-merge-anything-1bb6c17974ab",
+   "date": "2026-12-24T04:03:45.065000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**SenseNova Decision 4B、約6GBのVRAMで動く判定特化モデルがApache 2.0公開**",
+   "summary": "文章を生成する代わりに、最大255個の選択肢への確率や真偽の確率、画像の座標、動画の時刻をJSONで返します。256Kトークンの文脈を持ち、8ビットGGUFは6GB強のVRAMで済む予定なので、分類や判定だけをローカルで安く回したい用途に組み込みやすくなりました。",
+   "url": "https://www.vibehacker.com/news/sensetime-open-sources-sensenova-decision-4b-a-multimodal-model-that-scores-opti",
+   "date": "2026-12-24T04:03:44.444000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -320,166 +480,6 @@
    "summary": "入力100万トークンあたり0.07ドル・出力0.5ドルだった価格が0ドルになりました。約104万トークンの文脈をそのまま使えるので、長い文書やコードを渡す試作を料金を気にせず回せます。",
    "url": "https://overfeed.news/news/2026-12-23-particle-1",
    "date": "2026-12-23T04:04:12.187000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Metaが、自分のMuseと家族・友人・同僚のMuse同士を接続し、カレンダー照合や夕食・旅行の調整、フォローアップをエージェント同士で進められる機能を公開しました。会話は暗号化され、共有ルールで出してよい情報を接続ごとに決められ、やり取りは本人がリアルタイムで追えます。個人エージェントが単体から「エージェント同士の交渉」へ進む転換点として話題です。",
-   "summary": "",
-   "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
-   "date": "2026-12-22T22:16:54.720000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "ウェブサイトをブラウザで操作（またはエージェントに操作）させ、通信をHARに記録して、サイトが実際に使うエンドポイント向けの型付きAPIクライアントをPython/TypeScript/Goなど10言語で生成するOSSです。Claude CodeやCodex、Cursorからスキルとして呼べる点と、スクレイピングではなく直接APIを叩くコードが得られる点が開発者の間で伸びています（GitHubスター約7,100）。",
-   "summary": "",
-   "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "date": "2026-12-22T22:16:54.143000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "テキストで使える個人AIアシスタントInstinctが、米国のiMessage/RCS上でAmazonの「Alexa for Shopping」経由の商品推薦を出せるようになりました（12月21日開始、アカウント連携不要、購入はAmazon側で完了）。Amazonが外部の個人AIエージェントに公式に店内推薦を開いた初の事例とされ、買い物の入口がアプリから会話へ移る流れとして注目されています。",
-   "summary": "",
-   "url": "https://9to5amazon.com/amazon-instinct-alexa-for-shopping-imessage-how-it-works/",
-   "date": "2026-12-22T22:16:53.547000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "シュトゥットガルト大などのチームが、通信波長（Cバンド）の量子ドット光子を約400mの構内ファイバー経由でCMOS互換シリコンチップ上の制御Zゲートに入れ、86.7%の忠実度で2量子ビットのクラスター状態を作ったと報告しました。既存の通信用ファイバーと量産しやすいシリコンフォトニクスで量子ネットワークを組める可能性を示す点が話題です。",
-   "summary": "",
-   "url": "https://chipdispatch.com/articles/stuttgart-team-entangles-c-band-quantum-dot-photons-on-silicon",
-   "date": "2026-12-22T22:16:52.651000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**通常$30の『Prey』Steamキーが12月23日に無料配布、先着順**",
-   "summary": "Lenovo Legion Gaming Communityで日本時間12月24日午前2時（米中部時間12月23日11時）開始。Lenovo製品は不要ですが、無料のLegionアカウントとメール確認済みTwitchアカウントが必要です。過去回は約30分でキーが尽きたため、開始直後の取得が前提になります。受け取ればライブラリに永久に残ります。",
-   "url": "https://gamerant.com/steam-free-games-promo-prey-lgc-december-23-2026/",
-   "date": "2026-12-22T22:05:54.835000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**ArtRL：課題自体を書き換える強化学習で9Bモデルの成功率が22.2%→40.2%に**",
-   "summary": "学習中のモデルの得手不得手に合わせて課題の難しさを自動調整する手法で、種課題はわずか1,235件。固定課題のRL（31.0%）や15K課題で学習した比較手法（26.5%）を上回りました。少ない課題データでも小型エージェントを強くできる可能性を示します。",
-   "url": "https://bsky.app/profile/paper.bsky.social/post/3n57qw6e43g2z",
-   "date": "2026-12-22T22:05:53.800000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**セルラー通信を後付けしやすいTelit CMB100モデムがMouserで入手可能に**",
-   "summary": "5G NR RedCap／LTE Cat 4／Cat 1 bis／Cat M1の各版があり、認証や開発の手間を減らしてIoT機器へ携帯回線を足せます。開発キットはSTM32搭載で、約2,000種のmikroBUS Clickボードからセンサーや表示器を足して試作できます。",
-   "url": "https://www.mwrf.com/directory/communication/wireless/press-release/55426772/telit-cinterions-cmb100-embedded-modems-now-available-at-mouser-reduce-development-complexity-and-time-to-market",
-   "date": "2026-12-22T22:05:53.121000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**写真はAVIFでJPEGより37.8%小さく、低速回線では表示が2.40秒→1.63秒に**",
-   "summary": "2026年12月22日公開の比較研究では、同じ知覚品質でAVIFが写真37.8%・文字画像77.1%削減、JPEG XLが28.0%・58.4%削減でした。1920×1080写真を1Mbit/sで読む試算ではAVIFで約0.77秒速くなります。ただしAVIFのエンコードはJPEGの約105倍遅いので、事前変換できるWeb配信用向きです。",
-   "url": "https://journal.utripoli.edu.ly/index.php/Alqalam/article/view/2242",
-   "date": "2026-12-22T22:05:52.652000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**M1〜M6 MacでLinuxを直接起動できるAurora Siliconベータ公開**",
-   "summary": "仮想マシンではなくmacOSと並べてインストールし、電源ボタン長押しで起動OSを選べます。Fedora・Debian・Ubuntu系など6種類から選べ、M6やA18 Pro搭載MacBook Neoにも対応。ただしベータ版で機種ごとに使える機能が違うため、macOS 27.2以降＋事前バックアップが前提です。",
-   "url": "https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/",
-   "date": "2026-12-22T22:05:51.988000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Streamlit 1.69、ダッシュボード用の `st.card` が追加**",
-   "summary": "見出し・アイコン・説明・右上の小さな操作部品までまとめたカードを、CSSを書かずに置けるようになりました。日付ピッカーでは選べる日／選べない日を指定でき、予約画面などで休業日を最初から選べなくできます。",
-   "url": "https://docs.streamlit.io/develop/quick-reference/release-notes",
-   "date": "2026-12-22T22:05:51.298000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Copilot CLI、一回だけ許可した操作が黙って再利用される穴を塞ぐ**",
-   "summary": "v1.0.130-2で、一回限りのツール承認は繰り返すたびに再確認されるようになりました。あわせてコマンド審査の上限が48,000文字まで広がり、長いコマンドが一律に拒否されて作業が止まる場面が減ります。Claude Opus/Sonnet 5.6もCLIから選べます。",
-   "url": "https://vibecoding.inc/articles/github-copilot-cli-tightens-permission-approvals-and-raises-command-review-limit",
-   "date": "2026-12-22T22:05:50.537000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**1Bの視覚言語モデルがNPUボードで197 tok/s、画像の初回応答は約0.4秒**",
-   "summary": "MiniCPM-V 4.7 1BのAXERA AX8860向けGGUF版が公開され、4bit版は約641MiB。カメラ映像をサーバーへ送らず手元の小型ボードで説明させるような用途でも、画像＋テキストで約159 tok/s出るため、実用的な応答速度でローカル推論できます。Apache-2.0です。",
-   "url": "https://ginigen-ai-edge-ai-news.static.hf.space/a/minicpm-v-4-7-1b-on-axera-ax8860-npu-197-tok-s-decode-and-0-4-s-image-prefill-2026-12-22.html",
-   "date": "2026-12-22T22:05:49.829000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamOS 3.10.3 Beta：AMD HDMI 2.1のVRR/FRL/ALLMとNVIDIAメッシュシェーダー対応**",
-   "summary": "Steam Deck等で外部モニターの高リフレッシュ・可変リフレッシュが使いやすくなり、Linux 7.3やPlasma 6.8.2も入りました。Betaのため日常使いは同日公開の安定版3.9.10が無難で、試す場合は更新チャンネルの切り替えが必要です。",
-   "url": "https://innovative-production.jp/en/news/steamos-3-10-3-beta-linux-7-3-hdmi-2-1-vrr-mesh-shaders",
-   "date": "2026-12-22T16:04:52.085000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**拡散モデルの生成ステップ数を減らせる理論的上限を証明**",
-   "summary": "画像生成AIが毎ステップ全体を調べなくてもよいことを示し、必要なクエリ数を次元に対してほぼ平方根オーダーまで下げられる結果です。すぐ速くなる実装ではなく正確なスコア推定が前提ですが、将来の生成高速化・低コスト化の設計指針になります。",
-   "url": "https://thegistofit.app/paper/2612.31494v1",
-   "date": "2026-12-22T16:04:51.640000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**mikroSDK 2.21.1：Ethernet APIを統一、Renesas RAでもUSBが使えるように**",
-   "summary": "内蔵Ethernetでも外付けコントローラでも同じnet_api.hで書けるようになり、ボードを変えてもネットワークコードを書き直す手間が減ります。必要RAMは32KB以上（内蔵ドライバは48KB）で、IPv6やTLSが必要な場合は2027年3月末まで旧スタックも選べます。",
-   "url": "https://www.mikroe.com/blog/mikrosdk-update-v2211",
-   "date": "2026-12-22T16:04:50.727000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**小さなテキスト行はZstd辞書で2.87倍→5.49倍に圧縮、展開も約2倍速**",
-   "summary": "平均1.9KBの文書2万件（37.9MB）の計測で、16KBの学習辞書を使うと1件あたり662→346バイト、展開速度は314→649MB/sになりました。短いレコードを個別に圧縮する保存形式では、辞書を足すだけで容量と読み出し速度の両方が改善する可能性があります。",
-   "url": "https://hellotrei.vercel.app/blog/data-compute/zstd-dictionary-compression-for-text-parquet-corpora",
-   "date": "2026-12-22T16:04:50.024000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Mesa 26.3.3：Linux GPUドライバの過去最大級の安定版修正**",
-   "summary": "AMD RADVではAnti-Lagで60→20fpsに落ちる不具合やBlenderの線描画、Intel ANVではCounter-Strike 2のGPUハングなどが直りました。新機能なしの修正版なので、Linuxでゲームや3Dを使う人はディストリ経由の更新で安定性が上がります。次回26.3.4は12月30日予定です。",
-   "url": "https://linuxiac.com/mesa-26-3-3-released-with-amd-anti-lag-intel-vulkan-gaming-fixes/",
-   "date": "2026-12-22T16:04:49.465000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**pymilvus 3.0.6に認証情報窃取コード混入、PyPIから削除済み**",
-   "summary": "12月22日に公開された3.0.6はimport時に環境変数などを集めるコードを含んでいましたが、バグで送信はされなかったと報告されています。入れてしまった環境は3.0.5へ固定し、イメージやvenvを作り直すのが安全です。RAG系でAPIキーを同居させている環境ほど要確認です。",
-   "url": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
-   "date": "2026-12-22T16:04:48.156000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code 0.31.0：作業フォルダ外を読むときはAUTOでも手動確認に**",
-   "summary": "AIコーディングCLIが、ワークスペース外のパスへのアクセスを自動承認しなくなり、意図しないファイル読み取りを止めやすくなりました。あわせてセッション全文検索が入り、過去の作業を探しやすくなっています。管理サーバーはMySQL 8+にも対応し、チーム運用の選択肢が広がりました。",
-   "url": "https://vibecoding.inc/articles/qwen-code-cli-v0-31-0-adds-mysql-support-and-stricter-approval",
-   "date": "2026-12-22T16:04:47.592000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Kimi K3.2 Flash登場：1Mトークン文脈のままAPI価格は入力$0.30／出力$1.20（100万トークンあたり）**",
-   "summary": "Moonshot初の高速・低価格モデルで、画像・動画入力にも対応します。大量の文書抽出や分類を安く回しやすくなりますが、APIとオープンウェイトは数週間後で、現在はKimiアプリ等での提供です。キャッシュ入力は$0.006と98%安く、同じ資料を繰り返し読む用途で効きます。",
-   "url": "https://nerdleveltech.com/kimi-k3-2-flash-benchmarks-price-charts",
-   "date": "2026-12-22T16:04:13.016000+00:00"
   }
  ]
 }
