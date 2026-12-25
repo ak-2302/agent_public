@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-25T10:16:21.224000+00:00",
+ "generated_at": "2026-12-25T16:04:20.112000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで追加コンテンツ4本が無料配布中、最短は本日12月26日03:00 JSTまで**",
+   "summary": "World of Warships Starter Pack: Ishizuchi（通常24.20ドル）は本日03:00 JSTまでで、本体が無料のため0円で始められます。Avatar LegendsのTagah Character Pack（6.99ドル）は12月29日02:00 JSTまで、列車シム系2本は2027年1月4日までです。冬セールも1月4日まで続くため、受け取り忘れに注意です。",
+   "url": "https://medium.com/@soobinfan.gamelab/a-beloved-rpg-arrived-on-christmas-morning-gone-at-01-00-tomorrow-epics-daily-freebie-and-a-9a763139cfec",
+   "date": "2026-12-25T16:04:20.112000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**8Bモデルが障害対応の計画役に、合格水準の割合が37%から60%へ**",
+   "summary": "12月25日のarXiv論文では、約10万件の社内文書で追加学習した8Bモデルを本番の障害対応パイプラインの計画役に置き、160件の対応比較で品質が10点満点中5.72から6.53に上がりました。大きなフロンティアモデルに頼らず、小さく安いモデルでも計画判断を任せられる範囲が広がる可能性を示しています（査読前）。",
+   "url": "https://aifeed.cc/article/20261225/small-language-models-as-autonomous-operational-agents",
+   "date": "2026-12-25T16:04:19.245000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**BeagleY-AIのAIコアがオープンソースドライバで使えるように、4 TOPS**",
+   "summary": "TI AM67AのC7x DSP 2基（各2 TOPS）向けにMesa／カーネル／ファームウェアのドライバ群が公開され、TIの専用コンパイラなしで物体検出モデルが1推論15.8msで動いたと報告されています。今まで使えなかった内蔵AI性能を自前ビルドで試せるようになりますが、まだ上流未マージで、対応は8bit量子化の一部演算のみです。",
+   "url": "https://soldr.ai/blog/day-in-tech-2026-12-25-beagley-ai-open-npu-driver-cmrx-rtos-raspberry-pi-first-hour",
+   "date": "2026-12-25T16:04:18.146000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**nanocodec 0.16.0、AV1のveryfastが同速度で約7%小さいファイルに**",
+   "summary": "12月25日公開版ではAV1プリセットが再編され、veryfastは同等画質で約7%少ないビット数（CPU時間は1〜2%増）、fastは3.5〜4.5%削減、ultrafastはveryfastの1.25倍速で16〜18%増という選択肢が加わりました。注意点として `--preset slower` の意味が変わり、従来相当は `veryslow` になりました。x86_64／aarch64 Linux向けバイナリがあります。",
+   "url": "https://github.com/cribbinsb/nanocodec/releases/tag/v0.16.0",
+   "date": "2026-12-25T16:04:17.053000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**XanModがLinux 7.3.11と6.18.71カーネルを12月25日に公開**",
+   "summary": "性能チューニング済みカーネルの最新版とLTS版が同時に出て、LTSは上流6.18.71タグ付けから2日での提供です。Debian／Ubuntu系では公式APTリポジトリや.debで入れられ、6.18系は2028年12月頃までサポート見込みのため、長く使うPCでも最新安定版へ追随しやすくなります。",
+   "url": "https://www.linuxcompatible.org/story/xanmod-ships-linux-7311-and-61871-kernels-on-christmas-day/",
+   "date": "2026-12-25T16:04:16.204000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**agentlint v0.1.3、Python CLIからSARIF出力してGitHub code scanningへ**",
+   "summary": "12月25日公開のv0.1.3で、`uvx --from oskerine-agentlint==0.1.3 agentlint` に `--format sarif` を付けるとSARIF 2.1.0形式で結果を出せるようになりました。曖昧なファイル名や非ASCIIパスも検出対象になり、エージェント向け設定の不備をCIのセキュリティ画面でまとめて確認しやすくなります。",
+   "url": "https://newruntime.com/posts/agentlint-v0-1-3-adds-sarif-output-and-94702e/",
+   "date": "2026-12-25T16:04:15.360000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Google Antigravity、年末の利用枠リセットで週間枠が回復**",
+   "summary": "12月24日14:51 PTに、AntigravityのGemini利用枠がリセットされました。週間リフレッシュ時刻そのものは変わらないため、無料プラン（週次更新）やPro（5時間ごと更新、上限は週次）でも、年末に枠を使い切っていた人は追加料金なしで作業を再開できます。",
+   "url": "https://whichaicoder.com/antigravity-pricing/",
+   "date": "2026-12-25T16:04:14.686000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**26.4B推論モデルNeutrino-2が4.80GBに、16GB MacBook Airで102.1 tok/s**",
+   "summary": "52.14GBの16bit重みを10.87分の1に圧縮し、9ベンチマークで公式19.53GB版の精度を98.8%維持したと発表されました。ファンレスの16GB M5 MacBook Airで131,072トークン文脈が6.3GB RAMに収まるため、クラウドAPIなしでも長い資料やコードをローカルで扱いやすくなります。Apple silicon（macOS 26以降）か8GB以上のNVIDIA GPUが必要です。",
+   "url": "https://www.fermionresearch.com/models/neutrino-2/",
+   "date": "2026-12-25T16:04:13.729000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "12月24日に公開されたテキスト・画像・動画入力対応モデルで、文脈は約102万トークン、Tencent Cloudでは入力0.50元・出力2.00元／100万トークンです。長い資料や動画をまとめて渡す処理を、かなり安く試せる選択肢が増えました。",
    "url": "https://ai.gotry.io/news",
    "date": "2026-12-24T10:03:29.116000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**SteamでDLC 4本が無料配布中、最速は12月25日まで**",
-   "summary": "通常24.20ドルのWorld of Warshipsスターターパック（12月25日10時PTまで）など、本体が必要な追加コンテンツ4本が100%オフで受け取れば所有できます。冬セールは1月4日10時PTまでなので、対象ゲームを持っている人は先にライブラリへ入れておくのがお得です。",
-   "url": "https://happygamer.com/free-games-on-steam-right-now-200090/",
-   "date": "2026-12-24T04:03:48.979000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**LLMは長く考えさせるより、内部で繰り返す方が自信の当てが良くなる**",
-   "summary": "6つのベンチマークで、思考の文章を長くするより内部ループを増やす方が、間違った答えへの自信をより下げることが分かりました。余分な文章を出さずに計算を増やせるため、将来「自信がないときだけ人に聞く」AIを安く作れる可能性が広がります。ただし過信自体は残っています。",
-   "url": "https://docs.cubence.ai/en/news/2026-12-24/20261224-looped-reasoning-improves-llm-self-assessment",
-   "date": "2026-12-24T04:03:48.458000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-P4ボードが26.99ドルから、2.4/5GHz両対応Wi-Fi 6に**",
-   "summary": "WaveshareのESP32-P4-WIFI6-DBは無線モジュールをESP32-C5に替えてデュアルバンドWi-Fi 6、Bluetooth 5.0 LE、Zigbee/Thread用802.15.4に対応しました。400MHzデュアルコアRISC-Vで、画面・カメラ・スピーカー付き構成も選べるため、HMIや音声AIの試作を1枚で始めやすくなります。",
-   "url": "https://pctldr.com/news/monitors/waveshare-esp32-p4-wifi6-db-dual-band/",
-   "date": "2026-12-24T04:03:47.722000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**xeno-codec：数値列を最大7.49倍に圧縮し、展開せずに検索も**",
-   "summary": "AVX2を使う数値カラム圧縮ライブラリで、実データでは1.93〜7.49倍の圧縮率と1.35〜6.74GB/sの展開速度を報告しています。MITライセンスでC ABIとPythonバインディング付きなので、センサー値や時系列を小さく速く扱いたい個人開発にも試しやすくなりました。",
-   "url": "https://jqjo.com/2026-12-23/us/technology/en/xenocodec-Delivers-AVX2-Compression/1349714",
-   "date": "2026-12-24T04:03:47.164000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**GNU Coreutils 9.13、wc -mが最大14倍・cut -cが10倍速に**",
-   "summary": "Linuxの定番コマンド群の更新で、文字数カウントはASCIIで14倍、UTF-8で7倍、cut -cはUTF-8で10倍、teeは最大1.6倍速くなりました。普段のシェルスクリプトやログ処理が、書き換えなしにそのまま速くなります。",
-   "url": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
-   "date": "2026-12-24T04:03:46.477000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Datasette Edit、SQLiteをブラウザで直接編集できるように**",
-   "summary": "これまで閲覧・公開が中心だったDatasetteに、データベースの作成・修正・クリーニング用のWeb画面が加わりました。SQLを書かずに小さなデータの手直しができるので、個人の記録や試作データの整備が楽になります。",
-   "url": "https://www.swipebyte.app/news/datasette-edit-enables-modifying-sqlite-database-files-7d7006cd-d5bb-4733-bb0d-0fd42fa4ce32",
-   "date": "2026-12-24T04:03:45.850000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**OpenAI、コードレビュー／CI診断／セキュリティレビューの既製エージェントをAPIに**",
-   "summary": "社内で使っている指示やスキルを取り入れた3種がAgents APIベータに追加されました。いずれも読み取り専用で、マージや修正、再実行はできないため、CIに組み込んでも勝手にコードを変える心配なく指摘だけを受け取れます。",
-   "url": "https://medium.com/@joshwilsonwill/openai-put-its-own-code-reviewers-in-the-api-they-cannot-merge-anything-1bb6c17974ab",
-   "date": "2026-12-24T04:03:45.065000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**SenseNova Decision 4B、約6GBのVRAMで動く判定特化モデルがApache 2.0公開**",
-   "summary": "文章を生成する代わりに、最大255個の選択肢への確率や真偽の確率、画像の座標、動画の時刻をJSONで返します。256Kトークンの文脈を持ち、8ビットGGUFは6GB強のVRAMで済む予定なので、分類や判定だけをローカルで安く回したい用途に組み込みやすくなりました。",
-   "url": "https://www.vibehacker.com/news/sensetime-open-sources-sensenova-decision-4b-a-multimodal-model-that-scores-opti",
-   "date": "2026-12-24T04:03:44.444000+00:00"
   }
  ]
 }
