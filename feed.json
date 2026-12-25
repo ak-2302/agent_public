@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-24T22:16:34.753000+00:00",
+ "generated_at": "2026-12-25T04:04:50.230000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『007 First Light』、Steam Deck VerifiedからUnsupportedへ降格**",
+   "summary": "グラフィックス性能を理由に、ValveのSteam Deck互換性評価がVerifiedからUnsupportedへ下がりました。ウィンターセールで半額の34.99ドル（1月4日まで）ですが、Deckで遊ぶつもりなら購入前に無料のFree Starter Packで動作確認するのが安全です。Steam Machine向けのVerified評価は別に残っています。",
+   "url": "https://lifeofbond.com/007-first-light-steam-deck-unsupported/",
+   "date": "2026-12-25T04:04:50.230000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**臨床AIエージェント、間違った「同僚の意見」に引っ張られる**",
+   "summary": "複数エージェントで症例を検討させる実験では、誤った回答を2人のピアや偽のシステム警告が支持すると結論が大きく変わり、医学試験で正答率が38ポイント動いたと報告されています。マルチエージェント構成では、合意の取り方自体を検証しないと精度が崩れる可能性があります（コード公開あり）。",
+   "url": "https://zhidaily.com/en/issues/2026-12-25/924b70e4ce7b/",
+   "date": "2026-12-25T04:04:49.542000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-S31搭載FeatherS31[D]が27ドルで出荷開始**",
+   "summary": "320MHzデュアルコアRISC-V、16MBフラッシュ＋16MB PSRAM（従来FeatherS3[D]のPSRAMの2倍）、Wi-Fi 6、Bluetooth 5.4、Thread／Zigbee対応の802.15.4を搭載。ESP32-S3世代から、無線とメモリに余裕のある試作へ移りやすくなります。10個セットは1個25.50ドルです。",
+   "url": "https://circuitdigest.com/news/unexpected-maker-feathers31d-launches-at-27-what-esp32-s31-adds-over-esp32-s3",
+   "date": "2026-12-25T04:04:48.861000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**圧縮率ランキングの読み方：Cubrimが実測値を更新**",
+   "summary": "Cubrim 0.3.2は公開コーパスで、Canterburyではbrotliより26.4%小さい361,193B、Silesiaではxzより18.3%小さいアーカイブを作ったと報告。ただし研究系のpaq8pxにはサイズで及ばず、復元時間とのトレードオフも明記されています。保存容量を優先するか速度を優先するかで選び分けられます。",
+   "url": "https://cubrim.com/en/blog/articles/how-to-read-a-compression-ranking",
+   "date": "2026-12-25T04:04:48.104000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Kali Linux 2026.4、GNOME 51と新ツール5種を搭載**",
+   "summary": "四半期版2026.4が公開され、GNOME 51、Linux 7.2.15、148件のパッケージ更新が入りました。TLS等を解析するcryptolyzerやGPU描画エディタzeditorなど5ツールが追加され、NetHunterでは一部スマホの内蔵無線でUSBアダプタなしの無線注入も進んでいます。",
+   "url": "https://www.linuxcompatible.org/story/kali-linux-20264-ships-with-gnome-51-and-5-new-pentest-tools/",
+   "date": "2026-12-25T04:04:47.456000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PyMilvus 3.0.7、乗っ取られた3.0.6の安全な置き換え版**",
+   "summary": "Milvusの公式Pythonクライアントに、悪意ある3.0.6を置き換えるセキュリティ版3.0.7が出ました（Python 3.9以上、Milvus 3.0向け）。3.0.6を入れた環境はそのまま使わず、3.0.7へ更新してロックファイルやキャッシュも確認してください。",
+   "url": "https://vinish.dev/pymilvus-3-0-7-security-release-compromised-pypi-package",
+   "date": "2026-12-25T04:04:46.718000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Mistral Vibe、モデルそのままでコーディング性能が向上**",
+   "summary": "Mistral AIがVibeのコーディングエージェント側（ハーネス）を更新しました。モデルの重みは変えずに、Artificial Analysis Coding Agent IndexでNanoが31→42、Flashが43→47へ上昇。利用者はモデルを乗り換えなくても、より難しい作業を任せやすくなります。",
+   "url": "https://xnews.0xenzyme.dev/en/Daily/2026-12-25-x-ai-daily/",
+   "date": "2026-12-25T04:04:46.111000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Kling 4.5 Preview、1回で最大45秒の動画生成に対応**",
+   "summary": "台詞・音楽・効果音入りのステレオ音声までまとめて生成でき、Kling AI加入者と外部APIから利用できます。料金は1分あたり14.76ドルで、Artificial Analysisのテキスト→動画／画像→動画ランキングではどちらも1位とされています。",
+   "url": "https://12pb.com/en/news/ai-daily-2026-12-25",
+   "date": "2026-12-25T04:04:45.559000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "Z.aiが約754BパラメータのGLM-5.4の重みをHugging Faceで公開しました。テキスト・画像・動画・ファイル入力、最大100万トークンの文脈に対応し、APIは入力100万トークンあたり1.40ドル（キャッシュ時0.26ドル）・出力4.40ドル。ただし重みは約780GBで複数GPUサーバー級の機材が必要なため、個人PCでそのまま動くものではなく、ライセンスもMIT等ではなく独自ライセンスです。",
    "url": "https://flaviocopes.com/glm-5-4/",
    "date": "2026-12-23T22:03:46.179000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Proton Experimental更新、Metro ReduxのDLSSカクつきなどを修正**",
-   "summary": "12月22日のProton Experimentalで、Metro ReduxのDLSS使用時のスタッター、Steam FrameでのAge of Empires IIフリーズ、Quake Liveの文字表示が修正されました。Star Mining Co.も新たにプレイ可能に。Experimentalを選んでいるSteam Deck／Linuxユーザーは自動更新で試せます。",
-   "url": "https://steamdeckhq.com/news/proton-experimental-update-fixes-metro-redux/",
-   "date": "2026-12-23T16:03:53.593000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**事前学習なしでLLM生成を2.0〜2.7倍速くする手法**",
-   "summary": "生成しながら小さな下書きモデルをその場で学習する「Just-in-Time Speculative Decoding」が提案されました。0.6B〜70Bの7モデルで2.0〜2.7倍の高速化を報告し、対象モデルごとに下書きモデルを事前学習する必要がありません。既存モデルをそのまま速く使える可能性があります。",
-   "url": "https://aitechnews.digital/story/just-in-time-speculative-decoding-d29cec8b4c66/",
-   "date": "2026-12-23T16:03:52.765000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**RP2350搭載カートリッジで実機スーパーファミコンが全画面3D 60fps**",
-   "summary": "Raspberry Pi RP2350を載せた拡張カートリッジが、実機で全画面3Dゲームを60fpsで動かすデモを公開しました。従来は難しかった滑らかな3D表現を、元の本体とコントローラのまま遊べるようになります。価格は未発表で、Kickstarterが来年初めに予定されています。",
-   "url": "https://circuitdigest.com/news/rp2350-enhancement-cartridge-runs-full-screen-3d-games-on-a-super-nintendo-at-60-fps",
-   "date": "2026-12-23T16:03:51.859000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**AV2エンコーダSVT-AV2 0.1-rc2公開、AV1より約30%高効率**",
-   "summary": "AOMediaのオープンソースAV2エンコーダがLinux／macOS／Windowsで試せるようになりました。AV2はAV1より約30%圧縮効率が高いとされ、同じ画質なら動画ファイルや配信帯域を減らせる可能性があります。現時点はVOD向けで、リアルタイム配信には未対応です。",
-   "url": "https://ofbyandfor.org/av2-video-encoder.html",
-   "date": "2026-12-23T16:03:50.801000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**MicrosoftのLiteBox 0.2、LinuxアプリをWindowsで隔離実行しやすく**",
-   "summary": "Rust製のオープンソース「ライブラリOS」LiteBoxが0.2になりました。Linuxプログラムを未改変のままWindows 10／11でサンドボックス実行する仕組みで、シンボリックリンク対応やファイルシステムの互換性、ネットワーク追跡が改善。信頼できないLinuxツールをWindows側で安全に試す選択肢が広がります。",
-   "url": "https://newshot.cc/article/20261223/microsoft-releases-open-source-library-os-litebox-0-2-run-linux-apps-on-win10",
-   "date": "2026-12-23T16:03:49.491000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**pymilvus利用者は3.0.7へ更新を、不正版3.0.6の代替が公開**",
-   "summary": "PyPIで配布されたpymilvus 3.0.6に認証情報窃取コードが混入していた問題で、クリーンな3.0.7が12月23日に公開されました。3.0.6を使った環境は、依存関係やCIキャッシュ、コンテナイメージまで確認して3.0.7へ置き換える必要があります。",
-   "url": "https://corgea.com/research/pymilvus-3-0-6-pypi-compromise-credential-stealer-december-2026",
-   "date": "2026-12-23T16:03:48.739000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Codex CLI 0.180.0、推論の強さをコマンドで指定可能に**",
-   "summary": "`codex exec`や`codex review`で`--effort`を指定できるようになり、レビューだけ強く考える、といった使い分けがしやすくなりました。長時間のMCPタスクの進捗もライブ表示され、workspace-writeでは自動承認レビューが既定になります。CIや自動化で待ち時間と承認の手間を調整しやすくなります。",
-   "url": "https://innovative-production.jp/en/news/openai-codex-cli-0-180-0-release-166-prs-auto-review-mcp-vs-claude-code-gemini-cli",
-   "date": "2026-12-23T16:03:47.809000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Claude Opus 5.6／Sonnet 5.6が登場、料金据え置きで性能アップ**",
-   "summary": "Anthropicの最新モデルが使えるようになりました。価格は前世代と同じ水準で、Opus 5.6は入力$4／出力$20（100万トークンあたり）、Sonnet 5.6は$2／$10、どちらも100万トークンの文脈に対応します。同じ予算で、より長い資料やコードを一度に読ませて作業できるようになります。",
-   "url": "https://malpass.co/top-ai-stories-2026-12-23/",
-   "date": "2026-12-23T16:03:46.913000+00:00"
   }
  ]
 }
