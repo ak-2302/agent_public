@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-25T04:04:50.230000+00:00",
+ "generated_at": "2026-12-25T10:16:21.224000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "この週は28のエージェントフレームワークが安定版をリリースし、合計3,000超のGitHubスターを集めました。n8n、OpenClaw、LiveKit Agents、LangGraphなどが並び、GoogleのGeminiエージェントの世界展開や、MCPサーバーの追加も相次いでいます。単発の新製品ではなく、実行基盤・連携・ガバナンスが一斉に成熟しつつある局面として注目されています。",
+   "summary": "",
+   "url": "https://bestaiagents.org/news/week/2026-51/",
+   "date": "2026-12-25T10:16:21.224000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "コーディングエージェントをローンチフィルムの監督に変えるTypeScript製OSSで、今週のGitHub Trending週間1位（9,476スター）です。製品ブリーフとシナリオを渡すと、エージェントが台本・モーショングラフィックス・音楽に同期した編集までをコードから生成します。動画制作を「GUI操作」ではなくエージェントが書くコードとして扱う発想が、開発者ツールの新しい形として話題になっています。",
+   "summary": "",
+   "url": "https://blog.jstarit.kr/2026/12/2026-12-25-weekly-github-trending-top.html",
+   "date": "2026-12-25T10:16:20.670000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "中国のSOIN Technologyが12月25日に正式リリースした、企業向けAIコラボレーション／管理プラットフォームです。デスクトップクライアントと企業コンソールで、複数モデルとの対話、プロジェクトワークスペース、業務システム連携、組織権限やモデル・計算資源の認可を一元化し、個人向け版も同時提供されます。AI導入で課題になる「誰がどのモデルをどこまで使えるか」のガバナンスまで含めて製品化した点が注目されています。",
+   "summary": "",
+   "url": "https://www.sointech.com.cn/en/news/soinmate-official-launch-2026",
+   "date": "2026-12-25T10:16:19.993000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "QuTechが、1枚のダイヤモンドチップの両側に置いた2つのスズ空孔（SnV）量子ビットを、独立したネットワークノードとしてエンタングルさせることに成功しました（Science、12月24日）。数千本の導波路を歩留まり99%で作製し、広帯域導波路で個別チューニングを避けられるのがポイントです。量子コンピュータ同士を光でつなぐ量子ネットワークを、チップ上に大量のリンクとして並べる道筋が見えたため話題になっています。",
+   "summary": "",
+   "url": "https://tsnmedia.org/qutech-diamond-qubit-network-link/",
+   "date": "2026-12-25T10:16:12.208000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで無料で遊べる8本を12月25日に紹介、ドリフトから農業アイドルまで**",
+   "summary": "『Drift.Wav II』『Planet Jellham』『GOGO!! CIRNO.』『TaskBaron』など8本が無料でダウンロードして遊べます。セールで安くなるのではなく0円で始められるので、年末に新しいジャンルを試す入口になります。なお『TaskBaron』はアートワークの多くに生成AIが使われている点も記事で注意されています。",
+   "url": "https://screenrant.com/steam-8-free-games-download-play-december-25-2026/",
+   "date": "2026-12-25T10:03:39.510000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**4Bモデルで判断タスクを約40倍速く・約284倍安く、という蒸留手法の論文**",
+   "summary": "12月24日投稿のSelf Decision Distillationは、LLM自身の推論を単一パスで答える小型モデルへ蒸留します。Qwen3-4B版はゲーム判断ベンチマークOrakで大型のゼロショットLLMを上回り、比較対象のGPT-6.2 Solより平均約40倍高速・約284倍低コストだったと報告されています。分類や選択のような定型判断なら、大型モデルを毎回呼ばずに済む可能性を示す結果です（査読前プレプリント）。",
+   "url": "https://arxiv.org/abs/2612.41022v1",
+   "date": "2026-12-25T10:03:38.775000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**LILYGO T-Deck Max発売、LoRa・GPS・4G入りESP32-S3端末が$109.87**",
+   "summary": "3.1インチ電子ペーパータッチ画面と物理QWERTYキーボードに、SX1262 LoRa（868/915/920MHz）、GPS、4G LTE Cat 1、1,400mAh電池を1台にまとめました。従来のように通信と音声のどちらかを選ぶ必要がなくなります。ただし4Gモデムは欧州・中東・アフリカ向け仕様で、Meshtastic対応も現時点では確認されていないため、買う前に周波数と対応ファームウェアの確認が必要です。",
+   "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
+   "date": "2026-12-25T10:03:37.856000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**AV2エンコーダSVT-AV2 v0.1が正式公開、まず試せるのは主にVOD用途**",
+   "summary": "12月24日に初の正式版が出て、x86-64とARM64向けにライブラリとCLIが使えるようになりました。AV2はAV1比で同画質約30%の圧縮効率改善が目標ですが、v0.1ではリアルタイム符号化はまだ使えず、HDRメタデータやロスレスも未対応です。今すぐ配信を置き換える段階ではなく、自分の動画で容量と速度を測る検証段階です。",
+   "url": "https://logicfoundry.app/2026/12/25/svt-av2-v0-1-supports-x86-64-and-arm64-but-not-yet-real-time-encoding/",
+   "date": "2026-12-25T10:03:37.128000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Distrobox 2.0公開、単一バイナリ化で既存コンテナは移行コマンドで引き継げる**",
+   "summary": "12月25日に、シェルスクリプト群だった実装がGoで書き直され、単一の静的リンクバイナリになりました。CLI引数・設定ファイル・v1コンテナとの互換性は維持され、`distrobox migrate`で既存環境を移せます。NVIDIA／AMD ROCm GPU対応も改善され、別ディストリの道具を今のLinuxに混ぜて使う手間が下がります。",
+   "url": "https://www.linuxcompatible.org/story/distrobox-20-release-complete-go-rewrite-of-popular-linux-container-tool/",
+   "date": "2026-12-25T10:03:36.084000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PythonライブラリAdalFlowの1.1.5〜1.1.13に認証情報窃取マルウェア、入れた環境は要確認**",
+   "summary": "12月24日21:48 UTC以降にPyPIへ上がった9つのリリースが侵害され、現在PyPIでは隔離されています。最後の正常版は1.1.4です。該当版を入れたPCやCIは、アンインストールだけで済ませず、ロックファイル・キャッシュ・コンテナイメージを確認し、環境の再構築と認証情報のローテーションが推奨されています。",
+   "url": "https://theloop.techdani.cc/posts/the-patch-2026-12-25",
+   "date": "2026-12-25T10:03:35.415000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**KiroでClaude Sonnet 5.6が使えるように、1Mトークン文脈・クレジット消費は1.3倍**",
+   "summary": "12月24日からKiroのIDE／CLI／Crew／Webで実験的に対応しました。対象はPro以上の有料プランとus-east-1のEnterpriseで、無料プランでは使えません。使うにはIDEやCLIの再起動（Webは再読み込み）が必要です。大きなコードベースを一度に読ませやすくなる一方、通常よりクレジットを多く消費する点は注意です。",
+   "url": "https://kiro.dev/changelog/models/sonnet-5-6/",
+   "date": "2026-12-25T10:03:34.397000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**GLM-5.4の重みが公開、自前運用は780GB級・APIは入力$1.40/出力$4.40（100万トークン）**",
+   "summary": "Z.aiが12月23日に754Bパラメータモデルの重みを公開し、vLLM/SGLangも同日対応しました。ただし既定チェックポイントは約780GBで複数GPUサーバー級のため、個人PCで気軽に動かす用途ではなく、現実的にはAPI利用か大規模環境での検証向けです。ライセンスもMITではなく、年商10億ドル超のモデル提供事業には審査条件があります。",
+   "url": "https://oneaster.ai/blog/glm-5-4-open-weights-review-pricing-self-hosting",
+   "date": "2026-12-25T10:03:33.618000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "文章を生成する代わりに、最大255個の選択肢への確率や真偽の確率、画像の座標、動画の時刻をJSONで返します。256Kトークンの文脈を持ち、8ビットGGUFは6GB強のVRAMで済む予定なので、分類や判定だけをローカルで安く回したい用途に組み込みやすくなりました。",
    "url": "https://www.vibehacker.com/news/sensetime-open-sources-sensenova-decision-4b-a-multimodal-model-that-scores-opti",
    "date": "2026-12-24T04:03:44.444000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "n8n Labsのオープンソース個人エージェントNodに、仕事ごとに専用Botを作れるマルチエージェント機能が追加された。各Botはチャット・アバター・モデル・指示を別々に持てる一方、記憶と保管庫（vault）は共有し、実行前には確認を求める設計だ。単体エージェントから役割分担するチームへ進みつつ、勝手に動かない安全側の設計を保っている点が注目されている。",
-   "summary": "",
-   "url": "https://siloadout.com/releases/2026-12-23-nod-multi-agent-teams-n8n-labs/",
-   "date": "2026-12-23T22:16:27.208000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Expoチームが、AIエージェントが書き・デバッグしやすいことを前提にしたRustベースのクロスプラットフォームフレームワークExact（プレビュー）を発表した。専用の強型付け言語Contractで書き、コンパイラエラーが構文をその場で教え、エージェント向けにUIツリーやレイアウト、スクリーンショットを調べるツールも内蔵する。1つのコードベースでiOS/Android/Web/macOS/Linux等を狙いWebランタイムは約20KBと小さく、「エージェントネイティブな言語・フレームワーク」という新しい設計思想が議論を呼んでいる。",
-   "summary": "",
-   "url": "https://dailyaibrief.com/news/expo-exact-agent-native-cross-platform-framework-Kt0o3PWF",
-   "date": "2026-12-23T22:16:26.039000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "CognitionのAIコーディングエージェントDevinのiOS版がリリースされ、スマホからクラウド上のコーディングセッション開始、音声でのやり取り、プッシュ通知、PRの確認・マージができるようになった。Devin自体はクラウド側で動き続けるためノートPCを閉じても作業が止まらず、コーディングエージェントが机の前から離れて持ち歩けるようになった象徴として話題になっている。Android版はオープンテスト中とされる。",
-   "summary": "",
-   "url": "https://ai123.com/newshub/21528",
-   "date": "2026-12-23T22:16:24.579000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "Chalmers工科大学などが、約1.5mの光フィードバック経路をらせん状に小さなフォトニックチップへ収め、生成光の周波数ゆらぎを駆動レーザーの15分の1まで抑えたレーザーシステムをNature Communicationsで発表した。安定性・出力・波長柔軟性の両立が難しかった分野で、ファイバー系に匹敵する安定性をチップ上で実現した点が話題で、自動運転センサーや宇宙通信、携帯型の精密測定への応用が期待される。",
-   "summary": "",
-   "url": "https://www.nanotechnologyworld.org/post/new-laser-system-on-a-chip-delivers-extreme-precision",
-   "date": "2026-12-23T22:16:23.137000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamクライアント更新、Workshop MODの再ダウンロード問題を修正**",
-   "summary": "MODが0B表示になったり、繰り返しダウンロードされたり、ゲームに認識されなかったりする不具合が修正されました。更新は自動で配信されるため、該当していた人はSteamを再起動するだけで直る可能性があります。LinuxのFlatpak環境でProtonゲームがVulkanで落ちる問題や、Windowsの古いゲームでオーバーレイが出ない問題も修正されています。",
-   "url": "https://fieldofgamers.com/news/steam-client-update-december-22-workshop-0b-fix/",
-   "date": "2026-12-23T22:03:52.036000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**AIエージェントの記憶を半分以下のトークンで保存する研究**",
-   "summary": "長期記憶の書き込み専用に学習した9BモデルMemoraX W1では、記憶として保存するトークン量を52.1%削減しながら、質問応答スコアの低下は92.49から89.36の3.13ポイントにとどまりました。実現すれば、長く使うエージェントほど記憶の保存・読み出しコストを抑えつつ、過去のやり取りを覚え続けやすくなります。",
-   "url": "https://arxiv.org/abs/2612.37536v1",
-   "date": "2026-12-23T22:03:51.052000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Mini Pupper 4、ESP32-S3からRaspberry Pi 5まで頭脳を選べるロボット犬**",
-   "summary": "オープンソースの4足ロボットキットがKickstarterで目標を大きく上回り、ESP32-S3版は早期価格398ドル、Arduino UNO Q版は458ドルから。ESP32-S3版は約405gで、後から計算ボードを交換して性能を上げられます。出荷予定は2027年3月で、クラウドファンディングのため遅延の可能性はあります。",
-   "url": "https://theroboticsmedia.com/article/mangdang-mini-pupper-4-kickstarter",
-   "date": "2026-12-23T22:03:50.326000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**HandBrake 1.12、GPUで動画圧縮できる範囲が拡大**",
-   "summary": "NVIDIA Blackwellでは10bit H.264のNVENCエンコード、Intel QSVではVP9エンコードに対応し、対応GPUがあればCPUより速く動画を小さくできます。AMD VCNのハードウェアデコードは実験的機能です。内部ライブラリもFFmpeg 9.1やSVT-AV1 4.3.1に更新され、AV1変換の効率改善も期待できます。",
-   "url": "https://fossnoobs.com/posts/handbrake-1-12-released/",
-   "date": "2026-12-23T22:03:49.634000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Talos Linux 1.15、Kubernetesなしで仮想マシンも動かせるように**",
-   "summary": "Talos Hypervisorが正式版になり、KubernetesやKubeVirtなしでも同じホストでVM・コンテナ・Kubernetesを併用できるようになりました。x86とarm64に対応し、MPL 2.0のオープンソースです。ただし現時点ではVMのライブマイグレーションやスナップショット、Windows 11ゲスト向けvTPMは未対応なので、用途は選ぶ必要があります。",
-   "url": "https://www.siderolabs.com/blog/talos-hypervisor-is-generally-available",
-   "date": "2026-12-23T22:03:48.841000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**NVIDIA Triton Inference Server v2.76.0、Python 3.14環境へ移行**",
-   "summary": "ベースイメージがUbuntu 26.04＋Python 3.14になり、新しいPython環境で推論サーバーを運用しやすくなりました。一方でPython gRPCクライアントは破壊的変更があり、protobuf 7.35.1以上・grpcio 1.86.0以上が必要です。アップグレード前に依存関係を更新しないと接続できなくなる可能性があるので注意です。",
-   "url": "https://pulseaugur.com/cluster/422997-nvidia-triton-inference-server-v2-76-0-ships-with-python-3-14-breaking-grpc",
-   "date": "2026-12-23T22:03:48.128000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Perplexity for EngineeringがWindowsでも使えるように**",
-   "summary": "これまでMacアプリとmacOS/Linux CLI中心だったコーディングエージェントがWindowsにも展開され、ローカルPC・リモート機・クラウドでコード作成やテスト、PR準備を任せられるようになりました。Pro（月20ドル）／Max（月200ドル）に含まれ追加料金はありませんが、利用量はプランのComputer枠を消費します。段階的展開の可能性があるため、表示されない場合は少し待つのがよさそうです。",
-   "url": "https://toolscout-e2i.pages.dev/posts/perplexity-for-engineering-windows-coding-agent-local-remote-cloud",
-   "date": "2026-12-23T22:03:47.265000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**GLM-5.4の重みが公開、自前サーバーでも動かせるように**",
-   "summary": "Z.aiが約754BパラメータのGLM-5.4の重みをHugging Faceで公開しました。テキスト・画像・動画・ファイル入力、最大100万トークンの文脈に対応し、APIは入力100万トークンあたり1.40ドル（キャッシュ時0.26ドル）・出力4.40ドル。ただし重みは約780GBで複数GPUサーバー級の機材が必要なため、個人PCでそのまま動くものではなく、ライセンスもMIT等ではなく独自ライセンスです。",
-   "url": "https://flaviocopes.com/glm-5-4/",
-   "date": "2026-12-23T22:03:46.179000+00:00"
   }
  ]
 }
