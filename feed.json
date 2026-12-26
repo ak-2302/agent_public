@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-26T04:04:59.691000+00:00",
+ "generated_at": "2026-12-26T10:16:24.935000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "オープンなAIエージェントOpenClawの新版が12月25日に公開されました。壊れた自動化をエージェント自身が直して次の実行で確認する自己修復や、SSH経由で別マシンを操作する機能が目玉で、1894件のPRを含む大型リリースです。常駐エージェントが「失敗したら直す」まで担う流れとして話題です。",
+   "summary": "",
+   "url": "https://astanahub.com/en/blog/openclaw-2026-12-21-ii-agent-sam-chinit-slomannye-avtomatizatsii-i-rabotaet-s-mashinami-po-ssh",
+   "date": "2026-12-26T10:16:24.935000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "JS/TSランタイムBun 1.5が、npmパッケージ込みのコードを事前にネイティブ実行ファイルへ変換するAOTコンパイラを追加しました。Claude Codeでの採用例ではメモリ・CPU約40%減、起動20%高速化と報告され、型チェック・lint・formatも同梱。「遅いCLIはGo/Rustで書き直す」の代替として注目されています。",
+   "summary": "",
+   "url": "https://appdevelopermagazine.com/bun-1.5-adds-aot-compiler/",
+   "date": "2026-12-26T10:16:23.668000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "ElevenLabsが、動画のキャラ差し替えや吹き替え＋リップシンクなど複数工程の制作ワークフローを、入力欄だけの「ワンクリック道具」に包んで再利用できるAppsを公開しました。既製が数百種あり、欲しい道具を言葉で説明すればエージェントProducerが作ってくれます。生成AIが「毎回プロンプトを組む」から「道具を共有して回す」段階に入った例として話題です。",
+   "summary": "",
+   "url": "https://globalcreatorjournal.com/news/29-elevenlabs-adds-apps-to-elevencreative-turning-repeatable-cr",
+   "date": "2026-12-26T10:16:22.389000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "Xingyao Photonicsが12月26日、蘇州で8インチ（200mm）90nmのシリコンフォトニクス量産ラインを稼働させました。着工から9か月、約12億人民元の投資で、EUVなしでも800G/1.6T光トランシーバを量産できるのがポイント。AIデータセンターの光配線を国内で賄う動きとして注目されています。",
+   "summary": "",
+   "url": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners/",
+   "date": "2026-12-26T10:16:21.242000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**GE-Proton 11-20、DiabloやWarcraft IIなど旧作描画を改善**",
+   "summary": "cnc-ddraw追加で32bit DirectDrawゲームがそのまま動きやすくなり、wineserverのメモリリークやSteamライブラリ移動の不具合も修正。Steam Deck／Linuxで遊べる旧作の範囲と安定性が広がります。",
+   "url": "https://www.linuxcompatible.org/story/gloriouseggroll-ships-geproton-1120-on-christmas-day-with-retro-graphics-upgrade/",
+   "date": "2026-12-26T10:03:32.897000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**連続拡散言語モデル、小型モデルでGPT型を上回る結果**",
+   "summary": "Qwen3-0.6Bを改造し複数トークンを並行生成する手法で、HumanEval 52.44%（従来型50.61%）、GSM8K 78.85%（同78.01%）を記録。将来、小さいモデルでも速く正確な生成ができる可能性を示しました。",
+   "url": "https://newshot.cc/article/20261226/continuous-diffusion-language-models-can-beat-gpts-on-intelligence-tasks",
+   "date": "2026-12-26T10:03:31.612000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Waveshare ESP32-P4-WIFI6-DB、$26.99でデュアルバンドWi-Fi 6対応**",
+   "summary": "400MHzデュアルコアRISC-V＋32MB PSRAMのESP32-P4に、2.4/5GHz Wi-Fi 6とBluetooth 5 LEを追加。HMIやカメラ付きエッジAI機器を、5GHz帯も使える無線構成で安く試せるようになりました。",
+   "url": "https://circuitdigest.com/news/waveshare-esp32-p4-wifi6-db-adds-dual-band-wi-fi-6-and-32-mb-psram-at-26-99",
+   "date": "2026-12-26T10:03:30.473000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**LZ4 1.12.0、メモリ62MB→9MBで圧縮も高速化**",
+   "summary": "既定ブロックが4MB→256KB連結方式になり、最初の出力まで21.0ms→4.1ms（レベル1）、50ファイル処理は451ms→119ms、圧縮サイズもわずかに改善。低メモリ環境やストリーミングで待ち時間が大きく減ります。",
+   "url": "https://joho-todai.com/en/lz4-1-12-0-300-commits-ai-requests-unsustainable/",
+   "date": "2026-12-26T10:03:29.812000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Godot 4.9 dev 1、新規プロジェクトで描画スレッド分離が既定に**",
+   "summary": "CPU律速のゲームで現フレーム描画と次フレームの物理・スクリプトを並行でき、設定なしで高速化の恩恵を受けられます。既存プロジェクトは自動変更されず手動で有効化する形で、まだ開発版です。",
+   "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+   "date": "2026-12-26T10:03:29.123000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Robot Framework Browserライブラリ21.1.1、秘密情報がログに残らなく**",
+   "summary": "Python 3.11+／Playwright 1.66.1対応のバグ修正版で、シークレットがログに出力されなくなり、`state=stable` が表示済みも意味するようになりました。テスト結果の誤判定と情報漏れの両方を減らせます。",
+   "url": "https://forum.robotframework.org/t/browser-library-releases/685/53",
+   "date": "2026-12-26T10:03:28.303000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.354、ローカルファイルを接続アプリへ渡せるように**",
+   "summary": "ターミナル・VS Code・デスクトップアプリから自分のディスクのファイルを連携先へ送れるようになり、ダウンロード用フォルダも用意されました。便利になった一方、初回承認後はファイルごとの確認がない点は注意が必要です。",
+   "url": "https://ochtendkrant.be/en/2026-12-26/rubriek/tech",
+   "date": "2026-12-26T10:03:27.270000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Ant Group、Ling-3.3-flashをMITライセンスで公開**",
+   "summary": "同じ560B規模（実働25B、1Mトークン文脈、テキスト・画像・動画対応）のまま、スループット最大2.75倍・知能指数は30→41に向上。APIは入力100万トークン2.2元／出力8.8元で、自前運用も商用利用もできる選択肢が増えました。",
+   "url": "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
+   "date": "2026-12-26T10:03:26.368000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://catamist.com/articles/microsoft-researchers-introduce-boxbox-framework-for-self-modifying-ai-agents",
    "date": "2026-12-24T22:16:34.753000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Linux PC上の5種類のコーディングエージェントのセッションを、ブラウザの1タブで検索・再開できる無料オープンソースツールです。ブラウザ内ターミナルを使い、Tailscale経由でスマホからプロンプトに応答することもでき、ホスト型同期は使いません。複数のエージェントを並行運用する開発者が増える中、散らばったセッションをローカル完結で一元管理できる点が話題です。",
-   "summary": "",
-   "url": "https://nowfound.app/launch/relais-all-agent-sessions-in-one-browser-tab",
-   "date": "2026-12-24T22:16:34.180000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "香港国際空港のDUTY ZERO by cdfに導入された、VinoBuzzのAIワイン案内サービスです。旅行者の食事の予定や予算に合わせて在庫のあるワイン・シャンパンを提案し、なぜその一本が合うのかまで説明します。年間最大1500万人の国際線旅行者に届く規模で、実店舗の買い物に「味覚を持つ」AIエージェントを24時間置く試みとして注目されています。",
-   "summary": "",
-   "url": "https://www.channelnewsasia.com/media-release/duty-zero-cdf-and-vinobuzz-launch-ai-wine-service-hong-kong-international-airport-6735506",
-   "date": "2026-12-24T22:16:33.408000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "STMicroelectronicsが発表した、AIデータセンター向け光インターコネクト用半導体プラットフォームです。レーザー用のInP、光を制御するシリコンフォトニクス、高速電気信号用のBiCMOS、管理用マイコン向けeNVMの4技術を一つの供給網にまとめ、Almae Technologiesのレーザー技術も取り込みました。AI基盤の拡張で銅配線から光接続への移行が進む中、光エンジンの設計・製造・供給を一括で担える点が話題です。",
-   "summary": "",
-   "url": "https://www.dqindia.com/semiconductors/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-12922028",
-   "date": "2026-12-24T22:16:32.780000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Wall World Strategy、無料タワーディフェンス追加＆Deck Verified化**",
-   "summary": "コロニー運営をせず防衛だけ遊べる専用モードが無料アップデートで入り、Steam Deckでも公式に快適に遊べるVerified表示になりました。英国ストアでは12月24日時点で£17.49→£10.49（40%オフ）です。",
-   "url": "https://respawning.co.uk/gaming-news/wall-world-strategy-free-tower-defense-steam-deck-update/",
-   "date": "2026-12-24T22:03:55.873000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**SGIP、人の次の移動先を14.5%小さい誤差で予測**",
-   "summary": "DGISTの研究で、動きと部屋の配置だけから到達先と姿勢を予測。経路誤差は642mm→549mm、到達点誤差は659mm→576mmに減り、GPU1枚で毎秒約7.5回予測できます。人と並んで働くロボットやVRキャラが、先回りして動きやすくなる成果です。",
-   "url": "https://dongascience.com/en/news/81570",
-   "date": "2026-12-24T22:03:55.250000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**CMRX、最小1KB RAMで動くメモリ保護付きRTOS**",
-   "summary": "MPU搭載Cortex-M0+〜M33向けに、アプリやドライバ同士を自動で隔離。最小構成はRAM 1KB・Flash 8KB、フル構成でも約2KB／13KBで、小さいマイコンでも1箇所の暴走が全体を壊しにくくなります。RP2350のRISC-V対応は初期段階、MITライセンスです。",
-   "url": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/",
-   "date": "2026-12-24T22:03:54.603000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Supergif、GIFを約3割小さくできるRust製エンコーダ**",
-   "summary": "従来どおりのGIF89a形式のまま、開発者ベンチではgifski比25.8%・FFmpeg比30.7%小さい結果に。受け手に特別な再生ソフトは不要で、macOS/Linuxで使えます。変換中は動画全体をメモリに保持するため、まず短い動画向きです。",
-   "url": "https://gigazine.net/gsc_news/en/20261224-supergif",
-   "date": "2026-12-24T22:03:53.825000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**AppFlowy Desktop 0.16.0、長文の見出し一覧と繰り返しテンプレート追加**",
-   "summary": "オープンソースのワークスペースで、長い文書を右側のアウトラインから移動でき、データベース行を毎日／毎週／毎月／毎年自動作成できるようになりました。Windows/macOS/Linux版があり、セルフホスト利用者はCloud v0.23.0以降への更新が先に必要です。",
-   "url": "https://freewares.org/news/appflowy-0-16-document-outline-recurring-database-rows",
-   "date": "2026-12-24T22:03:53.014000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**verified-json 0.1.0、Pythonでも重複キーJSONを入口で拒否**",
-   "summary": "標準のjsonが最後の値を黙って残す重複キーを、アプリに渡る前に弾ける厳格パーサがPyPIに登場。C/Go/Java/TypeScript版もあり、サービス間で解釈がずれる事故を防ぎやすくなります。MITライセンスです。",
-   "url": "https://runtimewire.com/article/verified-json-strict-parser-lean-duplicate-keys",
-   "date": "2026-12-24T22:03:52.398000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.358、Windows Git Bashの削除確認を改善**",
-   "summary": "`cd out && rm -rf *` のように削除先が明示されないコマンドを、auto modeで一律に確認・拒否せず内容を判定するようになりました。安全な掃除作業の中断が減る一方、危険な削除は引き続き止められます。",
-   "url": "https://www.claudehub.fr/en/blog/claude-code-2-1-358-git-bash-windows-rm-classifier/",
-   "date": "2026-12-24T22:03:51.681000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Tencent Hy4.1 flash、1Mトークン文脈の重みを公開**",
-   "summary": "220B総パラメータ／約12BアクティブのマルチモーダルMoEで、APIは入力$0.07・出力$0.281／100万トークンと前版据え置き。長い資料や画像付き作業を安く回しやすくなりますが、ライセンスはApache/MITではなくTencent Hy Licenseです。",
-   "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
-   "date": "2026-12-24T22:03:50.849000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール開催中、1月4日まで**",
-   "summary": "Hogwarts Legacy 90%オフ$5.99、Cyberpunk 2077 70%オフ$17.99、Red Dead Redemption 2 75%オフ$14.99など。1月4日10:00 PT（日本時間1月5日3:00）終了なので、欲しいゲームは年末のうちにチェックを。",
-   "url": "https://games.toolnaps.com/k/steam-winter-sale-2026",
-   "date": "2026-12-24T16:03:46.828000+00:00"
   }
  ]
 }
