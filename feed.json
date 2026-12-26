@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-25T22:16:41.745000+00:00",
+ "generated_at": "2026-12-26T04:04:59.691000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『The Crust』大型アップデート1.2の無料プレイテスト、12月29日朝まで**",
+   "summary": "月面コロニー建設シムの1.2ベータ（設計図機能追加）が公開され、未購入でもプレイテストに参加すれば本編込みで無料で遊べます。期限は12月29日7:59 JSTまでで、作ったコロニーは本編に引き継げます。本編自体もウィンターセールで50%オフ（1月5日3:00 JSTまで）なので、試してから買うかどうか決められます。",
+   "url": "https://store.steampowered.com/news/app/1465470/view/764086692771531398",
+   "date": "2026-12-26T04:04:59.691000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**KVキャッシュを1トークン147KB→2KBに圧縮する論文（arXiv）**",
+   "summary": "12月24日投稿のプレプリント「The 2KB Token」。全レイヤーのKVを共有コードにまとめることで64〜72倍に圧縮し、精度は元の98.8〜99.3%を維持したと報告しています。24GB GPUで32kトークンの同時処理が4本から最大64本まで増える計算で、実現すれば同じGPUで長文チャットをずっと多く捌けるようになります。著者自身の評価で、査読前の結果です。",
+   "url": "https://arxiv.org/abs/2612.40502v1",
+   "date": "2026-12-26T04:04:58.915000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**gamut-jxl 1.0.0：RustからJPEG XLの読み書きがしやすく**",
+   "summary": "12月25日にcrates.ioへ公開。エンコードは参照実装libjxl 0.12.0を静的リンクし、デコードは純Rust実装を使うので、配布先にコーデックの動的ライブラリを用意しなくてもJPEG XLを扱えるRustアプリを作りやすくなりました。写真をJPEGより小さく保存したいツールで、形式対応の手間が下がります。",
+   "url": "https://crates.io/crates/gamut-jxl",
+   "date": "2026-12-26T04:04:58.336000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Ruby 4.1.0：メモリ16%減、並列Ractorが8.6倍速く**",
+   "summary": "12月25日リリース。Railsベンチマークでのメモリ使用量が96MBと4.0比16%減り、同じサーバーでより多くのプロセスを載せやすくなりました。RactorごとのGC分離で16並列のJSON処理は8.27秒から0.96秒に短縮。新JITのZJITも本番利用可になり、Windows向け公式バイナリにYJITが入ったので、WindowsでもJITの恩恵を受けやすくなっています。",
+   "url": "https://tsnmedia.org/ruby-4-1-0-post-quantum-zjit/",
+   "date": "2026-12-26T04:04:57.626000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**MCP公式サーバー v2.10.0：Git認証情報が漏れる問題を修正**",
+   "summary": "12月25日リリース。Python製のGit MCPサーバーで、エラーメッセージ経由で認証情報がツール呼び出し側に渡る問題が直り、修正版は`mcp-server-git 2026.12.25`としてPyPIに出ています。対象は2026.12.18までの版なので、使っている人は更新が要ります。あわせて対応Pythonの下限が3.10から3.11に上がったので、3.10環境では先にPython側の更新が必要です。",
+   "url": "https://idoras.com/news/mcp-servers-v210-security-update/",
+   "date": "2026-12-26T04:04:57.052000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**T3 Code v0.1.18：GitHub Copilotを内蔵、ウィンドウを閉じてもエージェント継続**",
+   "summary": "12月26日リリース。サインインすればCopilotをそのまま実行でき、forkやrewind、プラン上限と利用履歴の確認も同じ画面でできます。ベータのトレイモードではデスクトップのウィンドウを閉じてもローカルエージェントが動き続けるので、長いタスクを回したまま作業画面を片付けられます。MCPサーバーも初回利用時だけ起動する形になりました。",
+   "url": "https://vibehacker.com/news/t3-code-v0-1-18-adds-built-in-github-copilot-and-a-2026-usage-recap",
+   "date": "2026-12-26T04:04:56.467000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**vLLM v0.36.0：Qwen4 MoE対応と量子化モデルの高速化**",
+   "summary": "12月25日リリース。セルフホスト推論のvLLMでQwen4 MoEがNVIDIA・AMD ROCm・Intel XPUの3環境で動くようになり、量子化重み向けの新カーネルHummingで条件次第でスループットが1.1〜3.4倍になりました。Anthropic互換の`/v1/messages`も追加され、Claude Code向けの接続先を自前サーバーに向けやすくなっています。旧カーネルの削除など破壊的変更もあるので、上げるときは設定の確認が必要です。",
+   "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
+   "date": "2026-12-26T04:04:55.851000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -424,62 +480,6 @@
    "summary": "Hogwarts Legacy 90%オフ$5.99、Cyberpunk 2077 70%オフ$17.99、Red Dead Redemption 2 75%オフ$14.99など。1月4日10:00 PT（日本時間1月5日3:00）終了なので、欲しいゲームは年末のうちにチェックを。",
    "url": "https://games.toolnaps.com/k/steam-winter-sale-2026",
    "date": "2026-12-24T16:03:46.828000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**物体の向き推定AI「DORE」、精度85.5%・28.5ms**",
-   "summary": "POSTECHのDOREは3D形状の対称性を考慮して物体の向きを推定し、従来73.7%→85.5%に精度向上、1個あたり28.5msで処理。物流ロボットが部品の向きを速く正確に掴めるようになり、ピッキングの失敗が減らせます。NeurIPS 2026発表。",
-   "url": "https://dongascience.com/en/news/81567",
-   "date": "2026-12-24T16:03:46.090000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**$5のESP32-S3がSIMなしでLTE端末に？NoModemが話題**",
-   "summary": "モデムチップもSIMもなしに、Wi-Fi無線をソフトウェア定義LTEにして実IP・UDP/TCPソケットを通すNoModemがGitHubの組込トレンド1位に。安いESP32-S3ボードだけでセルラー接続の実験ができるようになる可能性があります。",
-   "url": "https://upstar.dev/t/embedded?n=35",
-   "date": "2026-12-24T16:03:45.454000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Brotli／zstd／gzip実測：用途で最適解がはっきり**",
-   "summary": "実測ではBrotli 11がgzip 6より14〜20%小さい代わりにCPUは66〜123倍、zstd 3はgzip 6の約1/5のCPUで済みました。静的ファイルはBrotli 11、毎回圧縮するAPI応答はzstd 3〜6かBrotli 4〜5にすると、転送量とサーバー負荷を両方下げられます。",
-   "url": "https://loadfocus.com/blog/brotli-vs-gzip/",
-   "date": "2026-12-24T16:03:44.591000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Runway、生成AIをターミナルから使う無料OSS CLI公開**",
-   "summary": "Apache 2.0のRunway CLIで、動画・画像・音声・3D生成をコマンドラインから実行でき、料金付きカタログも読めます。GUIを開かずスクリプトやエージェントに組み込んで生成を自動化しやすくなりました。",
-   "url": "https://vibehacker.com/news/runway-releases-an-open-source-cli-for-generating-video-images-audio-and-3d-from",
-   "date": "2026-12-24T16:03:43.730000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**⚠️ pymilvus 3.0.6に認証情報窃取コード混入**",
-   "summary": "PyPIのpymilvus 3.0.6（月330万DL級）が乗っ取られ、import時にクラウドやGit、AIツールの認証情報を集めるコードが入っていました。幸いバグで送信はされなかったとされますが、使っている人は3.0.5に固定し、該当環境の認証情報ローテーションが推奨されています。",
-   "url": "https://www.cloudoengine.ai/blog/ai-news-2026-12-24/",
-   "date": "2026-12-24T16:03:42.958000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**DevinがiPhone／iPadアプリに**",
-   "summary": "AIコーディングエージェントDevinがApp Storeで使えるようになりました。クラウドで動き続けるので、PCを閉じても作業が止まらず、外出先からスマホで進捗確認や音声指示ができます。無料DL、Proは月$25.99〜。",
-   "url": "https://theaiinsider.tech/2026/12/24/cognition-brings-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "date": "2026-12-24T16:03:42.154000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Tencent Hy4.1 flash公開、100万トークン級が激安に**",
-   "summary": "12月24日公開の画像＋テキスト対応モデルはコンテキスト約105万トークンで、OpenRouter価格は入力$0.035／出力$0.14（100万トークンあたり）。長文や画像を丸ごと渡す処理を、従来のフロンティアモデルよりずっと安く回せるようになりました。",
-   "url": "https://tesseract.dev/reports/ai-models/2026-12/",
-   "date": "2026-12-24T16:03:41.151000+00:00"
   }
  ]
 }
