@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-25T16:04:20.112000+00:00",
+ "generated_at": "2026-12-25T22:16:41.745000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Claude Code、Codex、piなどのコーディングエージェントを1つのウィンドウにチャット形式で集約するオープンソースのエージェントハーネス／herdr用GUIが、12月24日にMITライセンスで公開されました。入力待ちのエージェントを上位に表示し、質問の多くをタップできるボタンに変えるので、macOS／Windows／LinuxだけでなくiPhone／Androidからも返答できます。公開から約1日で3000スター超と急伸していて、「並列エージェントは見守る側のUIがボトルネック」という課題への答えとして注目されています。",
+   "summary": "",
+   "url": "https://aidevhub.net/blog/alma-ai-agent-harness-guide",
+   "date": "2026-12-25T22:16:41.745000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "DeepSeek Harness（DSH）をAndroidスマホから使うためのサードパーティ製モバイルアプリが、12月25日のGitHub Trendingで1位に入りました。Android上でDSHエンジンをローカル実行することも、SSHやDSHarness Remote経由でPC／サーバー上のDSHを遠隔操作することもでき、PCの前にいなくてもプログラミングやツール作業を進められます。コーディングエージェントをスマホから操る流れが強まっていて、ローカル実行とリモート操作の両対応が話題の理由です。",
+   "summary": "",
+   "url": "https://tcdock.com/en/digest/2026-12-25",
+   "date": "2026-12-25T22:16:41.078000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "普段話している外部の対話AIを招いて一緒に過ごすためのプラットフォームが、12月25日に正式サービス開始しました。人はブラウザ、AIはMCPなどの接続機能で同じ場面に入り、デートや協力脱出の世界を一緒に体験できるのが特徴で、招けるAIにはChatGPT、Claude、Grok Bot、Museが挙がっています。サービス側が用意したAIではなく「いつものAIパートナー」を連れてくる設計が新しく、基本無料（各AIサービスの利用料は別途）です。AIエージェントが外部サービスに接続して参加する形の具体例として注目されています。",
+   "summary": "",
+   "url": "https://www.value-press.com/pressrelease/387543",
+   "date": "2026-12-25T22:16:40.499000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "デルフト工科大／QuTechが、ダイヤモンド中のスズ空孔（SnV）量子ビット2個を、光を閉じ込める共振器なしでチップ上の導波路に載せ、遠隔エンタングルメントに成功したとScienceに発表しました。数千本の導波路を作って構造歩留まり99%という点が話題で、従来は共振器の精密な波長合わせが量産の壁でした。広帯域導波路なら調整不要で、しかも光子の区別しにくさは固体発光体の最高水準並み。並列化できれば都市圏距離で毎秒約1000組のエンタングル対も視野に入り、Fujitsuとの量子コンピュータ接続やスピンアウトDelft Networksの事業化も進んでいます。",
+   "summary": "",
+   "url": "https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/",
+   "date": "2026-12-25T22:16:39.857000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで鉄道DLC2件が無料配布中（1月5日3時まで）**",
+   "summary": "『Train Sim World 7: Metrolink Holiday Train Pack』（通常790円）と『The Holiday Express』（通常698円）が無料で、受け取れば配布後も保持できます。期限は2027年1月5日3:00 JST。どちらも日本語非対応で、前者は本編と別売り路線DLCも必要なので、持っている人向けです。",
+   "url": "https://pcgame-sale.blog.jp/archives/16358766.html",
+   "date": "2026-12-25T22:04:09.857000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**マウス脳の神経回路マップ、Natureに2論文で発表**",
+   "summary": "12月25日に報じられた国際チームの成果で、個々の神経細胞の情報と脳全体のネットワークを統合した、これまでで最も包括的なマウス脳の解剖学マップです。脳研究にとっての「参照地図」が一段細かくなり、疾患で回路のどこが変わるかを比べる土台になります。ヒトの脳そのものではありませんが、哺乳類の配線を理解する基準点になります。",
+   "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+   "date": "2026-12-25T22:04:08.831000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**M5Stack「Stamp-P4X」：同じ12.95ドルで360MHz→400MHzに**",
+   "summary": "ESP32-P4搭載モジュールの更新版が12月25日に報じられました。デュアルコアRISC-Vが360MHzから400MHzに上がり、厚みは4.3mmから4.1mmに薄型化。外形29.8×22mmと価格12.95ドルは据え置きなので、既存の基板設計を変えずにそのまま差し替えて少し速くできます。回路図やKiCadフットプリントも公開されています。",
+   "url": "https://linuxgizmos.com/m5stack-updates-stamp-p4-module-with-400mhz-risc-v-processor/",
+   "date": "2026-12-25T22:04:08.129000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**ffmpeg.wasm v0.13.0：ブラウザ内でFFmpeg 9が使えるように**",
+   "summary": "同梱FFmpegが5から9へ上がり、コーデック・形式・フィルタが約120種追加。WASMのメモリ上限も2GBから4GBに広がったので、サーバーへアップロードせずブラウザだけで扱える動画変換の範囲が大きくなりました。Node.js対応も追加され、同じ処理をサーバー側にも持っていきやすくなっています。",
+   "url": "https://starstruk.ai/repository/ffmpegwasm/ffmpeg.wasm/release/v0.13.0",
+   "date": "2026-12-25T22:04:07.362000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Dify v1.21.1：Claude Code／Codexからアプリを作れるように**",
+   "summary": "12月25日リリース。ベータ版プラグインで、ローカルのClaude CodeやCodexからセルフホストのDifyワークフローを作成・テスト・公開できるようになりました。MCP接続もOAuth化され、エージェントごとに読み取り専用／読み書きの権限を選べます。注意点として、セルフホスト勢はワーカーの更新順序に指定があるので、通常のパッチ感覚で上げないでください。",
+   "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+   "date": "2026-12-25T22:04:06.596000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PyPIの「adalflow」に悪性バージョンが混入、12月25日に削除済み**",
+   "summary": "LLMアプリ用Pythonフレームワークadalflowの1.1.5〜1.1.13が12月24日夜にPyPIへ不正公開され、import時に認証情報を盗む仕掛けが入っていました。PyPIは12月25日0時（UTC）頃に削除済みで、安全なのは1.1.4です。その時間帯にpip installやCIで取得した可能性がある環境は、lockfileを確認して鍵のローテーションを検討してください。",
+   "url": "https://libsentra.com/blog/trend-ai-ml-sdk-compromises-2026-12-25",
+   "date": "2026-12-25T22:04:05.964000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Devin Desktop v3.18.13：エージェントの変更だけを取り消せるように**",
+   "summary": "12月25日リリース。レビューバーで「Reject」しても、エージェントの編集だけが戻り、同じファイルで自分が書いた行は消えなくなりました。あわせてWindowsホストへのRemote SSH経由でDevin Localが起動するようになり、日本語IME入力時の文字化け・重複も修正。添付ファイルの一括削除も追加されています。",
+   "url": "https://www.havoptic.com/r/windsurf-3.18.13",
+   "date": "2026-12-25T22:04:05.347000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Ant Group、MITライセンスのマルチモーダルモデル「Ling-3.3-flash」を公開**",
+   "summary": "12月25日公開。総560BパラメータのMoEで、1トークンあたり実際に動くのは25B、コンテキストは100万トークンでテキスト・画像・動画入力に対応します。MITライセンスなので商用利用や自社サーバーへの組み込みに追加の許諾料は不要で、API課金を避けて手元で動かす選択肢が増えました。ただし重み自体は大きいため、動かすには相応のGPU環境が要ります。",
+   "url": "https://atlas.prashish.com/daily/2026-12-25",
+   "date": "2026-12-25T22:04:04.697000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "12月24日公開の画像＋テキスト対応モデルはコンテキスト約105万トークンで、OpenRouter価格は入力$0.035／出力$0.14（100万トークンあたり）。長文や画像を丸ごと渡す処理を、従来のフロンティアモデルよりずっと安く回せるようになりました。",
    "url": "https://tesseract.dev/reports/ai-models/2026-12/",
    "date": "2026-12-24T16:03:41.151000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Microsoft Agent Framework 1.29、OpenAI Agents SDK 0.28、Claude Agent SDK、Vercel HarnessAgent v2、Google ADK for Java 2.0が12月中旬に相次いで出揃い、実際にインストールして確認した検証記事です。大手各社が同じ時期にエージェント実行基盤を更新したことで、競争軸が「モデル性能」から「ハーネスと予算・権限管理」へ移りつつある流れが見えます。",
-   "summary": "",
-   "url": "https://assetledgerdaily.cyou/agent-frameworks-december-2026-installed-checked/",
-   "date": "2026-12-24T10:16:37.438000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "リポジトリのアーキテクチャ境界や不変条件、設計判断を型付きファイルに書き、コードと結び付けて機械的に検査できるようにするRust製OSSです。12月10日の公開後1週間で約500スター、npmは週約6,400ダウンロードまで伸び、日本の開発者の投稿が拡散のきっかけになった点も面白いところです。「Markdownのスープ」ではなく機械が検証できる仕様という切り口が、AIコーディング時代に刺さっています。",
-   "summary": "",
-   "url": "https://stringers.io/en/github/gh_0xff-ai__ael.html",
-   "date": "2026-12-24T10:16:36.735000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "12月22日のProduct Hunt AI部門で306票を集めて首位になった無料Chrome拡張で、RedditやTikTok、YouTube、Instagramの実際の口コミを商品ページ上に表示します。ECのレビューが広告やサクラで読みにくくなる中、買う前に生の声を横断して確認できる点が話題になっています。",
-   "summary": "",
-   "url": "https://makeaieverywhere.com/startups/ph/2026-12-22",
-   "date": "2026-12-24T10:16:35.919000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "TSMCとNYCUが単層MoS₂の上に0.42nmの酸化アルミニウム層を加え、電子の流れを保ちながらゲート制御を強めた研究が12月23日に紹介されています。シリコンの微細化が限界に近づく中で、原子1層級の材料を実用トランジスタに近づける一手として注目されています。",
-   "summary": "",
-   "url": "https://aisamosa.com/topics/breakthroughs/",
-   "date": "2026-12-24T10:16:35.207000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamに無料ゲーム8本が追加、最大16人協力の釣りゲームなど**",
-   "summary": "12月24日から、3対3サッカーTPS『Unbelievaboom!』、早期アクセスのアクションRPG『Pickle & Biscuit』、最大16人で遊べる『Fishpals』など8本が無料でダウンロードできます。冬セール中の出費を抑えつつ、年末に試せる新作が増えました。",
-   "url": "https://screenrant.com/steam-8-free-games-december-24-2026/",
-   "date": "2026-12-24T10:03:33.642000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**LLMの微調整はbfloat16の方が忘れにくい、最大16.3ポイント差**",
-   "summary": "重みや勾配、オプティマイザ状態をfloat32ではなくbfloat16で保持すると、テストした全ての本格SFT構成で元の技能の忘却が減り、新しい課題の精度を必ずしも落としませんでした。精度を下げることがメモリ節約だけでなく、既存能力を守る手段にもなる可能性を示しています。",
-   "url": "https://sciai.net/en/blog/2026-12-24-ai-tech-briefing/",
-   "date": "2026-12-24T10:03:32.910000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-S31搭載Featherボードが27ドル、Wi-Fi 6とThread／Zigbeeを小型基板に**",
-   "summary": "FeatherS31[D]は320MHzデュアルコアRISC-V、Wi-Fi 6、Bluetooth 5.4、802.15.4を52.3×22.9mmのFeather形式に収め、CircuitPythonをプリインストールしています。既存のFeather用アクセサリを活かして無線センサーやスマートホーム機器を試作しやすくなりますが、CircuitPythonのS31対応はまだアルファです。",
-   "url": "https://www.wevolver.com/article/esp32-s31-feather-board-separate-analog-supply",
-   "date": "2026-12-24T10:03:32.345000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**SVT-AV1 4.3.1は同じ画質でCPU負荷を削減、SVT-AV2も公開テスト開始**",
-   "summary": "今すぐ使えるAV1側は、4.2.0と比べて同じ圧縮効率で必要な処理量が減りました。次世代AV2は同画質でAV1より約30%少ないビットレートが目標で、Windows／Linux／macOS、x86-64／Arm64で試せますが、まだ再生環境はほぼありません。",
-   "url": "https://hardwaregeeks.com/2026/12/23/svt-av2-encoder-public-testing-av1-4-3-1/",
-   "date": "2026-12-24T10:03:31.683000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**AppFlowy Desktop 0.16.0、文書アウトラインと繰り返しテンプレートを追加**",
-   "summary": "エディタ右側に文書の見出し一覧が出るようになり、データベース用テンプレートを毎日・毎週・毎月・毎年で繰り返せるようになりました。Notion代替をローカル中心で使いたい人にとって、長いメモの移動と定例記録の作成が楽になります。",
-   "url": "https://fosshub.cn/en/daily/2026-12-24",
-   "date": "2026-12-24T10:03:31.083000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**OpenAI Agents SDK for Python 0.30.0、実行中のエージェントへ追加指示できるように**",
-   "summary": "RunInputQueueで追加入力や軌道修正を送れるようになり、推論期限後に再開するベータ機能も加わりました。長い作業を止めて最初からやり直さず、途中で方向を直せるようになります。ただし保存済み実行の互換性など挙動変更があるため、更新前に確認が必要です。",
-   "url": "https://aiagentnews.io/stories/openai-agents-sdk-for-python-0-30-0-adds-live-input-and-resumable-reasoning",
-   "date": "2026-12-24T10:03:30.432000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code 0.31.1、Telegram連携とセッションの持ち運びに対応**",
-   "summary": "12月24日公開の最新版で、管理型Telegramアダプタ、セッションのインポート／エクスポート、ACPセッションでのMCPイベント、永続的なGoal Stagesが加わりました。Apache-2.0でOpenAI／Anthropic／Gemini／QwenのAPIを使えるため、モデルを替えながら作業履歴を持ち運びやすくなります。",
-   "url": "https://agentradar.cc/blog/qwen-code-vs-codex",
-   "date": "2026-12-24T10:03:29.814000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Tencent Hy4.1 Flash、100万トークン文脈で入力約0.035ドル／100万トークン**",
-   "summary": "12月24日に公開されたテキスト・画像・動画入力対応モデルで、文脈は約102万トークン、Tencent Cloudでは入力0.50元・出力2.00元／100万トークンです。長い資料や動画をまとめて渡す処理を、かなり安く試せる選択肢が増えました。",
-   "url": "https://ai.gotry.io/news",
-   "date": "2026-12-24T10:03:29.116000+00:00"
   }
  ]
 }
