@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-26T10:16:24.935000+00:00",
+ "generated_at": "2026-12-26T16:03:40.693000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steam Deck人気上位10本がウィンターセール中、合計€142.25**",
+   "summary": "Valve公式のDeck週間プレイ上位から有料タイトル10本を集計すると、定価合計€285.67がセールで€142.25（約半額）になります。Slay the Spire 2が€18.39（-20%）、Hollow Knight: Silksongが€14.62（-25%）など。セールは2027年1月4日18:00 UTC（日本時間1月5日3:00）までです。",
+   "url": "https://everygamedeal.com/news/best-steam-deck-games-december-2026",
+   "date": "2026-12-26T16:03:40.693000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文「Titrate」：LLMエージェント評価の実行回数を約20%削減**",
+   "summary": "ベンチマークを全部回さなくても、どこで止めれば誤差が許容範囲に収まるかを適応的に決める手法です。6ベンチマークで、同じ予算なら平均絶対誤差を最大30%削減し、4ポイント許容時のカバレッジは91〜97%。評価にかかる時間とAPI費用を、精度を大きく落とさずに削れる可能性があります。",
+   "url": "https://newshot.cc/article/20261226/titrate-evaluating-llm-agents-with-fewer-executions",
+   "date": "2026-12-26T16:03:39.846000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Raspberry Pi Zero WがESP32と直接通信できる「RPINOW」**",
+   "summary": "追加のUSBドングルや中継用ESP32なしで、Pi Zero W内蔵Wi-FiチップだけでESP-NOWの送受信ができるようになりました。ESP-NOW v2で最大1,470バイト、Pi側は標準ライブラリのみのPythonモジュールです。ただし通常Wi-Fiとは同時利用できず、ドライバパッチの自前ビルドが必要な実験的プロジェクトです。",
+   "url": "https://techmadesimple.net/posts/raspberry-pi-zero-w-esp32-esp-now-rpinow-no-router-dongle",
+   "date": "2026-12-26T16:03:39.106000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Duplicati 2.4.2.102（Canary）、zstd圧縮時の無駄な再圧縮を修正**",
+   "summary": "すでに圧縮済みの.zipなどがさらに圧縮され、よく縮むzstdデータではボリュームが何度もコンパクト化されてしまう問題への対処が入りました。バックアップ先の容量と処理時間を無駄に食っていたケースが減ります。Canary版なので、試す場合はテスト環境からどうぞ。",
+   "url": "http://forum.duplicati.com/t/release-2-4-2-102-canary-2026-12-26/23221",
+   "date": "2026-12-26T16:03:38.379000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**SparkyOS onUSB 2026.12、anacronのバックドア修正入り**",
+   "summary": "USBメモリからそのまま起動できるDebian系Linuxの新版で、12月24日に公表されたanacronのサプライチェーン問題（CVE-2026-159651、CVSS 7.0）への修正版2.3-53.1を収録。カーネルも7.3.9に上がり、UEFI版約4.44GB／BIOS版約4.56GBで、署名ファイル付きで検証してから使えます。",
+   "url": "https://www.linuxcompatible.org/story/sparkyos-onusb-202612-debian-downloads-now-with-anacron-backdoor-security-fix/",
+   "date": "2026-12-26T16:03:37.648000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**MinerU 4.5.4が公開、PDFをMarkdown/JSON化**",
+   "summary": "複雑なPDF・スキャン・Office文書を、LLMやRAGにそのまま渡しやすいMarkdown/構造化JSONへ変換できるPythonツールです。Python 3.11〜3.14に対応し、ローカル文書ライブラリやエージェント向けCLIも同梱。論文やマニュアルを手作業で整形する手間を減らせます。",
+   "url": "https://hotrepo.ai/opendatalab/MinerU",
+   "date": "2026-12-26T16:03:36.822000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code v0.32.0、Skillsの読み込み方式が変更**",
+   "summary": "CLI・Desktop・SDKが同時更新され、インストール済みSkillsを毎ターン複製せず、その場で実行する方式になりました。セッションの受け渡しや復旧、読み取り専用のAsk AIドロワーも追加され、長い作業を中断・再開しやすくなります。ただしSkills周りは破壊的変更なので、拡張を使っている人は更新前に確認を。",
+   "url": "https://vibecoding.inc/articles/qwen-code-cli-v0-32-0-ships-breaking-skills-change-and-swarm-runtime",
+   "date": "2026-12-26T16:03:35.950000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**NVIDIA、4Bの小型モデル「Dory 2.0」を公開**",
+   "summary": "大きなモデルを買い替えなくても、推論時のループ回数を増やすだけで精度を上げられるのがポイントです。4ループでAIME25は74.8→94.6、SWE-bench Verifiedは47.1→65.5まで伸び、256kトークンの文脈に対応。BF16/NVFP4/GGUFの重みが公開され、手元の環境で「速さと賢さ」を後から調整できます。",
+   "url": "https://toolsift.ai/llm-news/2026-12-26/",
+   "date": "2026-12-26T16:03:35.131000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "グラフィックス性能を理由に、ValveのSteam Deck互換性評価がVerifiedからUnsupportedへ下がりました。ウィンターセールで半額の34.99ドル（1月4日まで）ですが、Deckで遊ぶつもりなら購入前に無料のFree Starter Packで動作確認するのが安全です。Steam Machine向けのVerified評価は別に残っています。",
    "url": "https://lifeofbond.com/007-first-light-steam-deck-unsupported/",
    "date": "2026-12-25T04:04:50.230000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**臨床AIエージェント、間違った「同僚の意見」に引っ張られる**",
-   "summary": "複数エージェントで症例を検討させる実験では、誤った回答を2人のピアや偽のシステム警告が支持すると結論が大きく変わり、医学試験で正答率が38ポイント動いたと報告されています。マルチエージェント構成では、合意の取り方自体を検証しないと精度が崩れる可能性があります（コード公開あり）。",
-   "url": "https://zhidaily.com/en/issues/2026-12-25/924b70e4ce7b/",
-   "date": "2026-12-25T04:04:49.542000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-S31搭載FeatherS31[D]が27ドルで出荷開始**",
-   "summary": "320MHzデュアルコアRISC-V、16MBフラッシュ＋16MB PSRAM（従来FeatherS3[D]のPSRAMの2倍）、Wi-Fi 6、Bluetooth 5.4、Thread／Zigbee対応の802.15.4を搭載。ESP32-S3世代から、無線とメモリに余裕のある試作へ移りやすくなります。10個セットは1個25.50ドルです。",
-   "url": "https://circuitdigest.com/news/unexpected-maker-feathers31d-launches-at-27-what-esp32-s31-adds-over-esp32-s3",
-   "date": "2026-12-25T04:04:48.861000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**圧縮率ランキングの読み方：Cubrimが実測値を更新**",
-   "summary": "Cubrim 0.3.2は公開コーパスで、Canterburyではbrotliより26.4%小さい361,193B、Silesiaではxzより18.3%小さいアーカイブを作ったと報告。ただし研究系のpaq8pxにはサイズで及ばず、復元時間とのトレードオフも明記されています。保存容量を優先するか速度を優先するかで選び分けられます。",
-   "url": "https://cubrim.com/en/blog/articles/how-to-read-a-compression-ranking",
-   "date": "2026-12-25T04:04:48.104000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Kali Linux 2026.4、GNOME 51と新ツール5種を搭載**",
-   "summary": "四半期版2026.4が公開され、GNOME 51、Linux 7.2.15、148件のパッケージ更新が入りました。TLS等を解析するcryptolyzerやGPU描画エディタzeditorなど5ツールが追加され、NetHunterでは一部スマホの内蔵無線でUSBアダプタなしの無線注入も進んでいます。",
-   "url": "https://www.linuxcompatible.org/story/kali-linux-20264-ships-with-gnome-51-and-5-new-pentest-tools/",
-   "date": "2026-12-25T04:04:47.456000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PyMilvus 3.0.7、乗っ取られた3.0.6の安全な置き換え版**",
-   "summary": "Milvusの公式Pythonクライアントに、悪意ある3.0.6を置き換えるセキュリティ版3.0.7が出ました（Python 3.9以上、Milvus 3.0向け）。3.0.6を入れた環境はそのまま使わず、3.0.7へ更新してロックファイルやキャッシュも確認してください。",
-   "url": "https://vinish.dev/pymilvus-3-0-7-security-release-compromised-pypi-package",
-   "date": "2026-12-25T04:04:46.718000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Mistral Vibe、モデルそのままでコーディング性能が向上**",
-   "summary": "Mistral AIがVibeのコーディングエージェント側（ハーネス）を更新しました。モデルの重みは変えずに、Artificial Analysis Coding Agent IndexでNanoが31→42、Flashが43→47へ上昇。利用者はモデルを乗り換えなくても、より難しい作業を任せやすくなります。",
-   "url": "https://xnews.0xenzyme.dev/en/Daily/2026-12-25-x-ai-daily/",
-   "date": "2026-12-25T04:04:46.111000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Kling 4.5 Preview、1回で最大45秒の動画生成に対応**",
-   "summary": "台詞・音楽・効果音入りのステレオ音声までまとめて生成でき、Kling AI加入者と外部APIから利用できます。料金は1分あたり14.76ドルで、Artificial Analysisのテキスト→動画／画像→動画ランキングではどちらも1位とされています。",
-   "url": "https://12pb.com/en/news/ai-daily-2026-12-25",
-   "date": "2026-12-25T04:04:45.559000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Microsoftの研究者が発表した、AIコーディングエージェントが作業を一時停止して自分自身の制御ソフトウェア（ハーネス）を書き換えられる実験的フレームワークです。プロンプト規則や実行ロジック、障害対応ツールを途中で改良でき、4時間のベンチマークでは最強ベースラインの1.54倍を上回る1.70倍の高速化を記録しました。固定された枠組みで動く従来型と違い、エージェントが自分の働き方自体を最適化する方向性が注目されています（本番向けの安全策はまだ不足と明記されています）。",
-   "summary": "",
-   "url": "https://catamist.com/articles/microsoft-researchers-introduce-boxbox-framework-for-self-modifying-ai-agents",
-   "date": "2026-12-24T22:16:34.753000+00:00"
   }
  ]
 }
