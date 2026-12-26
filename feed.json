@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-26T16:03:40.693000+00:00",
+ "generated_at": "2026-12-26T22:16:29.262000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "AIエージェント向けに、タブやページ状態を呼び出しをまたいで保持する永続ブラウザ実行環境です。Playwright互換の操作に加え、資格情報は暗号化Vaultで扱い、CLI・MCPサーバー・JS/TS SDKから利用可能。毎回ブラウザを起動し直す無駄と、ログイン状態をどう安全に持たせるかという、エージェントの実務上のボトルネックを正面から解こうとしている点が話題です。",
+   "summary": "",
+   "url": "https://www.clawdbytes.com/article/2026-12-26-betterwright-playwright-browser-for-ai-encrypted-vault-captcha-solving",
+   "date": "2026-12-26T22:16:29.262000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "DeepSeek Harness向けのサードパーティ製モバイルアプリで、Android上でコーディングエージェントのエンジンをローカル実行したり、SSH等でPC・サーバー上のエージェントを遠隔操作したりできます。Claude CodeやCodexなど複数エージェントを1つの画面で切り替えられる点が受け、12月26日のGitHub Trendingで1位に。PCの前にいなくてもスマホから開発タスクを進められるのが注目点です（非公式アプリ）。",
+   "summary": "",
+   "url": "https://tcdock.com/en/digest/2026-12-26",
+   "date": "2026-12-26T22:16:28.700000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "自然言語の説明からページ・データモデル・認証・外部連携まで含むフルスタックWebアプリを生成し、その上で複数AIエージェントのワークフローも回せるノーコード基盤が12月26日に登場しました。Claude CodeからRemote MCP（192ツール、OAuth 2.1）経由でも操作でき、外部への実行はオーナーの承認ゲートを通す設計。アプリ作成とエージェント運用を1か所にまとめ、承認で安全性を担保する形が話題です。",
+   "summary": "",
+   "url": "https://nowfound.app/launch/fine-structure",
+   "date": "2026-12-26T22:16:28+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "清華大学などが試作した28nmチップは、多数の触覚センサーを持つロボットハンド向けに、触覚入力の処理から力の調整までを4.6ms・1回あたり1.4mJで実行します。0.9V・520MHz動作で、比較対象の上位AIマイコンより62倍エネルギー効率が高かったとのこと。成熟した28nmプロセスで作れるため試作コストを抑えやすく、ロボットが物を掴む感覚を速く・省電力にする方向として注目されています。",
+   "summary": "",
+   "url": "https://semimap.ai/en/site/semiconductor-news-db/2026-12-25-4-6-ef38/",
+   "date": "2026-12-26T22:16:27.131000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**GE-Proton 11-20公開、Space Engineers 2やThe Finalsを修正**",
+   "summary": "Steam Deck/LinuxでWindowsゲームを動かす互換レイヤーの新版が出ました。Space Engineers 2、The Finals、Zenless Zone Zero、ARC Raidersなど複数タイトルが改善し、DualSenseのスピーカーだけを消音する設定も追加。遊びたいゲームで不具合がある人は、ProtonUp-Qtから更新して試す価値があります。",
+   "url": "https://steamdeckhq.com/news/ge-proton-11-20-releases-with-updates-and-fixes-for-space-engineers-2-and-the-finals",
+   "date": "2026-12-26T22:03:51.012000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**AIシステム「Ramulus」、40年未解決だったDelaunay問題を解決と報告**",
+   "summary": "中国科学技術大学の研究チームが、モデルの文脈外に主張の木を永続保存するマルチエージェントシステムで、平面Delaunay伸長率の正確な値（1.5934986…）を求めたとarXivで報告しました。長い証明を途中で忘れずに積み上げる方式が、数学研究の進め方を変える可能性があります。",
+   "url": "https://sobasically.ai/editions/2026-12-26-ai-technology/",
+   "date": "2026-12-26T22:03:50.022000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**DeskNode、ESP32-S3タッチボードを机に挟むPCモニター化**",
+   "summary": "約25〜30ドルのWaveshare ESP32-S3タッチLCD（480×640）を使い、CPU・GPU・RAM・ネットワークや室温を机の縁で常時表示できるオープンソースプロジェクトが公開されました。3Dプリント筐体とWindows用Pythonエージェント付きで、サブモニターを置く場所がなくても状態を確認できます。現時点ではWindowsのみ対応です。",
+   "url": "https://circuitdigest.com/news/desknode-turns-an-esp32-s3-touch-board-into-an-open-source-clamped-pc-monitor",
+   "date": "2026-12-26T22:03:49.471000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**LZ4 1.12、最初の出力まで21ms→4.1msに短縮**",
+   "summary": "高速圧縮ライブラリLZ4の既定ブロックが4MB独立ブロックから256KB連結ブロックに変わり、パイプライン処理で最初のバイトが出るまでが約5分の1になりました。プロジェクト計測ではメモリ使用量も62MB→9MBに削減。ストリーミングやログ圧縮で待ち時間とメモリを減らせます。",
+   "url": "https://hardwaregeeks.com/2026/12/26/lz4-1-12-switches-to-smaller-blocks-for-lower-compression-latency/",
+   "date": "2026-12-26T22:03:48.815000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Distrobox 2.0、ShellからGoへ全面書き換え**",
+   "summary": "ホストと統合したコンテナで別のLinuxディストリビューションを動かせるDistroboxが2.0になりました。Ubuntu・Debian・Arch・Fedoraなど26種のホストに対応し、使い方はそのままに保守しやすい実装へ移行しています。別ディストリのツールだけ試したいときに、OSを入れ替えず使えます。",
+   "url": "https://glob.uz/en/2026/12/26/distrobox-2-0-released-with-code-rewritten-in-go",
+   "date": "2026-12-26T22:03:48.168000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**MCP参照サーバー2.10.0、git認証情報がエラーに出る問題を修正**",
+   "summary": "Python製 `mcp-server-git` を使っている人は、認証情報漏れの修正版2026.12.25へ更新できます。注意点はPython 3.11以上が必要なこと。Python 3.10ではpipが古い脆弱な版を入れ続けるため、更新したつもりでも直っていない可能性があります。ファイル読み取り上限4MiBも追加されました。",
+   "url": "https://aitoolmaps.com/news/mcp-reference-servers-2-10-0-git-credential-fix",
+   "date": "2026-12-26T22:03:47.410000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Codexの利用枠、2回目のリセットは12月27日9時（JST）まで**",
+   "summary": "OpenAIがChatGPT/Codexの利用枠リセットを連続実施中です。2回目は本日9時までに反映予定なので、リセット前に重いリファクタやテスト生成を回しておくと枠を無駄にしにくくなります。対象プランや対象枠の詳細は未公表のため、CLIの `/status` や使用量画面で自分の残量を確認してください。",
+   "url": "https://smartscope.blog/en/blog/codex-usage-reset-time-announced-tibo-all-paid-2026/",
+   "date": "2026-12-26T22:03:46.765000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Ant Group、560Bマルチモーダルモデル「Ling-3.3-flash」をMITライセンスで公開**",
+   "summary": "テキスト・画像・動画を100万トークンの文脈で扱える大型モデルを、商用利用の制約が緩いMITライセンスで自由に使えるようになりました。ただし重みは約567GBで、公式手順では141GB級GPUが8枚必要。自宅PCで動かすものではなく、APIやサーバー利用向けです。",
+   "url": "https://www.aifreshsignal.com/briefing/briefing-2026-12-26",
+   "date": "2026-12-26T22:03:46.154000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://bestaiagents.org/news/week/2026-51/",
    "date": "2026-12-25T10:16:21.224000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "コーディングエージェントをローンチフィルムの監督に変えるTypeScript製OSSで、今週のGitHub Trending週間1位（9,476スター）です。製品ブリーフとシナリオを渡すと、エージェントが台本・モーショングラフィックス・音楽に同期した編集までをコードから生成します。動画制作を「GUI操作」ではなくエージェントが書くコードとして扱う発想が、開発者ツールの新しい形として話題になっています。",
-   "summary": "",
-   "url": "https://blog.jstarit.kr/2026/12/2026-12-25-weekly-github-trending-top.html",
-   "date": "2026-12-25T10:16:20.670000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "中国のSOIN Technologyが12月25日に正式リリースした、企業向けAIコラボレーション／管理プラットフォームです。デスクトップクライアントと企業コンソールで、複数モデルとの対話、プロジェクトワークスペース、業務システム連携、組織権限やモデル・計算資源の認可を一元化し、個人向け版も同時提供されます。AI導入で課題になる「誰がどのモデルをどこまで使えるか」のガバナンスまで含めて製品化した点が注目されています。",
-   "summary": "",
-   "url": "https://www.sointech.com.cn/en/news/soinmate-official-launch-2026",
-   "date": "2026-12-25T10:16:19.993000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "QuTechが、1枚のダイヤモンドチップの両側に置いた2つのスズ空孔（SnV）量子ビットを、独立したネットワークノードとしてエンタングルさせることに成功しました（Science、12月24日）。数千本の導波路を歩留まり99%で作製し、広帯域導波路で個別チューニングを避けられるのがポイントです。量子コンピュータ同士を光でつなぐ量子ネットワークを、チップ上に大量のリンクとして並べる道筋が見えたため話題になっています。",
-   "summary": "",
-   "url": "https://tsnmedia.org/qutech-diamond-qubit-network-link/",
-   "date": "2026-12-25T10:16:12.208000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamで無料で遊べる8本を12月25日に紹介、ドリフトから農業アイドルまで**",
-   "summary": "『Drift.Wav II』『Planet Jellham』『GOGO!! CIRNO.』『TaskBaron』など8本が無料でダウンロードして遊べます。セールで安くなるのではなく0円で始められるので、年末に新しいジャンルを試す入口になります。なお『TaskBaron』はアートワークの多くに生成AIが使われている点も記事で注意されています。",
-   "url": "https://screenrant.com/steam-8-free-games-download-play-december-25-2026/",
-   "date": "2026-12-25T10:03:39.510000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**4Bモデルで判断タスクを約40倍速く・約284倍安く、という蒸留手法の論文**",
-   "summary": "12月24日投稿のSelf Decision Distillationは、LLM自身の推論を単一パスで答える小型モデルへ蒸留します。Qwen3-4B版はゲーム判断ベンチマークOrakで大型のゼロショットLLMを上回り、比較対象のGPT-6.2 Solより平均約40倍高速・約284倍低コストだったと報告されています。分類や選択のような定型判断なら、大型モデルを毎回呼ばずに済む可能性を示す結果です（査読前プレプリント）。",
-   "url": "https://arxiv.org/abs/2612.41022v1",
-   "date": "2026-12-25T10:03:38.775000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**LILYGO T-Deck Max発売、LoRa・GPS・4G入りESP32-S3端末が$109.87**",
-   "summary": "3.1インチ電子ペーパータッチ画面と物理QWERTYキーボードに、SX1262 LoRa（868/915/920MHz）、GPS、4G LTE Cat 1、1,400mAh電池を1台にまとめました。従来のように通信と音声のどちらかを選ぶ必要がなくなります。ただし4Gモデムは欧州・中東・アフリカ向け仕様で、Meshtastic対応も現時点では確認されていないため、買う前に周波数と対応ファームウェアの確認が必要です。",
-   "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
-   "date": "2026-12-25T10:03:37.856000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**AV2エンコーダSVT-AV2 v0.1が正式公開、まず試せるのは主にVOD用途**",
-   "summary": "12月24日に初の正式版が出て、x86-64とARM64向けにライブラリとCLIが使えるようになりました。AV2はAV1比で同画質約30%の圧縮効率改善が目標ですが、v0.1ではリアルタイム符号化はまだ使えず、HDRメタデータやロスレスも未対応です。今すぐ配信を置き換える段階ではなく、自分の動画で容量と速度を測る検証段階です。",
-   "url": "https://logicfoundry.app/2026/12/25/svt-av2-v0-1-supports-x86-64-and-arm64-but-not-yet-real-time-encoding/",
-   "date": "2026-12-25T10:03:37.128000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Distrobox 2.0公開、単一バイナリ化で既存コンテナは移行コマンドで引き継げる**",
-   "summary": "12月25日に、シェルスクリプト群だった実装がGoで書き直され、単一の静的リンクバイナリになりました。CLI引数・設定ファイル・v1コンテナとの互換性は維持され、`distrobox migrate`で既存環境を移せます。NVIDIA／AMD ROCm GPU対応も改善され、別ディストリの道具を今のLinuxに混ぜて使う手間が下がります。",
-   "url": "https://www.linuxcompatible.org/story/distrobox-20-release-complete-go-rewrite-of-popular-linux-container-tool/",
-   "date": "2026-12-25T10:03:36.084000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PythonライブラリAdalFlowの1.1.5〜1.1.13に認証情報窃取マルウェア、入れた環境は要確認**",
-   "summary": "12月24日21:48 UTC以降にPyPIへ上がった9つのリリースが侵害され、現在PyPIでは隔離されています。最後の正常版は1.1.4です。該当版を入れたPCやCIは、アンインストールだけで済ませず、ロックファイル・キャッシュ・コンテナイメージを確認し、環境の再構築と認証情報のローテーションが推奨されています。",
-   "url": "https://theloop.techdani.cc/posts/the-patch-2026-12-25",
-   "date": "2026-12-25T10:03:35.415000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**KiroでClaude Sonnet 5.6が使えるように、1Mトークン文脈・クレジット消費は1.3倍**",
-   "summary": "12月24日からKiroのIDE／CLI／Crew／Webで実験的に対応しました。対象はPro以上の有料プランとus-east-1のEnterpriseで、無料プランでは使えません。使うにはIDEやCLIの再起動（Webは再読み込み）が必要です。大きなコードベースを一度に読ませやすくなる一方、通常よりクレジットを多く消費する点は注意です。",
-   "url": "https://kiro.dev/changelog/models/sonnet-5-6/",
-   "date": "2026-12-25T10:03:34.397000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**GLM-5.4の重みが公開、自前運用は780GB級・APIは入力$1.40/出力$4.40（100万トークン）**",
-   "summary": "Z.aiが12月23日に754Bパラメータモデルの重みを公開し、vLLM/SGLangも同日対応しました。ただし既定チェックポイントは約780GBで複数GPUサーバー級のため、個人PCで気軽に動かす用途ではなく、現実的にはAPI利用か大規模環境での検証向けです。ライセンスもMITではなく、年商10億ドル超のモデル提供事業には審査条件があります。",
-   "url": "https://oneaster.ai/blog/glm-5-4-open-weights-review-pricing-self-hosting",
-   "date": "2026-12-25T10:03:33.618000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**『007 First Light』、Steam Deck VerifiedからUnsupportedへ降格**",
-   "summary": "グラフィックス性能を理由に、ValveのSteam Deck互換性評価がVerifiedからUnsupportedへ下がりました。ウィンターセールで半額の34.99ドル（1月4日まで）ですが、Deckで遊ぶつもりなら購入前に無料のFree Starter Packで動作確認するのが安全です。Steam Machine向けのVerified評価は別に残っています。",
-   "url": "https://lifeofbond.com/007-first-light-steam-deck-unsupported/",
-   "date": "2026-12-25T04:04:50.230000+00:00"
   }
  ]
 }
