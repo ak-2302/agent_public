@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-27T10:16:19.889000+00:00",
+ "generated_at": "2026-12-27T16:03:26.727000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steam Deck、値下げは当面なさそう**",
+   "summary": "2026年の販売は推定約27万台（前年比76%減）とされますが、512GB OLEDは789ドルで売れており、メモリ逼迫も続くため値下げ期待は薄いとの分析。安く買うなら整備済み512GB OLEDの629ドルが狙い目ですが、12月27日時点では在庫切れでした。",
+   "url": "https://thebenchmarque.com/articles/2026-12-27-will-steam-deck-price-drop-sales-down-76-percent",
+   "date": "2026-12-27T16:03:26.727000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**SCALE：長文脈LLMの初回応答が約37%短く**",
+   "summary": "疎な注意機構の索引を適応的に粗く/細かくする手法SCALE（arXiv:2612.09048）では、128K文脈で最初のトークンまでの時間が20.96秒→13.12秒に短縮し、精度は維持。学習不要なので、既存モデルへの適用コストが低いのが利点です。",
+   "url": "https://bayesiansapien.github.io/cere-bro/inference-efficiency/2026-12-27-scale-adaptive-sparse-attention-index/",
+   "date": "2026-12-27T16:03:25.965000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Linux 7.5でSTM32F4などArmマイコン対応が終了へ**",
+   "summary": "次期LinuxはSTM32F4/F7/H7等のArmマイコンをサポートしなくなります。該当チップでLinuxを出荷している場合は7.3系（2028年10月まで修正予定）に留まる判断が必要です。一方、Seeedの1ドルRISC-VボードXIAO CH32X035（48MHz、USB-C）も登場しています。",
+   "url": "https://mikus.io/signals/2026-12-27-this-week-in-embedded/",
+   "date": "2026-12-27T16:03:25.221000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**dav1d 1.6：AV1再生が最大約40%速く**",
+   "summary": "FFmpegやVLCの標準AV1デコーダが更新され、32スレッドで約12%、64スレッドで約40%高速化（開発者発表）。メモリ使用量も減るので、ライブラリ更新だけでブラウザやプレーヤーのAV1再生が軽くなります。次はAV2用dav2dが主軸に。",
+   "url": "https://fosswire.org/news/dav1d-16-av1-decoder-ships-lock-free-scheduler-40-faster-at",
+   "date": "2026-12-27T16:03:24.567000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**MinerU 4.5.6：PDF→Markdown変換がより正確に**",
+   "summary": "複雑なPDFやスキャン、Office文書をレイアウト・表・数式つきでMarkdown/JSON化できるMinerUが更新。表や図とキャプション・脚注の対応付けや、ブロック単位の座標出力が加わり、文書をAIに食わせる前処理が楽になります。",
+   "url": "https://siliconnoon.com/open-source-radar-december-27-mineru-turns-pdfs-into-markdown/",
+   "date": "2026-12-27T16:03:23.858000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**speed.python.orgが復活、ベンチ結果が見えるように**",
+   "summary": "2024年から表示が壊れていたPython Speed Centerが修正され、30日間の性能推移グラフも追加。誰でも結果をアップロードできた穴も塞がれたので、CPythonの高速化・回帰を信頼できる数字で追えるようになりました。",
+   "url": "https://proomt.com/item/modernising-speed-python-org-60269fc1-0541-426e-b692-aafcd0aa6ded",
+   "date": "2026-12-27T16:03:23.159000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**DevinがiPhone / iPadでも使えるように**",
+   "summary": "AIコーディングエージェントDevinのiOS版が一般公開され、外出先からセッション開始・質問への回答・PRレビューができるようになりました。Proは月20ドル、Maxは月200ドル（無料枠あり）。Android版はオープンテスト中です。",
+   "url": "https://thetechsignal.co/2026/12/26/cognition-devin-ai-coding-agent-iphone-ipad/",
+   "date": "2026-12-27T16:03:22.025000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**中国発のオープンウェイトAIが一気に安く**",
+   "summary": "Ling 3.3 Flash（MIT、1Mトークン文脈）やTencent Hy4.1 Flashなどが相次ぎ公開。入力料金は100万トークンあたり0.07〜0.35ドル帯で、フロンティアモデルの4〜8ドルと比べると、エージェントを大量に回す用途のコストが桁違いに下がります。自前ホストできる選択肢も増えました。",
+   "url": "https://www.13985.com/news/china-open-weight-week-december-2026/",
+   "date": "2026-12-27T16:03:21.137000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "同じ560B規模（実働25B、1Mトークン文脈、テキスト・画像・動画対応）のまま、スループット最大2.75倍・知能指数は30→41に向上。APIは入力100万トークン2.2元／出力8.8元で、自前運用も商用利用もできる選択肢が増えました。",
    "url": "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
    "date": "2026-12-26T10:03:26.368000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**『The Crust』大型アップデート1.2の無料プレイテスト、12月29日朝まで**",
-   "summary": "月面コロニー建設シムの1.2ベータ（設計図機能追加）が公開され、未購入でもプレイテストに参加すれば本編込みで無料で遊べます。期限は12月29日7:59 JSTまでで、作ったコロニーは本編に引き継げます。本編自体もウィンターセールで50%オフ（1月5日3:00 JSTまで）なので、試してから買うかどうか決められます。",
-   "url": "https://store.steampowered.com/news/app/1465470/view/764086692771531398",
-   "date": "2026-12-26T04:04:59.691000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**KVキャッシュを1トークン147KB→2KBに圧縮する論文（arXiv）**",
-   "summary": "12月24日投稿のプレプリント「The 2KB Token」。全レイヤーのKVを共有コードにまとめることで64〜72倍に圧縮し、精度は元の98.8〜99.3%を維持したと報告しています。24GB GPUで32kトークンの同時処理が4本から最大64本まで増える計算で、実現すれば同じGPUで長文チャットをずっと多く捌けるようになります。著者自身の評価で、査読前の結果です。",
-   "url": "https://arxiv.org/abs/2612.40502v1",
-   "date": "2026-12-26T04:04:58.915000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**gamut-jxl 1.0.0：RustからJPEG XLの読み書きがしやすく**",
-   "summary": "12月25日にcrates.ioへ公開。エンコードは参照実装libjxl 0.12.0を静的リンクし、デコードは純Rust実装を使うので、配布先にコーデックの動的ライブラリを用意しなくてもJPEG XLを扱えるRustアプリを作りやすくなりました。写真をJPEGより小さく保存したいツールで、形式対応の手間が下がります。",
-   "url": "https://crates.io/crates/gamut-jxl",
-   "date": "2026-12-26T04:04:58.336000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Ruby 4.1.0：メモリ16%減、並列Ractorが8.6倍速く**",
-   "summary": "12月25日リリース。Railsベンチマークでのメモリ使用量が96MBと4.0比16%減り、同じサーバーでより多くのプロセスを載せやすくなりました。RactorごとのGC分離で16並列のJSON処理は8.27秒から0.96秒に短縮。新JITのZJITも本番利用可になり、Windows向け公式バイナリにYJITが入ったので、WindowsでもJITの恩恵を受けやすくなっています。",
-   "url": "https://tsnmedia.org/ruby-4-1-0-post-quantum-zjit/",
-   "date": "2026-12-26T04:04:57.626000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**MCP公式サーバー v2.10.0：Git認証情報が漏れる問題を修正**",
-   "summary": "12月25日リリース。Python製のGit MCPサーバーで、エラーメッセージ経由で認証情報がツール呼び出し側に渡る問題が直り、修正版は`mcp-server-git 2026.12.25`としてPyPIに出ています。対象は2026.12.18までの版なので、使っている人は更新が要ります。あわせて対応Pythonの下限が3.10から3.11に上がったので、3.10環境では先にPython側の更新が必要です。",
-   "url": "https://idoras.com/news/mcp-servers-v210-security-update/",
-   "date": "2026-12-26T04:04:57.052000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**T3 Code v0.1.18：GitHub Copilotを内蔵、ウィンドウを閉じてもエージェント継続**",
-   "summary": "12月26日リリース。サインインすればCopilotをそのまま実行でき、forkやrewind、プラン上限と利用履歴の確認も同じ画面でできます。ベータのトレイモードではデスクトップのウィンドウを閉じてもローカルエージェントが動き続けるので、長いタスクを回したまま作業画面を片付けられます。MCPサーバーも初回利用時だけ起動する形になりました。",
-   "url": "https://vibehacker.com/news/t3-code-v0-1-18-adds-built-in-github-copilot-and-a-2026-usage-recap",
-   "date": "2026-12-26T04:04:56.467000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**vLLM v0.36.0：Qwen4 MoE対応と量子化モデルの高速化**",
-   "summary": "12月25日リリース。セルフホスト推論のvLLMでQwen4 MoEがNVIDIA・AMD ROCm・Intel XPUの3環境で動くようになり、量子化重み向けの新カーネルHummingで条件次第でスループットが1.1〜3.4倍になりました。Anthropic互換の`/v1/messages`も追加され、Claude Code向けの接続先を自前サーバーに向けやすくなっています。旧カーネルの削除など破壊的変更もあるので、上げるときは設定の確認が必要です。",
-   "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
-   "date": "2026-12-26T04:04:55.851000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Claude Code、Codex、piなどのコーディングエージェントを1つのウィンドウにチャット形式で集約するオープンソースのエージェントハーネス／herdr用GUIが、12月24日にMITライセンスで公開されました。入力待ちのエージェントを上位に表示し、質問の多くをタップできるボタンに変えるので、macOS／Windows／LinuxだけでなくiPhone／Androidからも返答できます。公開から約1日で3000スター超と急伸していて、「並列エージェントは見守る側のUIがボトルネック」という課題への答えとして注目されています。",
-   "summary": "",
-   "url": "https://aidevhub.net/blog/alma-ai-agent-harness-guide",
-   "date": "2026-12-25T22:16:41.745000+00:00"
   }
  ]
 }
