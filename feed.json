@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-26T22:16:29.262000+00:00",
+ "generated_at": "2026-12-27T04:05:12.466000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『Avatar Legends: The Fighting Game』新ファイターTagahの無料配布は今日12月27日まで**",
+   "summary": "通常$6.99のキャラクターパック（Tagah＋カラー10種＋専用HUD）が、期間内に受け取れば永久に保持できます。本編はウィンターセールで33%オフの$20.09（1月4日まで）。終了時刻が明示されていないので、持っている人・買う予定の人は今日中に受け取るのが安全です。",
+   "url": "https://quickplayworld.online/blog/avatar-legends-the-fighting-game-makes-tagah-free-until-december-27/",
+   "date": "2026-12-27T04:05:12.466000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LLM推論を軽くする論文3本（arXiv、12月26日）：KVキャッシュや重みの扱いを工夫**",
+   "summary": "注目は「Godwit」で、生成が進むにつれて不要になるモデル重みを解放し、その分をKVキャッシュに回す手法です。Qwen3-8Bでは生成可能な長さが36,864トークン分延びたと報告され、同じメモリのGPUでより長い回答を出せる可能性を示しています。ほか、疎な注意機構のSIEVEと2ビット量子化のGLUQuantも同日公開。いずれも査読前のプレプリントです。",
+   "url": "https://tiwen.com/news/en/tech/news-261226-48269.html",
+   "date": "2026-12-27T04:05:10.948000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**VIEWE DeskNob：画面付きスマートノブが$49.99から、ESP32-S31搭載**",
+   "summary": "12月26日発売情報。2.1インチ円形タッチスクリーン、Wi-Fi 6、Bluetooth 5.4、Zigbee/Thread、16MB PSRAM/フラッシュ、マイク・スピーカー、750mAhバッテリーを備え、自分でプログラムして照明や音量などの操作盤にできます。ただしESP32-S31のソフト対応はまだ発展途上で、触覚フィードバック用部品は未実装なので、完成品ではなく開発素材として見るのが安全です。",
+   "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+   "date": "2026-12-27T04:05:10.094000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Dartのarchive 4.8系：ZIP内のzstd/xz圧縮エントリを読み書き可能に**",
+   "summary": "12月26日にセキュリティ修正版4.8.3が出ました。4.8.0からはZIPの中のzstd（方式93）とxz（方式95）で圧縮されたエントリを展開でき、逆にその方式で書き込むこともできます。Flutter/Dartアプリで、より小さいzstd圧縮ZIPを配布・受け取りできるようになり、tarのスパースファイル読み取りもlibarchive互換に近づきました。",
+   "url": "https://packagetrack.dev/pub/archive",
+   "date": "2026-12-27T04:05:09.486000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**rqlite v10.11.0：SQLiteクラスタの負荷を管理画面で30分分確認可能に**",
+   "summary": "12月24日リリース。各ノードのWebコンソールにMonitoringタブが追加され、リクエスト負荷やRaftの性能、メモリ使用量の推移を設定なしで見られます。OTLP形式のメトリクス出力にも対応したので、既存の監視基盤へそのまま流してアラートを組めるようになりました。HTTP API経由のDB最適化も追加されています。",
+   "url": "https://newreleases.io/project/github/rqlite/rqlite/release/v10.11.0",
+   "date": "2026-12-27T04:05:08.821000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**datasette-sparklines 0.1：JSONの数値配列が表の中で小さなグラフに**",
+   "summary": "12月25日にPyPIへ公開。Datasetteのセルに入った `[1, 4, 2, ...]` のような数値配列を、そのままインラインの折れ線グラフとして表示します。`datasette install datasette-sparklines` で導入でき、Python 3.11以降に対応。時系列データを別ツールに移さず、表を眺めるだけで増減の形を掴めるようになります。",
+   "url": "https://pypi.org/project/datasette-sparklines/",
+   "date": "2026-12-27T04:05:08.076000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**AlmaがMITでオープンソース化：Claude CodeやCodexをスマホから確認・返信**",
+   "summary": "12月24日にデスクトップ、iPhone/Android、リレーサーバーまで公開され、12月27日時点で6,208スター。Claude Code、Codex、piなど7種のセッションをチャット形式で一覧でき、入力待ちのエージェントが上に来るので、離席中でもスマホから承認や返信をして作業を止めずに済みます。通信はエンドツーエンド暗号化リレー経由です。",
+   "url": "https://aibacon.net/posts/yetone-alma-open-source-herdr-gui-phone-coding-agents-dec-27.html",
+   "date": "2026-12-27T04:05:07.315000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**LLaVA-OneVision-2.5：4B/9Bで動画を最大30fpsで見ながら答えられる**",
+   "summary": "重み・コード・データが公開されました。同じモデルで画像、録画動画、ライブ配信を扱え、圧縮動画の情報を使うことで視覚トークンを2.3〜24.1倍少なくしても精度を保ったと報告されています。回答生成中もフレームを取り込み続け、1fps入力・2,048トークン回答時の最大遅延は25.2秒から187msに短縮。カメラ映像をリアルタイムで見守る用途を、小さめのモデルで試しやすくなります。",
+   "url": "https://www.darius.wiki/en/daily/2026-12-27/llava-onevision-2-5/",
+   "date": "2026-12-27T04:05:06.291000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "World of Warships Starter Pack: Ishizuchi（通常24.20ドル）は本日03:00 JSTまでで、本体が無料のため0円で始められます。Avatar LegendsのTagah Character Pack（6.99ドル）は12月29日02:00 JSTまで、列車シム系2本は2027年1月4日までです。冬セールも1月4日まで続くため、受け取り忘れに注意です。",
    "url": "https://medium.com/@soobinfan.gamelab/a-beloved-rpg-arrived-on-christmas-morning-gone-at-01-00-tomorrow-epics-daily-freebie-and-a-9a763139cfec",
    "date": "2026-12-25T16:04:20.112000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**8Bモデルが障害対応の計画役に、合格水準の割合が37%から60%へ**",
-   "summary": "12月25日のarXiv論文では、約10万件の社内文書で追加学習した8Bモデルを本番の障害対応パイプラインの計画役に置き、160件の対応比較で品質が10点満点中5.72から6.53に上がりました。大きなフロンティアモデルに頼らず、小さく安いモデルでも計画判断を任せられる範囲が広がる可能性を示しています（査読前）。",
-   "url": "https://aifeed.cc/article/20261225/small-language-models-as-autonomous-operational-agents",
-   "date": "2026-12-25T16:04:19.245000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**BeagleY-AIのAIコアがオープンソースドライバで使えるように、4 TOPS**",
-   "summary": "TI AM67AのC7x DSP 2基（各2 TOPS）向けにMesa／カーネル／ファームウェアのドライバ群が公開され、TIの専用コンパイラなしで物体検出モデルが1推論15.8msで動いたと報告されています。今まで使えなかった内蔵AI性能を自前ビルドで試せるようになりますが、まだ上流未マージで、対応は8bit量子化の一部演算のみです。",
-   "url": "https://soldr.ai/blog/day-in-tech-2026-12-25-beagley-ai-open-npu-driver-cmrx-rtos-raspberry-pi-first-hour",
-   "date": "2026-12-25T16:04:18.146000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**nanocodec 0.16.0、AV1のveryfastが同速度で約7%小さいファイルに**",
-   "summary": "12月25日公開版ではAV1プリセットが再編され、veryfastは同等画質で約7%少ないビット数（CPU時間は1〜2%増）、fastは3.5〜4.5%削減、ultrafastはveryfastの1.25倍速で16〜18%増という選択肢が加わりました。注意点として `--preset slower` の意味が変わり、従来相当は `veryslow` になりました。x86_64／aarch64 Linux向けバイナリがあります。",
-   "url": "https://github.com/cribbinsb/nanocodec/releases/tag/v0.16.0",
-   "date": "2026-12-25T16:04:17.053000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**XanModがLinux 7.3.11と6.18.71カーネルを12月25日に公開**",
-   "summary": "性能チューニング済みカーネルの最新版とLTS版が同時に出て、LTSは上流6.18.71タグ付けから2日での提供です。Debian／Ubuntu系では公式APTリポジトリや.debで入れられ、6.18系は2028年12月頃までサポート見込みのため、長く使うPCでも最新安定版へ追随しやすくなります。",
-   "url": "https://www.linuxcompatible.org/story/xanmod-ships-linux-7311-and-61871-kernels-on-christmas-day/",
-   "date": "2026-12-25T16:04:16.204000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**agentlint v0.1.3、Python CLIからSARIF出力してGitHub code scanningへ**",
-   "summary": "12月25日公開のv0.1.3で、`uvx --from oskerine-agentlint==0.1.3 agentlint` に `--format sarif` を付けるとSARIF 2.1.0形式で結果を出せるようになりました。曖昧なファイル名や非ASCIIパスも検出対象になり、エージェント向け設定の不備をCIのセキュリティ画面でまとめて確認しやすくなります。",
-   "url": "https://newruntime.com/posts/agentlint-v0-1-3-adds-sarif-output-and-94702e/",
-   "date": "2026-12-25T16:04:15.360000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Google Antigravity、年末の利用枠リセットで週間枠が回復**",
-   "summary": "12月24日14:51 PTに、AntigravityのGemini利用枠がリセットされました。週間リフレッシュ時刻そのものは変わらないため、無料プラン（週次更新）やPro（5時間ごと更新、上限は週次）でも、年末に枠を使い切っていた人は追加料金なしで作業を再開できます。",
-   "url": "https://whichaicoder.com/antigravity-pricing/",
-   "date": "2026-12-25T16:04:14.686000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**26.4B推論モデルNeutrino-2が4.80GBに、16GB MacBook Airで102.1 tok/s**",
-   "summary": "52.14GBの16bit重みを10.87分の1に圧縮し、9ベンチマークで公式19.53GB版の精度を98.8%維持したと発表されました。ファンレスの16GB M5 MacBook Airで131,072トークン文脈が6.3GB RAMに収まるため、クラウドAPIなしでも長い資料やコードをローカルで扱いやすくなります。Apple silicon（macOS 26以降）か8GB以上のNVIDIA GPUが必要です。",
-   "url": "https://www.fermionresearch.com/models/neutrino-2/",
-   "date": "2026-12-25T16:04:13.729000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "この週は28のエージェントフレームワークが安定版をリリースし、合計3,000超のGitHubスターを集めました。n8n、OpenClaw、LiveKit Agents、LangGraphなどが並び、GoogleのGeminiエージェントの世界展開や、MCPサーバーの追加も相次いでいます。単発の新製品ではなく、実行基盤・連携・ガバナンスが一斉に成熟しつつある局面として注目されています。",
-   "summary": "",
-   "url": "https://bestaiagents.org/news/week/2026-51/",
-   "date": "2026-12-25T10:16:21.224000+00:00"
   }
  ]
 }
