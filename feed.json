@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-27T16:03:26.727000+00:00",
+ "generated_at": "2026-12-27T22:16:40.268000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "12月27日公開のメジャー版で、複数エージェントに「プロジェクト」を一級概念として持たせ、Project BossによるDAG調整、プロジェクト単位に閉じた共有コンテキスト、隔離されたGit worktree、レビューゲート、Docker不要のOSサンドボックスをまとめたApache-2.0の基盤です。Desktop／Hosted Web／CLI／MCP／4種SDKに対応。単一チャットでは崩れやすい多ファイル開発を、統制と承認込みで回す方向がエージェント基盤の流行りになっています。",
+   "summary": "",
+   "url": "https://agent-os.gothard.dk/news/v7.0.0.html",
+   "date": "2026-12-27T22:16:40.268000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Vercel Labsが公開したオープンソースのTypeScriptライブラリで、ブラウザとNode.jsで同じ描画APIを使えます。LinuxではCPUレンダラーによりGPUのないサンドボックスでもシェーダを描画し、ピクセル値を読み取ってテスト可能。ドキュメントもnpmパッケージに同梱され、コーディングエージェントがスクリーンショットなしで見た目の誤りを自分で直せる設計です。vercel.comのシェーダでも実運用されています（まだpre-1.0）。",
+   "summary": "",
+   "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+   "date": "2026-12-27T22:16:39.518000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "12月21日の更新で、Google Homeアプリ内のAsk Homeがスマートホーム操作だけでなく、天気・スポーツ・地域情報・ニュースへの出典リンク付き回答、Googleカレンダー確認、リマインダーやメモ・リスト更新まで扱えるようになりました。Premium加入者は会話しながら自動化ルールを作成・修正できます。家電操作の入口がGeminiの日常アシスタントへ広がる動きとして注目されています。現時点では米国・英語で段階展開中です。",
+   "summary": "",
+   "url": "https://www.ghacks.net/2026/12/22/google-home-ask-home-gemini-automations-update/",
+   "date": "2026-12-27T22:16:38.793000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "豪州の研究チームが、QuiX Quantumの12モード／20モード窒化シリコン光量子チップで、2022年提案の決定的Grover探索が1996年の原版を上回ることを実証しました。4〜10項目の小規模リストで平均成功率99.75%（±0.07%）を記録し、Physical Review Appliedに12月24日採択。実機の欠陥に強いアルゴリズムが「理論上速い」から「実チップで勝てる」段階に入った点が話題です。規模拡大と多光子もつれは今後の課題です。",
+   "summary": "",
+   "url": "https://nrb.bg/en/australian-researchers-hit-99-75-accuracy-in-quantum-search/",
+   "date": "2026-12-27T22:16:38.140000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**国産インディー『レンガリウム』正式リリース、400円セール＆Steam Deck最適化**",
+   "summary": "通常500円がリリース記念で400円。正式版公開後43時間で17回のアップデートが入り、Steam Deckのコントローラー操作・タッチキーボード・文字視認性まで調整済みなので、寝転がって遊ぶ環境でも快適に触れます。",
+   "url": "https://innovative-production.jp/news/rengarium-brickrium-steam-100pct-400-yen-17-patches-chill-indie-deep-dive",
+   "date": "2026-12-27T22:03:37.374000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**拡散言語モデル、再学習なしで1024トークンを16ステップ生成（CDLM-Solver）**",
+   "summary": "サンプラーだけを差し替える手法で、従来1024ステップ必要な生成を16回のネットワーク評価に短縮し、約45倍高速化したと報告。既存の重みをそのまま使えるため、高速化のためにモデルを作り直す必要がありません。",
+   "url": "https://promptsmithai.pages.dev/news/cdlm-solver-sixteen-step-diffusion-sampling",
+   "date": "2026-12-27T22:03:36.642000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**M5Stack Stamp-P4X、ESP32-P4のクロックが360MHz→400MHzに**",
+   "summary": "デュアルコアの動作周波数が約11%上がった更新版モジュールです。同じStamp系の小型フォームで、より重い処理や描画をこなしやすくなります。",
+   "url": "https://news.tuxmachines.org/n/2026/12/27/9to5Linux_Weekly_Roundup_December_27th_2026.shtml",
+   "date": "2026-12-27T22:03:35.833000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**AV2エンコーダ「SVT-AV2 v0.1」正式リリース、AV1より約30%高圧縮が目標**",
+   "summary": "Linux／Windows／macOS、x86-64とARM64でビルドでき、まずは動画配信向けエンコードに対応。同じ画質でファイルや通信量を減らせる可能性を自分の素材で検証できるようになりました。リアルタイム配信・HDR・ロスレスはまだ未対応です。",
+   "url": "https://blockedge.org/2026/12/25/svt-av2-v0-1-supports-on-demand-video-encoding-on-x86-64-and-arm64/",
+   "date": "2026-12-27T22:03:35.156000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**複数アカウント用ブラウザ「Donut Browser」が無料・オープンソースで登場**",
+   "summary": "プロファイルごとにフィンガープリント・Cookie・プロキシを分け、データはローカル保存。プロファイル数は無制限で、macOS（Apple Silicon）／Windows 10・11／Linux（x64・ARM64）に対応します。有料のMultilogin系ツールの代替を無料で試せます。",
+   "url": "https://www.wcia.com/business/press-releases/globenewswire/9902247/donut-browser-announces-free-open-source-anti-detect-browser-for-multi-account-management-with-every-profile-stored-locally/",
+   "date": "2026-12-27T22:03:34.384000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**flake8-bugbear 26.12.27、見逃しやすい共有デフォルトを検出**",
+   "summary": "`lambda a=[]`やNamedTupleの`tags: list[str] = []`のように、呼び出し間で共有されてしまう可変デフォルトも警告対象になりました。誤検出も減っているので、更新するだけで既存コードの潜在バグをより拾いやすくなります。",
+   "url": "https://newreleases.io/project/pypi/flake8-bugbear/release/26.12.27",
+   "date": "2026-12-27T22:03:33.747000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**CodexやClaude CodeからGoogle AI Studioへ無料デプロイ、早期テスト中**",
+   "summary": "Googleが、Codex／Claude Code／Antigravity／OpenCodeで作ったアプリを、そのままAI Studioへ無料で公開できる仕組みをテスト中と明かしました。一般提供日や上限は未発表ですが、実現すればプロトタイプ共有のためにツールを乗り換える手間がなくなります。",
+   "url": "https://thefoundersinn.cool/blog/google-ai-studio-free-deployment-coding-agents",
+   "date": "2026-12-27T22:03:32.906000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**国立情報学研究所、8.6BのオープンLLM「LLM-jp-4.2 8B Thinking」を公開**",
+   "summary": "旧33Bモデル（スコア65.16）を上回る67.14を、約1/4の規模で達成。Apache 2.0で、65,536トークンの文脈に対応しFP8／GGUF版もあるので、より小さいPC・GPUでも日本語推論モデルをローカルで試しやすくなりました。",
+   "url": "https://www.standardtopic.com/story/42639/nii-releases-open-llm-jp-4-2-model",
+   "date": "2026-12-27T22:03:32.008000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "大きなモデルを買い替えなくても、推論時のループ回数を増やすだけで精度を上げられるのがポイントです。4ループでAIME25は74.8→94.6、SWE-bench Verifiedは47.1→65.5まで伸び、256kトークンの文脈に対応。BF16/NVFP4/GGUFの重みが公開され、手元の環境で「速さと賢さ」を後から調整できます。",
    "url": "https://toolsift.ai/llm-news/2026-12-26/",
    "date": "2026-12-26T16:03:35.131000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "オープンなAIエージェントOpenClawの新版が12月25日に公開されました。壊れた自動化をエージェント自身が直して次の実行で確認する自己修復や、SSH経由で別マシンを操作する機能が目玉で、1894件のPRを含む大型リリースです。常駐エージェントが「失敗したら直す」まで担う流れとして話題です。",
-   "summary": "",
-   "url": "https://astanahub.com/en/blog/openclaw-2026-12-21-ii-agent-sam-chinit-slomannye-avtomatizatsii-i-rabotaet-s-mashinami-po-ssh",
-   "date": "2026-12-26T10:16:24.935000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "JS/TSランタイムBun 1.5が、npmパッケージ込みのコードを事前にネイティブ実行ファイルへ変換するAOTコンパイラを追加しました。Claude Codeでの採用例ではメモリ・CPU約40%減、起動20%高速化と報告され、型チェック・lint・formatも同梱。「遅いCLIはGo/Rustで書き直す」の代替として注目されています。",
-   "summary": "",
-   "url": "https://appdevelopermagazine.com/bun-1.5-adds-aot-compiler/",
-   "date": "2026-12-26T10:16:23.668000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "ElevenLabsが、動画のキャラ差し替えや吹き替え＋リップシンクなど複数工程の制作ワークフローを、入力欄だけの「ワンクリック道具」に包んで再利用できるAppsを公開しました。既製が数百種あり、欲しい道具を言葉で説明すればエージェントProducerが作ってくれます。生成AIが「毎回プロンプトを組む」から「道具を共有して回す」段階に入った例として話題です。",
-   "summary": "",
-   "url": "https://globalcreatorjournal.com/news/29-elevenlabs-adds-apps-to-elevencreative-turning-repeatable-cr",
-   "date": "2026-12-26T10:16:22.389000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "Xingyao Photonicsが12月26日、蘇州で8インチ（200mm）90nmのシリコンフォトニクス量産ラインを稼働させました。着工から9か月、約12億人民元の投資で、EUVなしでも800G/1.6T光トランシーバを量産できるのがポイント。AIデータセンターの光配線を国内で賄う動きとして注目されています。",
-   "summary": "",
-   "url": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners/",
-   "date": "2026-12-26T10:16:21.242000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**GE-Proton 11-20、DiabloやWarcraft IIなど旧作描画を改善**",
-   "summary": "cnc-ddraw追加で32bit DirectDrawゲームがそのまま動きやすくなり、wineserverのメモリリークやSteamライブラリ移動の不具合も修正。Steam Deck／Linuxで遊べる旧作の範囲と安定性が広がります。",
-   "url": "https://www.linuxcompatible.org/story/gloriouseggroll-ships-geproton-1120-on-christmas-day-with-retro-graphics-upgrade/",
-   "date": "2026-12-26T10:03:32.897000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**連続拡散言語モデル、小型モデルでGPT型を上回る結果**",
-   "summary": "Qwen3-0.6Bを改造し複数トークンを並行生成する手法で、HumanEval 52.44%（従来型50.61%）、GSM8K 78.85%（同78.01%）を記録。将来、小さいモデルでも速く正確な生成ができる可能性を示しました。",
-   "url": "https://newshot.cc/article/20261226/continuous-diffusion-language-models-can-beat-gpts-on-intelligence-tasks",
-   "date": "2026-12-26T10:03:31.612000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Waveshare ESP32-P4-WIFI6-DB、$26.99でデュアルバンドWi-Fi 6対応**",
-   "summary": "400MHzデュアルコアRISC-V＋32MB PSRAMのESP32-P4に、2.4/5GHz Wi-Fi 6とBluetooth 5 LEを追加。HMIやカメラ付きエッジAI機器を、5GHz帯も使える無線構成で安く試せるようになりました。",
-   "url": "https://circuitdigest.com/news/waveshare-esp32-p4-wifi6-db-adds-dual-band-wi-fi-6-and-32-mb-psram-at-26-99",
-   "date": "2026-12-26T10:03:30.473000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**LZ4 1.12.0、メモリ62MB→9MBで圧縮も高速化**",
-   "summary": "既定ブロックが4MB→256KB連結方式になり、最初の出力まで21.0ms→4.1ms（レベル1）、50ファイル処理は451ms→119ms、圧縮サイズもわずかに改善。低メモリ環境やストリーミングで待ち時間が大きく減ります。",
-   "url": "https://joho-todai.com/en/lz4-1-12-0-300-commits-ai-requests-unsustainable/",
-   "date": "2026-12-26T10:03:29.812000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Godot 4.9 dev 1、新規プロジェクトで描画スレッド分離が既定に**",
-   "summary": "CPU律速のゲームで現フレーム描画と次フレームの物理・スクリプトを並行でき、設定なしで高速化の恩恵を受けられます。既存プロジェクトは自動変更されず手動で有効化する形で、まだ開発版です。",
-   "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
-   "date": "2026-12-26T10:03:29.123000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Robot Framework Browserライブラリ21.1.1、秘密情報がログに残らなく**",
-   "summary": "Python 3.11+／Playwright 1.66.1対応のバグ修正版で、シークレットがログに出力されなくなり、`state=stable` が表示済みも意味するようになりました。テスト結果の誤判定と情報漏れの両方を減らせます。",
-   "url": "https://forum.robotframework.org/t/browser-library-releases/685/53",
-   "date": "2026-12-26T10:03:28.303000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.354、ローカルファイルを接続アプリへ渡せるように**",
-   "summary": "ターミナル・VS Code・デスクトップアプリから自分のディスクのファイルを連携先へ送れるようになり、ダウンロード用フォルダも用意されました。便利になった一方、初回承認後はファイルごとの確認がない点は注意が必要です。",
-   "url": "https://ochtendkrant.be/en/2026-12-26/rubriek/tech",
-   "date": "2026-12-26T10:03:27.270000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Ant Group、Ling-3.3-flashをMITライセンスで公開**",
-   "summary": "同じ560B規模（実働25B、1Mトークン文脈、テキスト・画像・動画対応）のまま、スループット最大2.75倍・知能指数は30→41に向上。APIは入力100万トークン2.2元／出力8.8元で、自前運用も商用利用もできる選択肢が増えました。",
-   "url": "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
-   "date": "2026-12-26T10:03:26.368000+00:00"
   }
  ]
 }
