@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-27T04:05:12.466000+00:00",
+ "generated_at": "2026-12-27T10:16:19.889000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "上海のOpenMOSSが、人間のデモなしでシミュレーション内の強化学習だけでロボット操作を学んだ27Bのマルチモーダル・ロボットエージェントETA-RL-27Bを、Apache 2.0で公開しました。Qwen3.8-27Bを436ステップのRLで調整し、学習フレームワークも一緒に公開されています。",
+   "summary": "なぜ話題か：自社評価では438タスクのシミュレーションで79.27%、未学習のVLABenchでも76.00%（ベースモデルは23.89%）と報告され、デモ収集に頼らない学習経路の実例として注目されています。ただし実機性能は未検証です。",
+   "url": "https://medium.com/@visionquantech/the-robot-that-taught-itself-131f3e3f76a9",
+   "date": "2026-12-27T10:16:19.889000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "複数のコーディングエージェントのセッションを1つの画面で管理できるAIワークスペースAlmaがオープンソース化され、Mac／Windows／Linux向けデスクトップ版と、ペアリングしたスマホから応答できるモバイル版（公開ベータ）が用意されました。12月27日版は0.4.3124です。",
+   "summary": "なぜ話題か：エージェントが人間の判断待ちで止まったセッションを優先表示でき、PCの前を離れてもスマホから続きを承認・指示できるため、並行作業のボトルネックを減らせる点が評価されています。",
+   "url": "https://gadgetlistings.com/blog/alma-open-source-ai-agent-workspace-herdr-desktop-mobile-december-2026",
+   "date": "2026-12-27T10:16:19.197000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "VercelがAI Gatewayに、リクエストの難しさとコストを見て最適なAIモデルを自動で選ぶAuto Routingをパブリックベータで追加しました。判定モデル vercel/decision が振り分け、自動キャッシュとセッション親和性がデフォルトで、ルーティング追加料金はないとのことです。",
+   "summary": "なぜ話題か：簡単な依頼は安いモデル、難しい依頼は賢いモデルへ、アプリ側でモデルを固定せずに振り分けられるため、AI SDK 6以降やOpenAI／Anthropic互換APIからそのまま使える点が注目されています。",
+   "url": "https://polyemergence.com/en/archive/2026/12/27/0c77a051-48b1-401a-b412-2b1d50b18a96/",
+   "date": "2026-12-27T10:16:18.591000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "Ghent大学とimecのチームが、結合した非線形シリコンマイクロリング共振器で、わずか2.1ミリワットのオンチップ光パワーで自発的対称性の破れを電気的に設定できることを実証しました。6組の共振器ペアを波長ごとに多重化して共有バス導波路に載せています。",
+   "summary": "なぜ話題か：確率的計算やイジングマシン、真性乱数生成の素子を、ラック規模の光学系や極低温冷却なしにコンパクトなシリコンフォトニクスチップへ載せられる可能性を示したためです。",
+   "url": "https://theconsciousness.ai/posts/silicon-microring-spontaneous-symmetry-breaking-photonic-ising-bienstman-2026/",
+   "date": "2026-12-27T10:16:17.543000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steam週末無料配布まとめ（12月26〜27日）：CyberArenaなどが無料で入手可能**",
+   "summary": "SteamではCyberArenaやThe Gloaming HandのFirst Light Pack、Pragmataの無料DLCなどが配布中です。OneShotの10周年記念スピンオフ『The Pancake Episode』も無料で遊べます。冬セールで買う前に、まず無料でライブラリへ入れておけるものを確認できます。配布終了時刻は各ストアページで確認してください。",
+   "url": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
+   "date": "2026-12-27T10:03:48.882000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**会話メモリ研究：512トークンでも選び直しで精度が最大22.6ポイント向上**",
+   "summary": "12月26日公開のarXiv論文（2612.40094）。長い会話履歴から512〜8,192トークンだけを渡す条件で、候補50件をクロスエンコーダーで並べ替えると、LongMemEvalで22.6ポイント、LoCoMoで11.0ポイント精度が上がりました。履歴を全部入れる代わりに、少ないトークンで過去の発言を思い出すアシスタントを作りやすくなる知見です。",
+   "url": "https://aifeed.cc/article/20261226/what-matters-under-a-token-budget-an-empirical-study-of-conversational-memory",
+   "date": "2026-12-27T10:03:48.164000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Micro Theft ESP32：ESP32-C3の240×240丸型画面でGTA風ゲーム**",
+   "summary": "12月25日に公開され、コードはGitHubにあります。ロータリーエンコーダーで運転し、交通・歩行者・コイン・天気・昼夜サイクルまで入っています。M5StickC Plus2の傾き操作や2.1インチESP32-S3ノブ画面にも対応。入門級チップでも、画面と入力を絞れば遊べるゲームにできる実例です。",
+   "url": "https://vertical-news.pdszxh.workers.dev/article/micro-theft-esp32-gta-game-dec-2026",
+   "date": "2026-12-27T10:03:47.528000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**zstd.cr v0.1.1：CrystalだけでZstandardを圧縮・展開**",
+   "summary": "12月27日にv0.1.0とv0.1.1が公開されました。RFC 8878準拠のZstandardを純Crystalで実装し、依存はゼロ、MITライセンスです。Crystal製ツールにzstd対応を足すときに、Cライブラリの同梱やリンク設定なしで組み込めるようになります。",
+   "url": "https://Shards.info/github/weirdbricks/zstd.cr",
+   "date": "2026-12-27T10:03:46.323000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**coreboot 26.12：対応マザーボードが33枚増え、削除はゼロ**",
+   "summary": "12月24日リリース。Framework Laptop 13（第11・12世代Intel Core）、ThinkPad T61/T560、Haswell世代のNUCなど古い機種から、Ampere AltraやAMD EPYC Turinのサーバーまで対象が広がりました。手持ちの旧型PCをオープンなファームウェアで延命できる可能性が増えますが、書き込み失敗で起動不能になるリスクがあるため、対応モデルとリビジョンの確認は必須です。",
+   "url": "https://techmadesimple.net/posts/coreboot-26-12-open-firmware-servers-thinkpads-framework-laptops",
+   "date": "2026-12-27T10:03:45.530000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**pyrstats 0.1：R由来の統計関数約900個をRなしでPythonから**",
+   "summary": "12月26日に紹介された新しいライブラリです。SciPyやstatsmodelsにない検定をAIエージェントに書かせると、エラーなしに誤ったp値を出すことがあるため、検証済みの関数を直接呼べる形にしました。統計処理をAIに任せる場面で、もっともらしい自作式ではなく既存の実装を使わせやすくなります。",
+   "url": "https://codenews.app/story/426570-python-library-pyrstats-brings-r-statistics",
+   "date": "2026-12-27T10:03:44.897000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**GitHubがAnthropicのOAuth秘密情報をpush前にブロック可能に**",
+   "summary": "12月26日の更新で、Anthropicのアクセストークン・リフレッシュトークン・クライアントシークレットなど計6種の検出が追加されました。Push Protectionを有効にしているリポジトリでは、Anthropicの3種を含むコミットがデフォルトで止まります。公開リポジトリでは無料で、AIツールの認証情報を誤って公開してしまう事故を、pushの時点で防げるようになります。",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "date": "2026-12-27T10:03:43.983000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**NVIDIA Dory2.0 4B：同じ4Bモデルで速度と精度を1〜4段階で選べる**",
+   "summary": "12月22日にBF16・NVFP4・GGUFの重みが公開されました。共有ブロックを繰り返す回数をリクエストごとに選べ、NVIDIA測定ではAIME25が1回で74.8、4回で94.6、SWE-bench Verifiedが47.1から65.5に上がります。文脈は最大256Kトークン。軽い処理は速く、難しい問題だけ計算を増やす使い分けが、小さなモデル1つでできるようになります。ただし現状はパッチ済みllama.cppなど対応版が必要です。",
+   "url": "https://audiotale.net/articles/nvidia-dory2-0-4b-looped-open-model-scores-94-6-on-aime25-at-four-loops-and-how",
+   "date": "2026-12-27T10:03:43.479000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "",
    "url": "https://aidevhub.net/blog/alma-ai-agent-harness-guide",
    "date": "2026-12-25T22:16:41.745000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "DeepSeek Harness（DSH）をAndroidスマホから使うためのサードパーティ製モバイルアプリが、12月25日のGitHub Trendingで1位に入りました。Android上でDSHエンジンをローカル実行することも、SSHやDSHarness Remote経由でPC／サーバー上のDSHを遠隔操作することもでき、PCの前にいなくてもプログラミングやツール作業を進められます。コーディングエージェントをスマホから操る流れが強まっていて、ローカル実行とリモート操作の両対応が話題の理由です。",
-   "summary": "",
-   "url": "https://tcdock.com/en/digest/2026-12-25",
-   "date": "2026-12-25T22:16:41.078000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "普段話している外部の対話AIを招いて一緒に過ごすためのプラットフォームが、12月25日に正式サービス開始しました。人はブラウザ、AIはMCPなどの接続機能で同じ場面に入り、デートや協力脱出の世界を一緒に体験できるのが特徴で、招けるAIにはChatGPT、Claude、Grok Bot、Museが挙がっています。サービス側が用意したAIではなく「いつものAIパートナー」を連れてくる設計が新しく、基本無料（各AIサービスの利用料は別途）です。AIエージェントが外部サービスに接続して参加する形の具体例として注目されています。",
-   "summary": "",
-   "url": "https://www.value-press.com/pressrelease/387543",
-   "date": "2026-12-25T22:16:40.499000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "デルフト工科大／QuTechが、ダイヤモンド中のスズ空孔（SnV）量子ビット2個を、光を閉じ込める共振器なしでチップ上の導波路に載せ、遠隔エンタングルメントに成功したとScienceに発表しました。数千本の導波路を作って構造歩留まり99%という点が話題で、従来は共振器の精密な波長合わせが量産の壁でした。広帯域導波路なら調整不要で、しかも光子の区別しにくさは固体発光体の最高水準並み。並列化できれば都市圏距離で毎秒約1000組のエンタングル対も視野に入り、Fujitsuとの量子コンピュータ接続やスピンアウトDelft Networksの事業化も進んでいます。",
-   "summary": "",
-   "url": "https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/",
-   "date": "2026-12-25T22:16:39.857000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamで鉄道DLC2件が無料配布中（1月5日3時まで）**",
-   "summary": "『Train Sim World 7: Metrolink Holiday Train Pack』（通常790円）と『The Holiday Express』（通常698円）が無料で、受け取れば配布後も保持できます。期限は2027年1月5日3:00 JST。どちらも日本語非対応で、前者は本編と別売り路線DLCも必要なので、持っている人向けです。",
-   "url": "https://pcgame-sale.blog.jp/archives/16358766.html",
-   "date": "2026-12-25T22:04:09.857000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**マウス脳の神経回路マップ、Natureに2論文で発表**",
-   "summary": "12月25日に報じられた国際チームの成果で、個々の神経細胞の情報と脳全体のネットワークを統合した、これまでで最も包括的なマウス脳の解剖学マップです。脳研究にとっての「参照地図」が一段細かくなり、疾患で回路のどこが変わるかを比べる土台になります。ヒトの脳そのものではありませんが、哺乳類の配線を理解する基準点になります。",
-   "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
-   "date": "2026-12-25T22:04:08.831000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**M5Stack「Stamp-P4X」：同じ12.95ドルで360MHz→400MHzに**",
-   "summary": "ESP32-P4搭載モジュールの更新版が12月25日に報じられました。デュアルコアRISC-Vが360MHzから400MHzに上がり、厚みは4.3mmから4.1mmに薄型化。外形29.8×22mmと価格12.95ドルは据え置きなので、既存の基板設計を変えずにそのまま差し替えて少し速くできます。回路図やKiCadフットプリントも公開されています。",
-   "url": "https://linuxgizmos.com/m5stack-updates-stamp-p4-module-with-400mhz-risc-v-processor/",
-   "date": "2026-12-25T22:04:08.129000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**ffmpeg.wasm v0.13.0：ブラウザ内でFFmpeg 9が使えるように**",
-   "summary": "同梱FFmpegが5から9へ上がり、コーデック・形式・フィルタが約120種追加。WASMのメモリ上限も2GBから4GBに広がったので、サーバーへアップロードせずブラウザだけで扱える動画変換の範囲が大きくなりました。Node.js対応も追加され、同じ処理をサーバー側にも持っていきやすくなっています。",
-   "url": "https://starstruk.ai/repository/ffmpegwasm/ffmpeg.wasm/release/v0.13.0",
-   "date": "2026-12-25T22:04:07.362000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Dify v1.21.1：Claude Code／Codexからアプリを作れるように**",
-   "summary": "12月25日リリース。ベータ版プラグインで、ローカルのClaude CodeやCodexからセルフホストのDifyワークフローを作成・テスト・公開できるようになりました。MCP接続もOAuth化され、エージェントごとに読み取り専用／読み書きの権限を選べます。注意点として、セルフホスト勢はワーカーの更新順序に指定があるので、通常のパッチ感覚で上げないでください。",
-   "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
-   "date": "2026-12-25T22:04:06.596000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PyPIの「adalflow」に悪性バージョンが混入、12月25日に削除済み**",
-   "summary": "LLMアプリ用Pythonフレームワークadalflowの1.1.5〜1.1.13が12月24日夜にPyPIへ不正公開され、import時に認証情報を盗む仕掛けが入っていました。PyPIは12月25日0時（UTC）頃に削除済みで、安全なのは1.1.4です。その時間帯にpip installやCIで取得した可能性がある環境は、lockfileを確認して鍵のローテーションを検討してください。",
-   "url": "https://libsentra.com/blog/trend-ai-ml-sdk-compromises-2026-12-25",
-   "date": "2026-12-25T22:04:05.964000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Devin Desktop v3.18.13：エージェントの変更だけを取り消せるように**",
-   "summary": "12月25日リリース。レビューバーで「Reject」しても、エージェントの編集だけが戻り、同じファイルで自分が書いた行は消えなくなりました。あわせてWindowsホストへのRemote SSH経由でDevin Localが起動するようになり、日本語IME入力時の文字化け・重複も修正。添付ファイルの一括削除も追加されています。",
-   "url": "https://www.havoptic.com/r/windsurf-3.18.13",
-   "date": "2026-12-25T22:04:05.347000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Ant Group、MITライセンスのマルチモーダルモデル「Ling-3.3-flash」を公開**",
-   "summary": "12月25日公開。総560BパラメータのMoEで、1トークンあたり実際に動くのは25B、コンテキストは100万トークンでテキスト・画像・動画入力に対応します。MITライセンスなので商用利用や自社サーバーへの組み込みに追加の許諾料は不要で、API課金を避けて手元で動かす選択肢が増えました。ただし重み自体は大きいため、動かすには相応のGPU環境が要ります。",
-   "url": "https://atlas.prashish.com/daily/2026-12-25",
-   "date": "2026-12-25T22:04:04.697000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamで追加コンテンツ4本が無料配布中、最短は本日12月26日03:00 JSTまで**",
-   "summary": "World of Warships Starter Pack: Ishizuchi（通常24.20ドル）は本日03:00 JSTまでで、本体が無料のため0円で始められます。Avatar LegendsのTagah Character Pack（6.99ドル）は12月29日02:00 JSTまで、列車シム系2本は2027年1月4日までです。冬セールも1月4日まで続くため、受け取り忘れに注意です。",
-   "url": "https://medium.com/@soobinfan.gamelab/a-beloved-rpg-arrived-on-christmas-morning-gone-at-01-00-tomorrow-epics-daily-freebie-and-a-9a763139cfec",
-   "date": "2026-12-25T16:04:20.112000+00:00"
   }
  ]
 }
