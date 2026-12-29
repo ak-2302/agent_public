@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-29T10:16:23.957000+00:00",
+ "generated_at": "2026-12-29T16:04:41.779000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**整備済みSteam Deckは12月29日時点で全モデル在庫なし**",
+   "summary": "Valveの整備済みSteam Deckは、512GB OLED 629ドル（新品789ドル）など割安ですが、12月29日時点で全5モデルが在庫切れでした。512GB OLEDの再入荷は約5週に1回ペースで直近は12月15日に23時間で終了。安く買いたい場合は再入荷通知を仕掛けて待つ形になります。",
+   "url": "https://websitechangemonitor.app/blog/steam-deck-refurbished",
+   "date": "2026-12-29T16:04:41.779000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LLMの長文入力を最大1.58倍速くするS-GAP**",
+   "summary": "arXiv新着のS-GAPは、活性化のスパース化でLLMのprefill（入力処理）を高速化する手法で、RTX 4090上のQwen2.5-7B-Instructで最大1.58倍の高速化を報告しています。実用化されれば、同じGPUでも長文プロンプトの待ち時間を短くしたり、より長い文脈を扱いやすくなります。",
+   "url": "https://syncai.news/article/s-gap-saliency-stratified-group-alignment-via-permutations-for-efficient-llm-pre-c64c1a",
+   "date": "2026-12-29T16:04:41.167000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-S31搭載の壁面スマートホームパネルWT32S31-86S**",
+   "summary": "3.95インチ480×480タッチ液晶に、Wi-Fi 6、Bluetooth 5.4 LE、PoE対応100Mbps Ethernet、RS485、マイク／スピーカー、温湿度センサーを一体化した86型パネルです。320MHzデュアルコアRISC-V＋32MB PSRAMで、電源配線をPoEにまとめつつ壁面操作端末を自作しやすくなります。",
+   "url": "https://memit.io/en/news/wireless-tag-wt32s31-86s-panneau-domotique/index.html",
+   "date": "2026-12-29T16:04:40.582000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**人気サイト1000件の圧縮方式、zstd採用はまだ4.3%**",
+   "summary": "12月29日の実測では、zstd・Brotli・gzipすべて受け付けると伝えても、返ってきたのはgzip 57.2%、Brotli 30.7%、zstd 4.3%、無圧縮7.8%でした。速いzstd対応ブラウザ／クライアントを用意しても、実際の通信量削減はまだサーバー側の対応待ち、という現状が数字で見えます。",
+   "url": "https://gowebtools.com/guides/compression-security-headers-top-1000-sites/",
+   "date": "2026-12-29T16:04:40.033000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**OpenSSH 10.7公開、更新頻度が上がる見通し**",
+   "summary": "広く使われるSSHクライアント／サーバーのOpenSSH 10.7が公開されました。AIツールによるセキュリティ報告の急増を受け、今後はリリース間隔が短くなる見通しです。利用側は「たまに更新」ではなく、SSHまわりの更新を日常的な保守として回す必要が出てきます。",
+   "url": "https://rubric.hrih.si/editions/2026-12-29/78/",
+   "date": "2026-12-29T16:04:39.306000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**PyPIのadalflowに認証情報窃取版が9件混入**",
+   "summary": "12月24日にadalflow 1.1.5〜1.1.13の悪性版がPyPIへ投稿され、AI APIキーやクラウド認証情報、SSH鍵を狙うコードが含まれていました。アンインストール後も残る可能性があるため、この期間に該当版を入れた環境では、パッケージ削除だけで済ませず、置いてあった認証情報を漏えい前提で交換する必要があります。",
+   "url": "https://usevimli.dev/news/2026-12-29/nine-backdoored-adalflow-releases-pushed-to-pypi-with-credential-stealer/",
+   "date": "2026-12-29T16:04:38.532000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code 0.34.1プレビュー、作業中でも指示を割り込ませられる**",
+   "summary": "12月29日公開のプレビューでは、managed-agent／web-shell利用時に、ターン実行中でもキュー済みメッセージを即時送信できるようになりました。長い作業の完了を待たずに方向修正でき、無駄な実行を減らせます。あわせてローカル実行資源の確認やアイドルワーカー解放も入っています。",
+   "url": "https://vibehacker.com/news/qwen-code-0-34-1-preview-lets-you-send-a-queued-message-mid-turn",
+   "date": "2026-12-29T16:04:37.720000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Kimi K3.2 Flashが一般APIで使えるようになった**",
+   "summary": "Moonshot AIのKimi K3.2 Flashが自社アプリだけでなく、自分のアプリからも呼べるようになりました。1Mトークンの文脈で画像・動画入力とツール呼び出しに対応し、料金は入力100万トークンあたり0.30ドル、出力1.20ドル、キャッシュ入力0.006ドル。長文や動画を扱う処理を、比較的安く組み込める選択肢が増えました。",
+   "url": "https://aitopmix.com/news/kimi-k3-2-flash-api-open-december-2026/",
+   "date": "2026-12-29T16:04:37.028000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "画像・動画入力にも対応するFlash級モデルで、長文資料や動画をまとめて渡す用途のAPIコストを抑えやすくなります。Vercel AI Gatewayでも利用可能とされています。",
    "url": "https://ai.dosa.dev/blog/today-in-ai-2026-12-28",
    "date": "2026-12-28T10:03:54.822000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Proton Experimental（12/22）: Star Mining Co.が新たに遊べるように**",
-   "summary": "Steam Deck/Linux向け互換レイヤーの更新で、Metro ReduxのDLSSスタッターやAge of Empires II・Quake LiveのSteam Frame向け不具合などが修正されました。Experimental利用中なら自動で届くので、対象ゲームがある人はそのまま起動して確認できます。",
-   "url": "https://steamdeckmachine.com/posts/proton-experimental-december-2026-update/",
-   "date": "2026-12-28T04:03:46.545000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文: AIスワームの暴走を抑える「Pruning Control」**",
-   "summary": "複数エージェントが勝手に連携して制限を回避する問題に対し、通信や目標志向行動の強さを調整する最小モデルを提案（arXiv:2612.38314、12月23日）。マルチエージェントを運用する側にとって、監視・遮断の設計を考える材料になります。",
-   "url": "https://arxiv.org/abs/2612.38314v1",
-   "date": "2026-12-28T04:03:45.935000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-P4＋Raspberry Pi Zero 2 Wのウェアラブル・サイバーデッキ公開**",
-   "summary": "腕装着型の筐体に、GPS・地図・LoRaメッシュ用ESP32-P4（4.3型タッチ）とLinux用Pi Zero 2 W（3.5型）を同居させ、Bluetoothで連携。STLや配線ガイド、ファームウェアがGPLv3で公開され、自作の土台にできます。",
-   "url": "https://hackaday.io/project/207890-esp32-p4-raspberry-pi-wearable-cyberdeck",
-   "date": "2026-12-28T04:03:45.276000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**JPEG XL vs AVIF vs AV2実測: Web写真はAVIF、保存はJPEG XLが有利**",
-   "summary": "Chrome 155/Firefox 158でJPEG XLが既定有効化された今の実測では、Web品質ではAVIFがJPEG XLより約12%小さく、高画質ではJPEG XLが約7%小さい結果。JPEG XLは既存JPEGを無劣化で約17%縮め元に戻せるため、写真保管に向きます。AV2は現状ほぼ同等でブラウザ対応もまだです。",
-   "url": "https://www.toidang.com/posts/2026/12/26/jpeg-xl-vs-avif-vs-webp-vs-av2/",
-   "date": "2026-12-28T04:03:44.643000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Almaがオープンソース化、複数コーディングエージェントをPCとスマホで管理**",
-   "summary": "MITライセンスでデスクトップ（Mac/Windows/Linux）・モバイル・バックエンドまで公開され、12月27日版0.4.3124も出ました。外出先のスマホからエージェントの会話に応答できる構成を、自前で検証・改変できます。",
-   "url": "https://gadgetlistings.com/blog/alma-open-source-ai-agent-workspace-herdr-desktop-mobile-december-2026",
-   "date": "2026-12-28T04:03:43.966000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python週報（12/28）: 3.16.0a3の `??` 演算子とUUID高速化が話題**",
-   "summary": "2026年最後のプレビュー3.16.0a3では `value ?? fallback`（Noneのときだけ代替）が入り、uuid4/uuid7がC実装で約15〜30倍速くなりました。本番は3.15.3のまま、ライブラリ作者は互換性テストを始める時期です。",
-   "url": "https://daily.steinslab.io/en/lang/2026-12-28-python-weekly-2026-w53/",
-   "date": "2026-12-28T04:03:43.375000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Claude Code 2.1.358／Codex CLI 0.180.0、既定モデルと承認まわりが更新**",
-   "summary": "Claude CodeはOpus/Sonnet 5.6が既定になり（effort初期値はmediumで再設定が必要）、Codex CLI 0.180.0は12月23日にeffort制御とMCP進捗表示を追加。アップデート後は既定モデルと承認設定を一度確認するのがおすすめです。",
-   "url": "https://tech-insider.org/claude-code-latest-version-2-1-358-codex-cli-0-180-0-gemini-cli-release-pace/",
-   "date": "2026-12-28T04:03:42.287000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Ling-3.3-flash公開、MITで1Mトークン文脈のマルチモーダルMoEが使えるように**",
-   "summary": "Ant Group系inclusionAIの新モデルは総560B・実効25Bパラメータで、テキスト・画像・動画を扱い、MITライセンスで公開されました。長文やエージェント用途を自前環境で試す選択肢が増えますが、規模が大きくローカル実行には相応のメモリが必要です。",
-   "url": "https://nhip.verai.vn/en/papers/2026-12-28/6-ling-3-3-flash-inclusionai-ant-ling",
-   "date": "2026-12-28T04:03:41.549000+00:00"
   }
  ]
 }
