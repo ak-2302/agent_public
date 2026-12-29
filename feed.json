@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-28T22:16:27.111000+00:00",
+ "generated_at": "2026-12-29T04:04:37.147000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**『ジョジョASBR』がSteam Deckで「非対応」に降格**",
+   "summary": "12月28日時点でValveの互換性評価がPlayableからUnsupportedへ。アンチチートがSteamOS／Protonで動かず、Deckでは起動時にエラーになります。Windows PCでは従来どおり遊べますが、Deckで遊ぶ予定の人は購入前に注意が必要です。",
+   "url": "https://handheldquest.com/news/jojo-all-star-battle-r-steam-deck-unsupported-anti-cheat/",
+   "date": "2026-12-29T04:04:37.147000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文Assay：エージェントがLLM推論を自動で13.3%高速化**",
+   "summary": "エージェントがGPUカーネル等の改善案を出し、採用判定はコード側のゲートが担う仕組み。RTX 5090×1枚・Qwen3.5-4Bで7.9時間回し、対照比較でスループットが13.3%向上しました。手作業のチューニングなしに、手元のGPUでローカルLLMを速くできる可能性を示しています。",
+   "url": "https://arxiv.org/abs/2612.31832",
+   "date": "2026-12-29T04:04:36.377000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32-C3でWi-Fi測距の生タイムスタンプが使えるように**",
+   "summary": "40c3で、閉じたWi-Fiスタック内のFTM（Fine Timing Measurement）データを開く研究が発表されました。1ドル未満級のSoCでナノ秒精度の到達時刻から距離を自前計算できるので、専用UWB機材なしで屋内位置推定や近接アンロックを試せます。コードはオープンソースです。",
+   "url": "https://fosswire.org/news/40c3-talk-opens-esp32-c3-wi-fi-ftm-raw-timestamps-for-open-i",
+   "date": "2026-12-29T04:04:35.803000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**dav1d 1.6.0、安いARM端末でAV1再生が最大約3割速く**",
+   "summary": "VLCやFFmpeg、ブラウザに入るAV1デコーダの新版。64スレッドでは1080pデコードが約40%高速化（約2,120fps）し、格安スマホやTVのCortex-A55では10bit再生時間が最大31%短縮。ハードウェアデコードのない端末でもAV1動画が軽くなります。",
+   "url": "https://chipdispatch.com/articles/40-faster-dav1d-1-6-0-fixes-av1-threading-at-high-core-counts",
+   "date": "2026-12-29T04:04:35.056000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**rsync 3.5.3、Android共有ストレージへの転送が復活**",
+   "summary": "デーモンのアクセス制御をすり抜ける中程度の脆弱性2件（CVE-2026-155834／155835）を修正。あわせて3.5.0以降失敗していたAndroid共有ストレージへの転送が直り、増分バックアップで使う`--link-dest`の速度低下も解消、SHA-256／SHA-3チェックサムも追加されました。",
+   "url": "https://fosswire.org/news/rsync-353-fixes-two-daemon-access-control-flaws-and-data-los",
+   "date": "2026-12-29T04:04:34.364000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**OpenAI Python Agents SDKにSkill／Pluginが標準搭載**",
+   "summary": "12月28日にマージ。`Skill.from_directory`や`Plugin.from_directory`で再利用ワークフローを読み込め、スクリプト実行は許可リストで制御できます。自前のプロンプト束ローダーやシェルガードを書かずに、Pythonから安全寄りにエージェント部品を配れるようになります。",
+   "url": "https://sobasically.ai/editions/2026-12-29-ai-technology/",
+   "date": "2026-12-29T04:04:33.421000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code v0.34.0、セッション巻き戻しとMCP自動再接続**",
+   "summary": "12月29日公開。55の新機能と37のバグ修正で破壊的変更なしとされています。エージェントが変な方向に進んだらセッションを巻き戻せて、切れたMCP接続も自動でつなぎ直すので、長時間の作業が止まりにくくなります。",
+   "url": "https://aicoder.com/news/news-20261229-qwen-code-v0-34-0-managed-git-acp-mcp-reconnect",
+   "date": "2026-12-29T04:04:32.731000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Kimi K3.2 Flash APIが開始、入力100万トークンあたり2元**",
+   "summary": "Moonshot AIの新しいFlash APIは推論強度を5段階で選べるようになりました。軽い処理は弱め・安く、難しい処理だけ強めに振る、といったコスト調整がしやすくなります。",
+   "url": "https://ai-mooc.com/en/daily-ai/2026-12-29/",
+   "date": "2026-12-29T04:04:31.930000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "旧33Bモデル（スコア65.16）を上回る67.14を、約1/4の規模で達成。Apache 2.0で、65,536トークンの文脈に対応しFP8／GGUF版もあるので、より小さいPC・GPUでも日本語推論モデルをローカルで試しやすくなりました。",
    "url": "https://www.standardtopic.com/story/42639/nii-releases-open-llm-jp-4-2-model",
    "date": "2026-12-27T22:03:32.008000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steam Deck、値下げは当面なさそう**",
-   "summary": "2026年の販売は推定約27万台（前年比76%減）とされますが、512GB OLEDは789ドルで売れており、メモリ逼迫も続くため値下げ期待は薄いとの分析。安く買うなら整備済み512GB OLEDの629ドルが狙い目ですが、12月27日時点では在庫切れでした。",
-   "url": "https://thebenchmarque.com/articles/2026-12-27-will-steam-deck-price-drop-sales-down-76-percent",
-   "date": "2026-12-27T16:03:26.727000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**SCALE：長文脈LLMの初回応答が約37%短く**",
-   "summary": "疎な注意機構の索引を適応的に粗く/細かくする手法SCALE（arXiv:2612.09048）では、128K文脈で最初のトークンまでの時間が20.96秒→13.12秒に短縮し、精度は維持。学習不要なので、既存モデルへの適用コストが低いのが利点です。",
-   "url": "https://bayesiansapien.github.io/cere-bro/inference-efficiency/2026-12-27-scale-adaptive-sparse-attention-index/",
-   "date": "2026-12-27T16:03:25.965000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Linux 7.5でSTM32F4などArmマイコン対応が終了へ**",
-   "summary": "次期LinuxはSTM32F4/F7/H7等のArmマイコンをサポートしなくなります。該当チップでLinuxを出荷している場合は7.3系（2028年10月まで修正予定）に留まる判断が必要です。一方、Seeedの1ドルRISC-VボードXIAO CH32X035（48MHz、USB-C）も登場しています。",
-   "url": "https://mikus.io/signals/2026-12-27-this-week-in-embedded/",
-   "date": "2026-12-27T16:03:25.221000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**dav1d 1.6：AV1再生が最大約40%速く**",
-   "summary": "FFmpegやVLCの標準AV1デコーダが更新され、32スレッドで約12%、64スレッドで約40%高速化（開発者発表）。メモリ使用量も減るので、ライブラリ更新だけでブラウザやプレーヤーのAV1再生が軽くなります。次はAV2用dav2dが主軸に。",
-   "url": "https://fosswire.org/news/dav1d-16-av1-decoder-ships-lock-free-scheduler-40-faster-at",
-   "date": "2026-12-27T16:03:24.567000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**MinerU 4.5.6：PDF→Markdown変換がより正確に**",
-   "summary": "複雑なPDFやスキャン、Office文書をレイアウト・表・数式つきでMarkdown/JSON化できるMinerUが更新。表や図とキャプション・脚注の対応付けや、ブロック単位の座標出力が加わり、文書をAIに食わせる前処理が楽になります。",
-   "url": "https://siliconnoon.com/open-source-radar-december-27-mineru-turns-pdfs-into-markdown/",
-   "date": "2026-12-27T16:03:23.858000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**speed.python.orgが復活、ベンチ結果が見えるように**",
-   "summary": "2024年から表示が壊れていたPython Speed Centerが修正され、30日間の性能推移グラフも追加。誰でも結果をアップロードできた穴も塞がれたので、CPythonの高速化・回帰を信頼できる数字で追えるようになりました。",
-   "url": "https://proomt.com/item/modernising-speed-python-org-60269fc1-0541-426e-b692-aafcd0aa6ded",
-   "date": "2026-12-27T16:03:23.159000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**DevinがiPhone / iPadでも使えるように**",
-   "summary": "AIコーディングエージェントDevinのiOS版が一般公開され、外出先からセッション開始・質問への回答・PRレビューができるようになりました。Proは月20ドル、Maxは月200ドル（無料枠あり）。Android版はオープンテスト中です。",
-   "url": "https://thetechsignal.co/2026/12/26/cognition-devin-ai-coding-agent-iphone-ipad/",
-   "date": "2026-12-27T16:03:22.025000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**中国発のオープンウェイトAIが一気に安く**",
-   "summary": "Ling 3.3 Flash（MIT、1Mトークン文脈）やTencent Hy4.1 Flashなどが相次ぎ公開。入力料金は100万トークンあたり0.07〜0.35ドル帯で、フロンティアモデルの4〜8ドルと比べると、エージェントを大量に回す用途のコストが桁違いに下がります。自前ホストできる選択肢も増えました。",
-   "url": "https://www.13985.com/news/china-open-weight-week-december-2026/",
-   "date": "2026-12-27T16:03:21.137000+00:00"
   }
  ]
 }
