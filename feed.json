@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-29T04:04:37.147000+00:00",
+ "generated_at": "2026-12-29T10:16:23.957000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "本番メトリクス1つごとに担当エージェントを割り当て、数値が逸れたらメトリクス・ログ・コードを調べて修正PRを開き、マージ後に回復を確認するサービスです。12月28日にProduct Huntで公開され、「監視して直すまで」をエージェントに任せる運用の形として注目されています。",
+   "summary": "",
+   "url": "https://vertical-news.pdszxh.workers.dev/article/polylane-lanes-metric-agents-dec-2026",
+   "date": "2026-12-29T10:16:23.957000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "RSSやHacker News、Reddit、X、GitHubなど複数ソースを集めてAIが採点・重複除去し、Markdownのデイリーブリーフィングにまとめるセルフホスト型のAIニュースレーダーです。v2.1.0公開後にGitHub Trending 1位となり2万スター超え。プロファイルごとに採点基準を変えられる設計が、情報収集を自動化したい開発者に刺さっています。",
+   "summary": "",
+   "url": "https://github.com/Thysrael/Horizon",
+   "date": "2026-12-29T10:16:23.225000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "クライアントとの通話を録音し、約束したことをタスクに変換して時間計測し、承認済みの工数を請求書に自動追加するサービスです。12月28日のProduct Huntで上位に入り、「言ったのに請求漏れ」を防ぐ、フリーランス／小規模チーム向けの地味に痛い課題を一気通貫で解く点が話題です。",
+   "summary": "",
+   "url": "https://ustack.app/blogs/producthunt-daily-2026-12-28",
+   "date": "2026-12-29T10:16:22.539000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "ミュンヘン工科大学のグループが、通常のチップ製造で作ったシリコンにエルビウム原子を注入し、光を吸収して設定した時刻（100万分の1秒超）に再放出する量子メモリを実証しました。まだ効率は低く極低温も必要ですが、量産可能なシリコン基板で光量子情報を「待たせる」部品が作れる点が話題です。",
+   "summary": "",
+   "url": "https://afternow.media/articles/a-chip-held-light-for-a-millionth-of-a-second-of-every-billion-particles-19-came-back-26570139",
+   "date": "2026-12-29T10:16:14.769000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール継続中（1/4 10時PTまで）＋アワード投票は1/2まで**",
+   "summary": "12/17開始のウィンターセールは1/4まで続き、Steam Awardsの投票は1/2 10時PTで締め切られます。12/22のクライアント更新ではLinuxのVulkanクラッシュやワークショップ表示不具合も修正済み。買い逃しチェックは年明け前に。",
+   "url": "https://blog.playtimeboost.com/steam-winter-sale-continues-ekoman-heads-official-new-releases-list-2026-12-29",
+   "date": "2026-12-29T10:03:54.724000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文ピックアップ（12/29）：エージェントの行動検証で注入攻撃成功率38.4%→5.3%**",
+   "summary": "arXiv新着320本から選ばれた12本の中で、CAVALはLLMエージェントの各行動を実行前に小さなスコアラで検証し、プロンプト注入攻撃の成功率を38.4%から5.3%へ下げたと報告。エージェントに実作業を任せる際の安全弁として実用に近い結果です。",
+   "url": "https://thesimind.si/papers/day/2026-12-29/",
+   "date": "2026-12-29T10:03:53.993000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**ESP32で日本語TTSが52KBフラッシュ／59KB RAMに**",
+   "summary": "kome-tts-esp32は、ESP32／S3／C3／P4向けの日本語音声合成をわずか52KBのフラッシュと59KBのRAM（ESP32-S3）で実現するApache-2.0の実装です。クラウドに繋がなくても、安いマイコン単体で日本語を喋らせる組み込み機器が作りやすくなります。",
+   "url": "https://licitpro.fr/en/resource/kome-tts-esp32",
+   "date": "2026-12-29T10:03:53.393000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**SVT-AV2 v0.1：AV1より約30%小さい動画を目指すエンコーダ初版**",
+   "summary": "AOMediaのオープンソースAV2エンコーダSVT-AV2が初の公式タグv0.1に到達（12/25公開）。x86-64／ARM64最適化つきで、同じ画質でAV1比約30%のビットレート削減が目標です。まだVOD向け中心でリアルタイム配信は未対応ですが、自分の動画で圧縮率を実測できる段階になりました。",
+   "url": "https://hardwaregeeks.com/2026/12/26/svt-av2-v0-1-first-official-encoder-release/",
+   "date": "2026-12-29T10:03:52.515000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**vLLM 0.36.0：Qwen4 MoEをNVIDIA／AMD／Intelで**",
+   "summary": "vLLM v0.36.0は1,055コミット・427人の貢献者による大型更新で、Qwen4 MoEなど新モデルの対応がNVIDIA CUDAだけでなくAMD ROCm・Intel XPUにも広がりました。手元のGPUメーカーを問わず最新モデルを自前サーバーで動かせる選択肢が増えます。",
+   "url": "https://startupcorners.com/digest/oss-release-digest-2026-W53",
+   "date": "2026-12-29T10:03:51.760000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**OpenAI Python Agents SDKにスキル／プラグインが標準搭載へ**",
+   "summary": "12/28にマージされた更新で、Skill・Pluginのネイティブ部品、GitSourceからのパッケージ読み込み、スクリプト実行の承認、アプリ紐付けMCPエンドポイントが追加されました。自作の道具立てをSDK標準の形で配布・再利用しやすくなります。",
+   "url": "https://sobasically.ai/stories/openai-python-agents-sdk-adds-native-skills-and-plugins/",
+   "date": "2026-12-29T10:03:51.068000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Claude Code 2.1.358 / Codex CLI 0.180.0：年末の現行版まとめ**",
+   "summary": "Claude CodeはOpus 5.6・Sonnet 5.6（1Mコンテキスト、API $4/$20・$2/$10/100万トークン）が既定になり、Codex CLI 0.180.0では `codex exec`/`review` に `--effort` が付き、スクリプトから推論の強さを指定できるようになりました。自動承認レビューも対象セッションで既定化されています。",
+   "url": "https://agent-config.com/this-week/2026-w53/",
+   "date": "2026-12-29T10:03:50.395000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Diffusers 0.44.0：画像編集モデルを1コマンドでHTTP公開できるように**",
+   "summary": "Hugging FaceのDiffusers 0.44.0（12/29）で、Ideogram 4.6 devによる参照画像つき編集（既定12ステップ）が使えるようになり、実験的な `diffusers serve` でパイプラインをそのままHTTPエンドポイント化できます。量子化（INT8/FP8/NVFP4混在）も追加され、より小さいGPUメモリでも動かしやすくなります。",
+   "url": "https://signal.tokenta.space/articles/hugging-face-diffusers-0440-ideogram-serve-quantization-december-29/",
+   "date": "2026-12-29T10:03:49.624000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "Ant Group系inclusionAIの新モデルは総560B・実効25Bパラメータで、テキスト・画像・動画を扱い、MITライセンスで公開されました。長文やエージェント用途を自前環境で試す選択肢が増えますが、規模が大きくローカル実行には相応のメモリが必要です。",
    "url": "https://nhip.verai.vn/en/papers/2026-12-28/6-ling-3-3-flash-inclusionai-ant-ling",
    "date": "2026-12-28T04:03:41.549000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "12月27日公開のメジャー版で、複数エージェントに「プロジェクト」を一級概念として持たせ、Project BossによるDAG調整、プロジェクト単位に閉じた共有コンテキスト、隔離されたGit worktree、レビューゲート、Docker不要のOSサンドボックスをまとめたApache-2.0の基盤です。Desktop／Hosted Web／CLI／MCP／4種SDKに対応。単一チャットでは崩れやすい多ファイル開発を、統制と承認込みで回す方向がエージェント基盤の流行りになっています。",
-   "summary": "",
-   "url": "https://agent-os.gothard.dk/news/v7.0.0.html",
-   "date": "2026-12-27T22:16:40.268000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Vercel Labsが公開したオープンソースのTypeScriptライブラリで、ブラウザとNode.jsで同じ描画APIを使えます。LinuxではCPUレンダラーによりGPUのないサンドボックスでもシェーダを描画し、ピクセル値を読み取ってテスト可能。ドキュメントもnpmパッケージに同梱され、コーディングエージェントがスクリーンショットなしで見た目の誤りを自分で直せる設計です。vercel.comのシェーダでも実運用されています（まだpre-1.0）。",
-   "summary": "",
-   "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
-   "date": "2026-12-27T22:16:39.518000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "12月21日の更新で、Google Homeアプリ内のAsk Homeがスマートホーム操作だけでなく、天気・スポーツ・地域情報・ニュースへの出典リンク付き回答、Googleカレンダー確認、リマインダーやメモ・リスト更新まで扱えるようになりました。Premium加入者は会話しながら自動化ルールを作成・修正できます。家電操作の入口がGeminiの日常アシスタントへ広がる動きとして注目されています。現時点では米国・英語で段階展開中です。",
-   "summary": "",
-   "url": "https://www.ghacks.net/2026/12/22/google-home-ask-home-gemini-automations-update/",
-   "date": "2026-12-27T22:16:38.793000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "豪州の研究チームが、QuiX Quantumの12モード／20モード窒化シリコン光量子チップで、2022年提案の決定的Grover探索が1996年の原版を上回ることを実証しました。4〜10項目の小規模リストで平均成功率99.75%（±0.07%）を記録し、Physical Review Appliedに12月24日採択。実機の欠陥に強いアルゴリズムが「理論上速い」から「実チップで勝てる」段階に入った点が話題です。規模拡大と多光子もつれは今後の課題です。",
-   "summary": "",
-   "url": "https://nrb.bg/en/australian-researchers-hit-99-75-accuracy-in-quantum-search/",
-   "date": "2026-12-27T22:16:38.140000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**国産インディー『レンガリウム』正式リリース、400円セール＆Steam Deck最適化**",
-   "summary": "通常500円がリリース記念で400円。正式版公開後43時間で17回のアップデートが入り、Steam Deckのコントローラー操作・タッチキーボード・文字視認性まで調整済みなので、寝転がって遊ぶ環境でも快適に触れます。",
-   "url": "https://innovative-production.jp/news/rengarium-brickrium-steam-100pct-400-yen-17-patches-chill-indie-deep-dive",
-   "date": "2026-12-27T22:03:37.374000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**拡散言語モデル、再学習なしで1024トークンを16ステップ生成（CDLM-Solver）**",
-   "summary": "サンプラーだけを差し替える手法で、従来1024ステップ必要な生成を16回のネットワーク評価に短縮し、約45倍高速化したと報告。既存の重みをそのまま使えるため、高速化のためにモデルを作り直す必要がありません。",
-   "url": "https://promptsmithai.pages.dev/news/cdlm-solver-sixteen-step-diffusion-sampling",
-   "date": "2026-12-27T22:03:36.642000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**M5Stack Stamp-P4X、ESP32-P4のクロックが360MHz→400MHzに**",
-   "summary": "デュアルコアの動作周波数が約11%上がった更新版モジュールです。同じStamp系の小型フォームで、より重い処理や描画をこなしやすくなります。",
-   "url": "https://news.tuxmachines.org/n/2026/12/27/9to5Linux_Weekly_Roundup_December_27th_2026.shtml",
-   "date": "2026-12-27T22:03:35.833000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**AV2エンコーダ「SVT-AV2 v0.1」正式リリース、AV1より約30%高圧縮が目標**",
-   "summary": "Linux／Windows／macOS、x86-64とARM64でビルドでき、まずは動画配信向けエンコードに対応。同じ画質でファイルや通信量を減らせる可能性を自分の素材で検証できるようになりました。リアルタイム配信・HDR・ロスレスはまだ未対応です。",
-   "url": "https://blockedge.org/2026/12/25/svt-av2-v0-1-supports-on-demand-video-encoding-on-x86-64-and-arm64/",
-   "date": "2026-12-27T22:03:35.156000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**複数アカウント用ブラウザ「Donut Browser」が無料・オープンソースで登場**",
-   "summary": "プロファイルごとにフィンガープリント・Cookie・プロキシを分け、データはローカル保存。プロファイル数は無制限で、macOS（Apple Silicon）／Windows 10・11／Linux（x64・ARM64）に対応します。有料のMultilogin系ツールの代替を無料で試せます。",
-   "url": "https://www.wcia.com/business/press-releases/globenewswire/9902247/donut-browser-announces-free-open-source-anti-detect-browser-for-multi-account-management-with-every-profile-stored-locally/",
-   "date": "2026-12-27T22:03:34.384000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**flake8-bugbear 26.12.27、見逃しやすい共有デフォルトを検出**",
-   "summary": "`lambda a=[]`やNamedTupleの`tags: list[str] = []`のように、呼び出し間で共有されてしまう可変デフォルトも警告対象になりました。誤検出も減っているので、更新するだけで既存コードの潜在バグをより拾いやすくなります。",
-   "url": "https://newreleases.io/project/pypi/flake8-bugbear/release/26.12.27",
-   "date": "2026-12-27T22:03:33.747000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**CodexやClaude CodeからGoogle AI Studioへ無料デプロイ、早期テスト中**",
-   "summary": "Googleが、Codex／Claude Code／Antigravity／OpenCodeで作ったアプリを、そのままAI Studioへ無料で公開できる仕組みをテスト中と明かしました。一般提供日や上限は未発表ですが、実現すればプロトタイプ共有のためにツールを乗り換える手間がなくなります。",
-   "url": "https://thefoundersinn.cool/blog/google-ai-studio-free-deployment-coding-agents",
-   "date": "2026-12-27T22:03:32.906000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**国立情報学研究所、8.6BのオープンLLM「LLM-jp-4.2 8B Thinking」を公開**",
-   "summary": "旧33Bモデル（スコア65.16）を上回る67.14を、約1/4の規模で達成。Apache 2.0で、65,536トークンの文脈に対応しFP8／GGUF版もあるので、より小さいPC・GPUでも日本語推論モデルをローカルで試しやすくなりました。",
-   "url": "https://www.standardtopic.com/story/42639/nii-releases-open-llm-jp-4-2-model",
-   "date": "2026-12-27T22:03:32.008000+00:00"
   }
  ]
 }
