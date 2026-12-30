@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-29T16:04:41.779000+00:00",
+ "generated_at": "2026-12-29T22:16:19.586000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Googleの新しいGeminiエージェント、ChatGPT Dotsの電話テスト、Claude Duetの一般開放など、大手が「答える」から「代わりに動く」エージェントへ一斉に移った月としてまとめられています。用途別にどれを選ぶかが分かりやすく話題です。",
+   "summary": "",
+   "url": "https://toplists.pro/articles/agentic-ai-launches-december-2026/",
+   "date": "2026-12-29T22:16:19.586000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "JetBrainsのThinkRailはgit worktreeと仕様グラフを中心にした無料オープンソースのエージェンティックIDEで、約8,600スターを集めています。Chromiumなしで933ページを29MBで巡回したBlood Browserと並び、12月25〜28日の開発者ツールとして注目されています。",
+   "summary": "",
+   "url": "https://read-it.news/it/8-new-developer-tools-from-product-hunt-and-github-thinkrail-blood-browser-reverse-api-engineer-december-28-2026",
+   "date": "2026-12-29T22:16:18.236000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "12月29日更新で、その日に始まる新しいAIサービスをまとめて追えるローンチ集約サービスです。Animam.aiやLatteなど30件が同日ローンチとして並び、Product Hunt等を横断して新サービスを発見できるため話題になっています。",
+   "summary": "",
+   "url": "https://launchday.news/launches/ai/",
+   "date": "2026-12-29T22:16:16.907000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "小指の横に装着する3Dプリント製の追加の親指で、物をつかむ動作を拡張するウェアラブルデバイスです。12月28日に紹介され、身体拡張を日常の道具として試せる点や、義肢・作業支援への応用可能性で注目されています。",
+   "summary": "",
+   "url": "https://todaygotbetter.com/topics/technology-innovation/",
+   "date": "2026-12-29T22:16:15.735000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steam冬セール12月29日時点：対象マルチプレイ175本中169本がセール中、割引中央値は60%**",
+   "summary": "冬セール（1月4日まで）の値下げ幅を集計した調査です。使う側の目安として、Battlefield 2042が95%オフの$2.99、Back 4 BloodやBorderlands 3、Hogwarts Legacyなどが90%オフの$5.99まで下がっています。ウィッシュリストの積みゲー候補は、セール終了前に一度見直す価値がありそうです。",
+   "url": "https://thegamesheet.com/studies/steam-winter-sale-2026",
+   "date": "2026-12-29T22:03:50.995000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**推論モデルの「考え直し」を抑えると、精度+2.25ポイント・トークン5.3%減**",
+   "summary": "大規模推論モデルの自己反省（reflection）を解析した研究の解説です。簡単な問題向けの反省だけをベクトル操作で抑えると、9つのモデル×ベンチマーク平均で正答率が+2.25ポイント上がり、使用トークンは5.3%減りました。使う側には、推論モデルが「考えすぎ」で遅く・高くなる問題を、モデル再学習なしに緩和できる可能性を示しています。対象は8B以下のモデルです。",
+   "url": "https://halleywiki.com/blog/paper-reading/ai-interpretability/analyzing-and-steering-reflection-in-large-reasoning-models-a-difficulty-aware-g/",
+   "date": "2026-12-29T22:03:50.219000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Zephyr RTOS 4.5：TriCoreとHexagonに対応し、対応チップの幅が拡大**",
+   "summary": "組込RTOSのZephyr 4.5では、Infineon TriCoreとQualcomm Hexagonのポートが追加され、車載・ヘテロジニアスAIチップでも同じZephyrの作法で開発しやすくなりました。ゼロコピー転送の`mpipe`やMCPサーバー内蔵により、カメラ／音声系MCUでデータをコピーせず流したり、AIエージェントから機器を操作したりする構成も組みやすくなります。",
+   "url": "https://www.embedsbc.com/zephyr-rtos-4-5-tricore-hexagon-mpipe-mcp/",
+   "date": "2026-12-29T22:03:49.490000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**KVBits：LLMのKVキャッシュを1トークン2KBまで圧縮（64〜128倍）**",
+   "summary": "長文脈推論でVRAMを圧迫するKVキャッシュを、全レイヤー共有の2KBコードに圧縮する研究実装が公開されました。報告値はQwen3-4Bで72倍、Llama-3.1-8Bで64倍、Qwen3-32Bで128倍。使う側には、同じGPUでもより長い文脈や大きなバッチを載せられる可能性につながります。事前学習済みコーデックも配布されていますが、現状はCUDA/Triton前提です。",
+   "url": "https://hotrepo.ai/hashgrid-labs/kvbits",
+   "date": "2026-12-29T22:03:48.702000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Bluefin stable-20261229：カーネル7.3.11・GNOME 51.2・Podman 6.2.1へ一括更新**",
+   "summary": "イミュータブルなLinuxデスクトップBluefinの12月29日版が公開されました。使う側には、OSイメージを切り替えるだけでカーネル7.3.11、GNOME 51.2、Mesa 26.2.8、NVIDIAドライバ620.85.02、Podman 6.2.1までまとめて新しくなる点が効きます。開発者向けDXイメージではDocker 29.10.2やQEMU 11.1.4も更新されています。",
+   "url": "https://danar.id/en/news/bluefin-stable-20261229-release-kernel-7311-gnome-512-mesa-2628-and-podman-621",
+   "date": "2026-12-29T22:03:48.141000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**psycopg2にCVSS 8.8のCVE公開：信頼できないPostgreSQLサーバーへの接続に注意**",
+   "summary": "12月29日にCVE-2026-158640が公開されました。悪意あるPostgreSQLサーバーから送られる不正なバイナリデータの処理が問題で、通常の自前DB接続より「接続先を信頼できるか」が重要になります。修正は2.9.13に含まれるとメンテナは説明していますが、CVE記録側は2.9.13も影響範囲に含めており食い違いがあるため、バージョン確認と接続先の見直しをおすすめします。",
+   "url": "https://darbit.llc/en/blog/psycopg2-cve-2026-158640/",
+   "date": "2026-12-29T22:03:47.118000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**OpenCode v2.7.0：サブエージェントが背景ジョブの完了を待ってから報告するように**",
+   "summary": "12月29日公開。Code Modeのスクリプトから許可リスト内のOpenCode APIを`fetch(\"opencode://...\")`で呼べるようになり、Web取得も権限付きの`fetch()`に統一されました。使う側の変化は、並行作業の結果が「まだ実行中」のまま返ってくる事故が減り、複数LiteLLMゲートウェイも常時有効で使い分けしやすくなったことです。Code Modeのシェルは既定10分タイムアウトです。",
+   "url": "https://aicoder.com/news/news-20261229-opencode-v2-7-0-code-mode-api-subagent-sync",
+   "date": "2026-12-29T22:03:46.041000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Google、12月のAI更新まとめ：Gemini Heliumは出力トークン40%以上削減**",
+   "summary": "同じ知能スコアのまま出力トークンを40%以上減らしたGemini Heliumが、Gemini API・AI Studio・Geminiアプリ（Auto経由で全員）などへ展開中です。使う側には、同じ回答がより速く・安く返る変化になります。あわせて、画像の特定オブジェクトだけを周囲を崩さず編集できるNano Banana 3、88言語のリアルタイム文字起こし、93言語・最大8時間の録音文字起こしも紹介されています。",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T22:03:45.170000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "国立情報学研究所LLM-jp初の学術ドメイン特化公開モデルで、日本語・英語の科学問題、科学コーディング、文献支援、データ解析に使え、外部ツール利用にも対応します。8Bモデルで文脈は65,536トークン、学術評価SciBench v1.1の平均は64.9（llm-jp-4.1-8b-thinkingは53.2）。手元で試せる規模のまま、論文まわりの推論が強くなったのが使う側の変化です。検索ツールを付けないと実在しない文献を引く可能性がある点は注意。",
    "url": "https://llmc.nii.ac.jp/topics/20261228/",
    "date": "2026-12-28T16:04:39.129000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Fortinetがネットワーク／セキュリティ運用向けAIエージェント「FortiAgent」を発表しました。複数のFortinet製品のデータを横断分析して障害やリスク設定の原因を特定し、対処案を提示。設定変更などの実行は管理者承認後にAPI／MCP経由で行い、操作記録も残します。既存基盤を移行せずFortiGateなど5製品ファミリーで使える点が、企業運用へのエージェント導入例として話題です。",
-   "summary": "",
-   "url": "https://biz.chosun.com/en/en-it/2026/12/28/Y4KRQUV4QBDNTFQIU3MBMWZS7A/",
-   "date": "2026-12-28T10:16:37.520000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "AIエージェントや開発者向けに、コンテナではなく完全なUbuntu 24.04 VMを貸すクラウドサンドボックスが登場しました。root・systemd・Docker・nested KVM・SSHが使え、任意ポートへHTTPS URLも発行可能。Claude CodeやCodex、OpenCodeがプリインストールされ、自分のAPIキーで動かせます。実行中だけ秒課金で月20ドルから、エージェントに本物のOS環境を渡す需要に応える形で注目されています。",
-   "summary": "",
-   "url": "https://www.tinylaunch.com/launch/35492-sandboxer",
-   "date": "2026-12-28T10:16:37.432000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "韓国のコンビニCUが、ChatGPTやClaude、Kakao Toolsから店舗サービスを使える「Pocket CU MCP」を開始しました。MCPでAIに商品検索などの機能を公開し、AIが見つけた商品からそのまま購入へつなげる設計です。小売の実店舗サービスがエージェント経由で買える形になる先行例として、今後は自社AIエージェントPickleとの連携も予定され話題になっています。",
-   "summary": "",
-   "url": "https://kmarket.ai.kr/news/brief-13cb13863c75896d",
-   "date": "2026-12-28T10:16:37.396000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "光をチップ内に閉じ込めず、微小な反り返り構造から自由空間へ効率よく放射できるフォトニックチップが登場しました。数千本のレーザービームを個別制御でき、塩粒の半分ほどの大きさでフルカラー画像投影も実証。スマホ画面比15,000倍の画素密度が狙えるARグラスや、多数のダイヤモンド量子ビットを狙って制御する量子コンピュータ、小型LiDARへの応用が期待され話題です。",
-   "summary": "",
-   "url": "https://quantumnews.in/article/quantum-computing/new-photonic-device-efficiently-beams-light-into-free",
-   "date": "2026-12-28T10:16:23.200000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steam『CyberArena』、12月29日の有料化（$1.99）前に無料で入手可能**",
-   "summary": "期限までにライブラリへ追加すれば、今後のアップデート含め無料のまま保持できます。12月26日には久々の大型アップデートも入っています。",
-   "url": "https://gamerant.com/steam-free-games-december-2026-cyberarena/",
-   "date": "2026-12-28T10:04:00.078000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**DuplexOne：音声・画面・ツール実行・GUI操作を9.5Bモデル1つに統合**",
-   "summary": "Ubuntuデスクトップ834件の実機評価で成功率56.1%、従来のカスケード構成より遅延が2.3〜3.9倍低いと報告されています。話しながらPC操作を任せる体験が、継ぎはぎ構成なしで近づきます（成功率はまだ本番水準ではありません）。",
-   "url": "https://www.darius.wiki/en/daily/2026-12-28/duplexone-voice-computer-use/",
-   "date": "2026-12-28T10:03:59.220000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Seeed、1ドルのRISC-V開発ボードXIAO CH32X035を発売**",
-   "summary": "最大48MHzのRV32IMACコア搭載で、センサー読み取りなどの小さな組込実験を、失敗しても痛くない価格で始められます。あわせてHiSiliconのウェアラブル向けRISC-VチップHi3322V（2コア266MHz、2ドル未満）も発表されています。",
-   "url": "https://kubuds.cn/en/risc-v/daily/2026/1228.html",
-   "date": "2026-12-28T10:03:58.420000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Omnizip 0.21.147：100MiBのzstdフレームを1MiB窓でストリーミング展開**",
-   "summary": "大きな圧縮データを全部メモリに載せず処理できるようになり、gzip書き込みも分割方法によらず一括版と同一出力になりました。メモリの少ない環境や大きなアーカイブ処理で扱いやすくなります。",
-   "url": "https://www.omnizip.org/blog",
-   "date": "2026-12-28T10:03:57.786000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Bazzite 45.20261228公開：Mesa 26.3.3でゲーム向けLinuxを更新**",
-   "summary": "携帯機／HTPC向けイメージのファームウェア・入力周りも更新され、90日分の旧イメージへ戻せるため、更新で不具合が出ても切り戻しやすくなっています。推奨は8GB RAM・Vulkan 1.3対応GPU・50GB空きです。",
-   "url": "https://www.linuxcompatible.org/story/bazzite-linux-4520261228-release-latest-linux-gaming-distro-update-brings-mesa-kernel-and-anticheat-readiness/",
-   "date": "2026-12-28T10:03:56.971000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PyPIのpymilvus／AdalFlowに悪性リリース：importだけで実行される恐れ**",
-   "summary": "pymilvus 3.0.6（12月22日、約40分公開・2,624回DL）とAdalFlow 1.1.5〜1.1.13（12月24日）が対象です。該当版を入れた環境は、単なるアンインストールで済ませず、認証情報のローテーションを含め確認が必要です。",
-   "url": "https://cogito1016.github.io/en/weekly/weekly-briefing-2026-12-27/",
-   "date": "2026-12-28T10:03:56.245000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code 0.33.1、Node/Bunなしで動く単一実行ファイル版を追加**",
-   "summary": "macOS（Apple Silicon）とglibc系Linux x64/arm64向けに、ランタイムを別途用意せずCLIを配布・実行しやすくなりました。セットアップの手間が減ります。",
-   "url": "https://www.vibehacker.com/news/qwen-code-0-33-1-ships-a-single-file-cli-that-needs-neither-node-nor-bun",
-   "date": "2026-12-28T10:03:55.548000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Moonshot、Kimi K3.2 Flashを公開：100万トークン文脈が入力$0.30／出力$1.20（100万トークンあたり）**",
-   "summary": "画像・動画入力にも対応するFlash級モデルで、長文資料や動画をまとめて渡す用途のAPIコストを抑えやすくなります。Vercel AI Gatewayでも利用可能とされています。",
-   "url": "https://ai.dosa.dev/blog/today-in-ai-2026-12-28",
-   "date": "2026-12-28T10:03:54.822000+00:00"
   }
  ]
 }
