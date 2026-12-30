@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-29T22:16:19.586000+00:00",
+ "generated_at": "2026-12-30T04:04:08.192000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで4本が無料配布中（12月29日時点）**",
+   "summary": "FrogPop、The Rite、The Endgame is ME、Necropolisの4本が100%オフでライブラリに追加できます。無料期間が明示されていないため、気になるものは早めに確保しておくのが安全です。",
+   "url": "https://www.cbr.com/steam-gamers-can-grab-4-new-free-games-available-now/",
+   "date": "2026-12-30T04:04:08.192000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**FastLoop：ループ型LLMを精度そのまま2倍以上速く推論**",
+   "summary": "12月29日のarXiv論文。学習不要の推論ライブラリで、Dory1.0-4Bでは4ループ推論比で2倍以上高速化しつつ、メモリは1ループ並み、精度低下は有意でないと報告。llama.cppとMLXへの移植もあるため、ローカルでループ型モデルを試す敷居が下がります。",
+   "url": "https://benchmark-radar.org/records/arxiv/2612.43564/",
+   "date": "2026-12-30T04:04:07.459000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**約20ドルのESP32-S31基板が1台限定のLTE基地局に（実証実験）**",
+   "summary": "オープンソースのChipCellが、外部SDRなしでスマホ1台をLTE接続しページ配信まで実証しました。速度は56.2kbpsと56kモデム並みで、音声・SMS・複数台は非対応。実用品ではありませんが、安いマイコンで携帯網の仕組みを学べる題材として面白い一歩です。電波発射には許可が要る点にも注意。",
+   "url": "https://verinu.news/en/developer-turns-20-esp32-s31-board-into-a-limited-4g-base-station/",
+   "date": "2026-12-30T04:04:06.740000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**lzbench v2.5、zstd 1.6や高速展開モード付きzxcを収録**",
+   "summary": "12月29日公開の圧縮ベンチマーク集。zstd 1.6.0はAArch64での展開が速くなり、zxc 1.1.0には展開速度優先（サイズは少し増える）と圧縮速度優先のモードが追加されました。用途に合わせて「速く開く／速く固める」を選んで比較できます。",
+   "url": "https://github.com/inikep/lzbench/blob/master/CHANGELOG",
+   "date": "2026-12-30T04:04:05.960000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**OBS Studio 33.1、VST3エフェクトとWindowsのASIOに標準対応**",
+   "summary": "12月29日公開。これまでVST 2.xだけだった音声フィルタにVST3が使えるようになり、サイドチェーンで「話す間だけBGMを下げる」ような処理も可能に。WindowsではASIO入出力をプラグインなしで扱えます。古すぎる一部プラグインは読み込まれなくなるので、更新前に確認を。",
+   "url": "https://fosswire.org/news/obs-studio-331-adds-native-vst3-audio-filter-support-and-win",
+   "date": "2026-12-30T04:04:04.892000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**python-bidi 0.7.0、PyPy 8とWindows ARM64でもそのまま使えるように**",
+   "summary": "12月29日公開。双方向テキスト処理ライブラリのwheel対応が広がり、PyPy 8.0/8.1（Python 3.11/3.12）とWindows ARM64向けが追加されました。ビルド不要でインストールできる環境が増える一方、Python 3.10はサポート終了で3.11以上が必要です。",
+   "url": "https://meirkriheli.com/en/2026/12/python-bidi-0-7-0-released/",
+   "date": "2026-12-30T04:04:04.020000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**OpenClaw v2026.12.23、長時間のコーディング作業が途中で止まりにくく**",
+   "summary": "12月29日公開。ACP経由のシェルコマンドは15分無出力でも打ち切られなくなり、1ターンの上限は48時間に。Codexサンドボックスではdenyパターンがallowより優先されるようになり、GitHub Copilotの月間枠を使い切った場合の自動フォールバックも入りました。長く走らせるエージェント作業が安定します。",
+   "url": "https://aicoder.com/news/news-20261229-openclaw-v2026-12-23-codex-sandbox-acp-security",
+   "date": "2026-12-30T04:04:03.334000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**TinyASRがApache 2.0に、約35MBでオフライン音声認識を組み込めるように**",
+   "summary": "TelegramのTinyASRは、1言語パック30〜38MiB・メモリ約40〜46MBで、スマホやPC、ブラウザ（WebAssembly）上でネットなしに文字起こしできます。38パックで75言語・表記に対応し、12月29日にライセンスがGPLからApache 2.0へ変わったことで、クローズドソースのアプリにも同梱しやすくなりました。",
+   "url": "https://explainx.ai/blog/telegram-tinyasr-on-device-speech-recognition-30-mb-75-languages-gpl-december-2026?utm_source=rss&utm_medium=feed&utm_campaign=blog",
+   "date": "2026-12-30T04:04:02.213000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "生成AIサービス「Stella AI」が12月28日からClaude Sonnet 5.6を提供開始。使う側の変化は、大量資料の読み取り精度です。Anthropic公表値では540ページの社内文書に仕込まれた誤りの検出率が前モデルの65%から94%に上がり、契約書やマニュアルの見落としチェックをAIに任せやすくなりました。",
    "url": "https://news.infoseek.co.jp/article/prtimes_000000114_000138218/",
    "date": "2026-12-28T22:04:12.305000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamで鉄道DLC2本が1月4日まで無料保持可能**",
-   "summary": "通常6.99ドルの「The Holiday Express」と5.99ドルの「Metrolink Holiday Train Pack」が、ウィンターセール終了の1月4日まで無料でライブラリに追加して保持できます。Metrolink側はTrain Sim World 7とSan Bernardino Lineアドオンが別途必要なので注意。Holiday Expressは単体の0ドル「Add to Account」オファーを選ぶのがポイントで、バンドル側は有料です。",
-   "url": "https://play.clearroomguide.com/news/steam-holiday-train-dlc-free-january-4-2027",
-   "date": "2026-12-28T16:04:44.147000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**DeLM：管理役なしで2エージェントが共有ログだけで協調する研究**",
-   "summary": "中央の管理エージェントを置かず、追記専用の共有ログと排他クレーム付きタスクキューだけでコーディングエージェント同士を協調させる手法のプレプリント解説です。Terminal-Bench 4.0の長タスク10件で、2エージェント構成が85.00%（GPT-6-Astra）／93.33%（Claude Opus 5.5）と単体ハーネスの71.67%／81.67%を上回り、終了も1.54倍／2.02倍速くなりました。使う側には「並列化の待ち時間（bubble）を減らす設計」がそのまま応用できますが、プレプリントでプロンプト条件の差という交絡も指摘されています。",
-   "url": "https://halleywiki.com/blog/paper-reading/ai-agent/decentralized-multi-agent-shared-context/",
-   "date": "2026-12-28T16:04:43.573000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Seeed XIAO CH32X035、USB-C付きRISC-V基板が1ドルに**",
-   "summary": "Seeed Studio最安のXIAO基板で、48MHz RISC-V（WCH CH32X035）、20KB SRAM、62KBフラッシュ（アプリ用は46KB）、18 GPIO、USB-C搭載で1.00ドル。無線はありませんが、USB周辺機器や使い捨て試作を1ドル基板で作れるようになりました。回路図とKiCadファイルも公開。初回1,000個は完売し、現在はバックオーダー受付中です。Arduino IDE／PlatformIO対応ですが、WCH公式Arduinoコアへの取り込みは審査中とのこと。",
-   "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
-   "date": "2026-12-28T16:04:43.008000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Waterfox 6.7.11、ブラウザ更新だけでAV1再生と圧縮ライブラリが新しく**",
-   "summary": "12月28日公開のWaterfox 6.7.11は、AV1デコーダをdav1d 1.6.0に更新し、マルチスレッドでの動画再生時のメモリ使用量が減り、稀な再生問題も直りました。あわせてRust製圧縮ライブラリzlib-rs 0.6.10、brotli 9.1.6、brotli-decompressor 6.4.2へ更新。自分でコーデックを入れ替えなくても、ブラウザを更新するだけで動画とWeb圧縮の土台が軽く・安全側になるのが使う側の変化です。",
-   "url": "https://www.waterfox.com/releases/6.7.11/",
-   "date": "2026-12-28T16:04:42.414000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**x86Sim 0.22.1、LinuxでApple端末ファームウェアの実験範囲が拡大**",
-   "summary": "オープンソースのx86Simが12月27〜28日に連続リリースされ、通常のx86-64 LinuxでAppleシミュレータに加え実機ファームウェアとの実験的なやり取りが進み、SafariのWebAssemblyやSwiftアプリの安定性も直りました。ただし初回起動は16〜19GB、以降も約5.5GBのメモリを使い、Vision Proはホーム画面に届かず、Appleのライセンス範囲外の使い方です。Macなしで試せる範囲は広がりましたが、実機や公式シミュレータの代替にはまだなりません。",
-   "url": "https://gadgetlistings.com/blog/x86sim-0221-linux-apple-device-firmware-ios-simulator-december-2026",
-   "date": "2026-12-28T16:04:41.434000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**FastAPI 0.169、既存アプリにMCPサーバーを同居できるように**",
-   "summary": "`app.mcp()`を呼ぶだけで`/mcp`にMCPサーバーが立ち、`@mcp.tool`を付けたPython関数をAIアシスタントが直接呼べるようになりました。別サーバーを立てずに、今のFastAPIアプリの関数をAIツール化できるのが変化です。Python 3.11以上、`mcp` extraの追加が必要。注意点としてFastAPI側の認証（Depends）はMCPツールには効かないので、公開する場合は`app.mcp(auth=...)`で別途認証を付ける必要があります。",
-   "url": "https://runtimewire.com/article/fastapi-turns-python-functions-into-ai-tools-without-a-separate-server",
-   "date": "2026-12-28T16:04:40.580000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Multica 0.18.0、複数コーディングエージェントの待ち合わせが自動化**",
-   "summary": "Claude CodeやCodexなどを束ねるMulticaの新版では、親issue担当エージェントを「子issueが全部終わってから開始」に設定でき、子を1件ずつ手で閉じる手間がなくなります。2段階認証（パスキー／認証アプリ）が全ユーザーに開放され、ページを閉じた後でも届くブラウザ通知も追加。Codexが1分以上出力しないと止まって再試行される問題も直りました。複数エージェント作業の見落としと待ち時間が減る更新です。",
-   "url": "https://darbit.llc/en/blog/multica-0-18-0-coding-agent-coordination/",
-   "date": "2026-12-28T16:04:39.795000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**学術特化の日本語8Bモデル「sci-llm-jp-4-8b-thinking」公開**",
-   "summary": "国立情報学研究所LLM-jp初の学術ドメイン特化公開モデルで、日本語・英語の科学問題、科学コーディング、文献支援、データ解析に使え、外部ツール利用にも対応します。8Bモデルで文脈は65,536トークン、学術評価SciBench v1.1の平均は64.9（llm-jp-4.1-8b-thinkingは53.2）。手元で試せる規模のまま、論文まわりの推論が強くなったのが使う側の変化です。検索ツールを付けないと実在しない文献を引く可能性がある点は注意。",
-   "url": "https://llmc.nii.ac.jp/topics/20261228/",
-   "date": "2026-12-28T16:04:39.129000+00:00"
   }
  ]
 }
