@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-31T04:04:15.879000+00:00",
+ "generated_at": "2026-12-31T10:16:23.593000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "Linux系OSのdeepinが12月30日に安定版27.0.0を公開し、内蔵ブラウザのWebページ操作・会話をまたぐメモリ・スキルの再利用をAIアシスタントに追加しました。注目は単体機能より「Agent OS」構想で、エージェントの識別・権限・監査・確認手順をOS側で標準化し、誤操作しても権限と保存前確認で止め、ログで追跡できる基盤を目指す点です。エージェントをアプリではなくOSの管理対象にする流れとして話題です。",
+   "summary": "",
+   "url": "https://xenospectrum.com/en/deepin-27-ai-assistant-agent-os/",
+   "date": "2026-12-31T10:16:23.593000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "12月29日のGitHubで約4,313スターを集め急上昇した、約35MBの量子化モデルで75言語に対応するオンデバイス音声認識です。サーバーなしでスマホやブラウザ上で文字起こしできるのが売りで、プライバシーとオフライン動作を両立したい開発者に刺さっています。音声入力をアプリに組み込むハードルが「API課金」から「35MBの同梱」に下がる点が話題です。",
+   "summary": "",
+   "url": "https://www.ghtrends.dev/daily/2026-12-30/",
+   "date": "2026-12-31T10:16:22.820000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "12月30日のProduct Huntで1位になった無料Macウィジェットで、「今鳴った通知音はどのアプリ／サイトか」を特定してリンクで戻れるようにする小さなツールです。通知音だけ聞こえて出所が分からない、という日常のモヤモヤを一点突破で解く分かりやすさが受けて、194ポイントを集めました。大きなAIサービスより「地味に毎日困ること」を潰すアプリが伸びる流れの好例です。",
+   "summary": "",
+   "url": "https://ustack.app/blogs/producthunt-daily-2026-12-30",
+   "date": "2026-12-31T10:16:21.392000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "NTT・慶應大・九州大が12月29日のプレプリントで、光通信部品で組んだ計算機でGPT-2（1.24億パラメータ）等の主要な行列積を実際に光で計算したと報告しました。波長×チャネルの組み合わせごとに乗算が並列に走る仕組みで、同じ光路を「データ伝送」と「計算」で切り替え可能（電子側の切替は中央値3.9マイクロ秒）。品質はデジタル比でperplexity約2倍とまだ粗いですが、AIデータセンターで通信と計算を同じ光配線に寄せる方向性が見えるのが話題です。",
+   "summary": "",
+   "url": "https://allatra.media/ai-tech/ai-tech-photonic-networking-chiplets",
+   "date": "2026-12-31T10:16:20.450000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**無料の『CyberArena』、有料化前に確保できる期間が延長**",
+   "summary": "12月29日に有料化予定だったローグライクシューターが、1月5〜8日ごろまで無料のままに。今ライブラリに入れておけば有料化後も無料で保持でき、更新も受け取れます。予定価格は1.99ドル前後とされています。",
+   "url": "https://screenrant.com/steam-free-game-deadline-extended-january-2027/",
+   "date": "2026-12-31T10:03:35.760000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**AIエージェント同士で実験の「コツ」を引き継ぐ研究**",
+   "summary": "量子光学受信機の実験で、前の課題の記憶を引き継いだエージェントは新しい課題を半分未満の時間で同水準まで学習し、誤り率は従来最良比29%低下。実験ノウハウを人が毎回教え直さなくて済む未来に近づく結果です（プレプリント）。",
+   "url": "https://bleen.au/articles/research-espirit-lets-ai-agents-pass-on-practical-laboratory-53f17",
+   "date": "2026-12-31T10:03:35.144000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Waveshare ESP32-C5 DINレールリレー、Wi-Fi 6とRS485搭載**",
+   "summary": "産業向け1chリレーに、デュアルバンドWi-Fi 6＋BLE、RS485、8MB PSRAM／32MBフラッシュ、5〜36V電源、RTC、USB-Cを搭載。配電盤にそのまま付けて、無線と有線の両方から機器を制御しやすくなります。",
+   "url": "https://www.cnx-software.com/2026/12/31/",
+   "date": "2026-12-31T10:03:34.471000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**SVT-AV2 v0.1公開、AV1より約3割小さい動画が視野に**",
+   "summary": "AV2エンコーダの初の正式版が出ました。研究用ソフトウェアの測定では同画質で必要データがVMAF基準33.79%減。将来、同じ回線でも高画質な配信や小さいファイルが期待できますが、対応スマホ・TVはまだ確認できていません。",
+   "url": "https://4k8ktv.jp/en/2026/12/31/svt-av2-v0-1-av2-vs-av1-efficiency-2026/",
+   "date": "2026-12-31T10:03:33.715000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**PocketNT 0.5.2、Androidアプリ内でWindowsプログラムを実行**",
+   "summary": "仮想マシンもrootもなしに、通常のAndroidアプリの中でNTカーネルを動かしてWindowsプログラムをそのまま読み込むOSS（GPL-3.0）です。Windows自体は含まれず別途ライセンスが必要ですが、スマホでWindowsソフトを試す敷居が下がります。",
+   "url": "https://en.technotesarabic.com/2026/12/technotes-daily-2026-12-31.html",
+   "date": "2026-12-31T10:03:33.104000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Python 3.16.0 alpha 3、None合体演算子 `??` を導入**",
+   "summary": "`x ?? fallback` と書くだけで、xがNoneのときだけ代替値を返せるようになります。あわせて `uuid4()` が約15倍高速化するなど、日常コードが短く速くなる変更が入りました。まだ開発版なので本番利用は3.15系が無難です。",
+   "url": "https://tec-craft.dev/en/articles/python-3-16-0-alpha-3-pep-824-changes",
+   "date": "2026-12-31T10:03:32.292000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code 0.35.1、ワークフローの事前確認と失敗レポートを追加**",
+   "summary": "保存したワークフローが何を実行するか事前にプレビューでき、エージェントの失敗も進捗・トークン使用量・承認待ちと並べて確認できます。実行中ジョブや履歴の再取得も再送信なしでできるようになり、長い作業の見通しが立てやすくなりました。",
+   "url": "https://coinstelegram.com/news/ai-news-2026-12-31-qwen-code-workflow-preview/",
+   "date": "2026-12-31T10:03:31.431000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Grok 5ベータ、一部ユーザーに先行公開**",
+   "summary": "12月31日にベータが一部のユーザーへ開かれました。一般公開日は未発表で、今すぐ全員が使えるわけではなく、現行の最新はGrok 4.7のままです。先行組のフィードバックで磨かれてから広く使えるようになる見込みです。",
+   "url": "https://penchan.co/ja/ai/grok/grok-5/",
+   "date": "2026-12-31T10:03:30.734000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "TelegramのTinyASRは、1言語パック30〜38MiB・メモリ約40〜46MBで、スマホやPC、ブラウザ（WebAssembly）上でネットなしに文字起こしできます。38パックで75言語・表記に対応し、12月29日にライセンスがGPLからApache 2.0へ変わったことで、クローズドソースのアプリにも同梱しやすくなりました。",
    "url": "https://explainx.ai/blog/telegram-tinyasr-on-device-speech-recognition-30-mb-75-languages-gpl-december-2026?utm_source=rss&utm_medium=feed&utm_campaign=blog",
    "date": "2026-12-30T04:04:02.213000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Googleの新しいGeminiエージェント、ChatGPT Dotsの電話テスト、Claude Duetの一般開放など、大手が「答える」から「代わりに動く」エージェントへ一斉に移った月としてまとめられています。用途別にどれを選ぶかが分かりやすく話題です。",
-   "summary": "",
-   "url": "https://toplists.pro/articles/agentic-ai-launches-december-2026/",
-   "date": "2026-12-29T22:16:19.586000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "JetBrainsのThinkRailはgit worktreeと仕様グラフを中心にした無料オープンソースのエージェンティックIDEで、約8,600スターを集めています。Chromiumなしで933ページを29MBで巡回したBlood Browserと並び、12月25〜28日の開発者ツールとして注目されています。",
-   "summary": "",
-   "url": "https://read-it.news/it/8-new-developer-tools-from-product-hunt-and-github-thinkrail-blood-browser-reverse-api-engineer-december-28-2026",
-   "date": "2026-12-29T22:16:18.236000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "12月29日更新で、その日に始まる新しいAIサービスをまとめて追えるローンチ集約サービスです。Animam.aiやLatteなど30件が同日ローンチとして並び、Product Hunt等を横断して新サービスを発見できるため話題になっています。",
-   "summary": "",
-   "url": "https://launchday.news/launches/ai/",
-   "date": "2026-12-29T22:16:16.907000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "小指の横に装着する3Dプリント製の追加の親指で、物をつかむ動作を拡張するウェアラブルデバイスです。12月28日に紹介され、身体拡張を日常の道具として試せる点や、義肢・作業支援への応用可能性で注目されています。",
-   "summary": "",
-   "url": "https://todaygotbetter.com/topics/technology-innovation/",
-   "date": "2026-12-29T22:16:15.735000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steam冬セール12月29日時点：対象マルチプレイ175本中169本がセール中、割引中央値は60%**",
-   "summary": "冬セール（1月4日まで）の値下げ幅を集計した調査です。使う側の目安として、Battlefield 2042が95%オフの$2.99、Back 4 BloodやBorderlands 3、Hogwarts Legacyなどが90%オフの$5.99まで下がっています。ウィッシュリストの積みゲー候補は、セール終了前に一度見直す価値がありそうです。",
-   "url": "https://thegamesheet.com/studies/steam-winter-sale-2026",
-   "date": "2026-12-29T22:03:50.995000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**推論モデルの「考え直し」を抑えると、精度+2.25ポイント・トークン5.3%減**",
-   "summary": "大規模推論モデルの自己反省（reflection）を解析した研究の解説です。簡単な問題向けの反省だけをベクトル操作で抑えると、9つのモデル×ベンチマーク平均で正答率が+2.25ポイント上がり、使用トークンは5.3%減りました。使う側には、推論モデルが「考えすぎ」で遅く・高くなる問題を、モデル再学習なしに緩和できる可能性を示しています。対象は8B以下のモデルです。",
-   "url": "https://halleywiki.com/blog/paper-reading/ai-interpretability/analyzing-and-steering-reflection-in-large-reasoning-models-a-difficulty-aware-g/",
-   "date": "2026-12-29T22:03:50.219000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Zephyr RTOS 4.5：TriCoreとHexagonに対応し、対応チップの幅が拡大**",
-   "summary": "組込RTOSのZephyr 4.5では、Infineon TriCoreとQualcomm Hexagonのポートが追加され、車載・ヘテロジニアスAIチップでも同じZephyrの作法で開発しやすくなりました。ゼロコピー転送の`mpipe`やMCPサーバー内蔵により、カメラ／音声系MCUでデータをコピーせず流したり、AIエージェントから機器を操作したりする構成も組みやすくなります。",
-   "url": "https://www.embedsbc.com/zephyr-rtos-4-5-tricore-hexagon-mpipe-mcp/",
-   "date": "2026-12-29T22:03:49.490000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**KVBits：LLMのKVキャッシュを1トークン2KBまで圧縮（64〜128倍）**",
-   "summary": "長文脈推論でVRAMを圧迫するKVキャッシュを、全レイヤー共有の2KBコードに圧縮する研究実装が公開されました。報告値はQwen3-4Bで72倍、Llama-3.1-8Bで64倍、Qwen3-32Bで128倍。使う側には、同じGPUでもより長い文脈や大きなバッチを載せられる可能性につながります。事前学習済みコーデックも配布されていますが、現状はCUDA/Triton前提です。",
-   "url": "https://hotrepo.ai/hashgrid-labs/kvbits",
-   "date": "2026-12-29T22:03:48.702000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Bluefin stable-20261229：カーネル7.3.11・GNOME 51.2・Podman 6.2.1へ一括更新**",
-   "summary": "イミュータブルなLinuxデスクトップBluefinの12月29日版が公開されました。使う側には、OSイメージを切り替えるだけでカーネル7.3.11、GNOME 51.2、Mesa 26.2.8、NVIDIAドライバ620.85.02、Podman 6.2.1までまとめて新しくなる点が効きます。開発者向けDXイメージではDocker 29.10.2やQEMU 11.1.4も更新されています。",
-   "url": "https://danar.id/en/news/bluefin-stable-20261229-release-kernel-7311-gnome-512-mesa-2628-and-podman-621",
-   "date": "2026-12-29T22:03:48.141000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**psycopg2にCVSS 8.8のCVE公開：信頼できないPostgreSQLサーバーへの接続に注意**",
-   "summary": "12月29日にCVE-2026-158640が公開されました。悪意あるPostgreSQLサーバーから送られる不正なバイナリデータの処理が問題で、通常の自前DB接続より「接続先を信頼できるか」が重要になります。修正は2.9.13に含まれるとメンテナは説明していますが、CVE記録側は2.9.13も影響範囲に含めており食い違いがあるため、バージョン確認と接続先の見直しをおすすめします。",
-   "url": "https://darbit.llc/en/blog/psycopg2-cve-2026-158640/",
-   "date": "2026-12-29T22:03:47.118000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**OpenCode v2.7.0：サブエージェントが背景ジョブの完了を待ってから報告するように**",
-   "summary": "12月29日公開。Code Modeのスクリプトから許可リスト内のOpenCode APIを`fetch(\"opencode://...\")`で呼べるようになり、Web取得も権限付きの`fetch()`に統一されました。使う側の変化は、並行作業の結果が「まだ実行中」のまま返ってくる事故が減り、複数LiteLLMゲートウェイも常時有効で使い分けしやすくなったことです。Code Modeのシェルは既定10分タイムアウトです。",
-   "url": "https://aicoder.com/news/news-20261229-opencode-v2-7-0-code-mode-api-subagent-sync",
-   "date": "2026-12-29T22:03:46.041000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Google、12月のAI更新まとめ：Gemini Heliumは出力トークン40%以上削減**",
-   "summary": "同じ知能スコアのまま出力トークンを40%以上減らしたGemini Heliumが、Gemini API・AI Studio・Geminiアプリ（Auto経由で全員）などへ展開中です。使う側には、同じ回答がより速く・安く返る変化になります。あわせて、画像の特定オブジェクトだけを周囲を崩さず編集できるNano Banana 3、88言語のリアルタイム文字起こし、93言語・最大8時間の録音文字起こしも紹介されています。",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "date": "2026-12-29T22:03:45.170000+00:00"
   }
  ]
 }
