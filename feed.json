@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-30T22:16:24.457000+00:00",
+ "generated_at": "2026-12-31T04:04:15.879000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセール、Steam Deck Verifiedの£10未満タイトルに最大90%オフ**",
+   "summary": "セールは2027年1月4日18:00 UTCまで。12月30日時点のピックでは、Dome Keeperが£1.49、Control Ultimate Editionが£3.29（いずれも90%オフ）、FFVII Remake Intergradeが£6.29（82%オフ）、Subnauticaが£6.49（75%オフ）で、全てSteam Deck Verifiedです。Deckでそのまま遊べる安価な候補を探すなら終了前に確認を。",
+   "url": "https://gamedev.net/news/8204-steam-winter-sale-2026-is-live-heres-our-picks-for-under-10/",
+   "date": "2026-12-31T04:04:15.879000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文Bifocal、長文脈LLMの投機的デコード用KVを99.6%超削減**",
+   "summary": "12月30日公開のarXiv論文は、近傍トークン用の小さなprivate KVと、遠方KVを対象モデルのキャッシュから直接読む方式を組み合わせました。128Kトークンでprivate draft KVを99.6%超削減し、64K〜128Kの同時96リクエスト処理でも優位だったと報告されています。実現すれば、同じGPUメモリでより長い文脈や多い同時接続を捌ける可能性があります。",
+   "url": "https://benchmark-radar.org/records/arxiv/2612.47059/",
+   "date": "2026-12-31T04:04:14.975000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**espix、ESP32でUnix風カーネル＋シェル＋VNCデスクトップを動かす**",
+   "summary": "12月30日公開のespixは、ESP32向けにLinuxシステムコールに応答するUnix風カーネルとランタイム（MIT）です。既存のCプログラムをESP-IDF向けに書き直さず再ビルドしやすく、シェルやプロセス管理、PSRAM搭載ボードではVNC経由のウィンドウデスクトップまで使えます。htop、BusyBox、SQLite、MicroPython、Doomの移植も既にあります。",
+   "url": "https://fosswire.org/news/espix-brings-a-unix-like-kernel-shell-and-vnc-desktop-to-esp",
+   "date": "2026-12-31T04:04:14.441000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Flutter向けimcodecがICO/ICNS対応を追加**",
+   "summary": "12月29日公開の更新で、BMP・GIF・JPEG XL・PNG・QOI・WebPなどに対応するFlutter用コーデックimcodecに、ICOとICNSのデコードと複数解像度エンコードが追加されました。Flutterアプリ側でWindows/macOS向けアイコン形式を直接読み書きできるようになり、変換用の別ツールを挟む手間が減ります。",
+   "url": "https://pub.dev/packages/imcodec/changelog",
+   "date": "2026-12-31T04:04:13.618000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**発売7か月の『Thick As Thieves』がMITライセンスでオープンソース化**",
+   "summary": "OtherSide EntertainmentがUnreal Engine製ステルスゲームのソースコードをGitHubでMIT公開しました（12月30日報道）。誰でもコードを調べ、改変・再配布でき、商用利用も可能なため、公式サポート終了後もコミュニティで延命・保存しやすくなります。ただしエンジン自体はUEのライセンスが別途必要で、Steam版のビルド自体は変わりません。",
+   "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source/",
+   "date": "2026-12-31T04:04:12.877000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Nuitka 4.5公開、Python 3.15/3.16対応を強化**",
+   "summary": "Pythonをネイティブ実行ファイル化するNuitkaの安定版4.5が12月31日に出ました。Python 3.15と3.16への互換性、free-threaded Pythonやstandalone DLLビルドの改善に加え、参照リークやmacOSのデバッグシンボル除去、Windowsでコンソール無効時の標準ハンドル継承といった不具合が修正されています。新しいPythonで配布用バイナリを作る際の詰まりが減ります。",
+   "url": "https://codenews.app/story/428392-nuitka-4-5-python-compiler-released",
+   "date": "2026-12-31T04:04:12.244000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**GitHub Copilot CLIプレビュー、長時間実行の無駄な再試行を止める修正**",
+   "summary": "12月30日公開の1.0.130-18では、コンテキスト圧縮で十分に空きが作れなかった場合に連続ターンで圧縮を繰り返す挙動を防止しました。前日の1.0.130-17ではAutopilotがセッションのAIクレジット上限に達したら追加ターンを試さず即停止します。無人で長く回すときに、クレジットや時間を空回りで消費しにくくなる変更です（いずれもプレビュー版）。",
+   "url": "http://aiproviderindex.com/news/github-copilot-cli-preview-compaction-autopilot-credit-limit",
+   "date": "2026-12-31T04:04:11.415000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**GroovaMusicのProducer重みが公開、歌詞と曲調から48kHzステレオ曲をローカル生成**",
+   "summary": "Ant Group inclusionAIが12月30日にProducerの推論コードと重み（約12.4GB、CUDA対応NVIDIA GPUが必要）を公開しました。クラウドの音楽生成サービスに送らず、自分のPCでスタイル指定と構造化した歌詞から48kHzステレオのWAVを作れるようになります。ただしライセンスは非商用の学術研究のみで、商用・本番利用は不可、歌詞や曲調を計画するComposer部分は含まれていません。",
+   "url": "https://huggingface.co/inclusionAI/GroovaMusic",
+   "date": "2026-12-31T04:04:10.559000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "同じ知能スコアのまま出力トークンを40%以上減らしたGemini Heliumが、Gemini API・AI Studio・Geminiアプリ（Auto経由で全員）などへ展開中です。使う側には、同じ回答がより速く・安く返る変化になります。あわせて、画像の特定オブジェクトだけを周囲を崩さず編集できるNano Banana 3、88言語のリアルタイム文字起こし、93言語・最大8時間の録音文字起こしも紹介されています。",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
    "date": "2026-12-29T22:03:45.170000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**整備済みSteam Deckは12月29日時点で全モデル在庫なし**",
-   "summary": "Valveの整備済みSteam Deckは、512GB OLED 629ドル（新品789ドル）など割安ですが、12月29日時点で全5モデルが在庫切れでした。512GB OLEDの再入荷は約5週に1回ペースで直近は12月15日に23時間で終了。安く買いたい場合は再入荷通知を仕掛けて待つ形になります。",
-   "url": "https://websitechangemonitor.app/blog/steam-deck-refurbished",
-   "date": "2026-12-29T16:04:41.779000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**LLMの長文入力を最大1.58倍速くするS-GAP**",
-   "summary": "arXiv新着のS-GAPは、活性化のスパース化でLLMのprefill（入力処理）を高速化する手法で、RTX 4090上のQwen2.5-7B-Instructで最大1.58倍の高速化を報告しています。実用化されれば、同じGPUでも長文プロンプトの待ち時間を短くしたり、より長い文脈を扱いやすくなります。",
-   "url": "https://syncai.news/article/s-gap-saliency-stratified-group-alignment-via-permutations-for-efficient-llm-pre-c64c1a",
-   "date": "2026-12-29T16:04:41.167000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**ESP32-S31搭載の壁面スマートホームパネルWT32S31-86S**",
-   "summary": "3.95インチ480×480タッチ液晶に、Wi-Fi 6、Bluetooth 5.4 LE、PoE対応100Mbps Ethernet、RS485、マイク／スピーカー、温湿度センサーを一体化した86型パネルです。320MHzデュアルコアRISC-V＋32MB PSRAMで、電源配線をPoEにまとめつつ壁面操作端末を自作しやすくなります。",
-   "url": "https://memit.io/en/news/wireless-tag-wt32s31-86s-panneau-domotique/index.html",
-   "date": "2026-12-29T16:04:40.582000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**人気サイト1000件の圧縮方式、zstd採用はまだ4.3%**",
-   "summary": "12月29日の実測では、zstd・Brotli・gzipすべて受け付けると伝えても、返ってきたのはgzip 57.2%、Brotli 30.7%、zstd 4.3%、無圧縮7.8%でした。速いzstd対応ブラウザ／クライアントを用意しても、実際の通信量削減はまだサーバー側の対応待ち、という現状が数字で見えます。",
-   "url": "https://gowebtools.com/guides/compression-security-headers-top-1000-sites/",
-   "date": "2026-12-29T16:04:40.033000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**OpenSSH 10.7公開、更新頻度が上がる見通し**",
-   "summary": "広く使われるSSHクライアント／サーバーのOpenSSH 10.7が公開されました。AIツールによるセキュリティ報告の急増を受け、今後はリリース間隔が短くなる見通しです。利用側は「たまに更新」ではなく、SSHまわりの更新を日常的な保守として回す必要が出てきます。",
-   "url": "https://rubric.hrih.si/editions/2026-12-29/78/",
-   "date": "2026-12-29T16:04:39.306000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**PyPIのadalflowに認証情報窃取版が9件混入**",
-   "summary": "12月24日にadalflow 1.1.5〜1.1.13の悪性版がPyPIへ投稿され、AI APIキーやクラウド認証情報、SSH鍵を狙うコードが含まれていました。アンインストール後も残る可能性があるため、この期間に該当版を入れた環境では、パッケージ削除だけで済ませず、置いてあった認証情報を漏えい前提で交換する必要があります。",
-   "url": "https://usevimli.dev/news/2026-12-29/nine-backdoored-adalflow-releases-pushed-to-pypi-with-credential-stealer/",
-   "date": "2026-12-29T16:04:38.532000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code 0.34.1プレビュー、作業中でも指示を割り込ませられる**",
-   "summary": "12月29日公開のプレビューでは、managed-agent／web-shell利用時に、ターン実行中でもキュー済みメッセージを即時送信できるようになりました。長い作業の完了を待たずに方向修正でき、無駄な実行を減らせます。あわせてローカル実行資源の確認やアイドルワーカー解放も入っています。",
-   "url": "https://vibehacker.com/news/qwen-code-0-34-1-preview-lets-you-send-a-queued-message-mid-turn",
-   "date": "2026-12-29T16:04:37.720000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Kimi K3.2 Flashが一般APIで使えるようになった**",
-   "summary": "Moonshot AIのKimi K3.2 Flashが自社アプリだけでなく、自分のアプリからも呼べるようになりました。1Mトークンの文脈で画像・動画入力とツール呼び出しに対応し、料金は入力100万トークンあたり0.30ドル、出力1.20ドル、キャッシュ入力0.006ドル。長文や動画を扱う処理を、比較的安く組み込める選択肢が増えました。",
-   "url": "https://aitopmix.com/news/kimi-k3-2-flash-api-open-december-2026/",
-   "date": "2026-12-29T16:04:37.028000+00:00"
   }
  ]
 }
