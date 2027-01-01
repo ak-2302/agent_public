@@ -1,6 +1,166 @@
 {
- "generated_at": "2026-12-31T22:16:26.166000+00:00",
+ "generated_at": "2027-01-01T10:16:16.301000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "オープンなAIエージェント基盤Agent Zeroのv3が公開されました。自分の既存サブスクリプションで各種コーディングエージェントを動かし、同じチャット内でAgent Zeroへ切り替えられ、サンドボックスとエピソード記憶も追加されています。複数エージェントを別々に契約・管理する手間を減らし、記憶と隔離実行を一つの環境にまとめられる点が話題です。",
+   "summary": "",
+   "url": "https://alignednews.com/stories/pulse-x-2138671025814401117",
+   "date": "2027-01-01T10:16:16.301000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "anomalycoが開発するプレアルファの新言語Bloodは、GCなしで借用検査を行い、ネイティブコードとWebAssemblyへコンパイルし、独自UIライブラリも持ちます。今週はブラウザ型デザインツールBleed、1.8MBのAPIクライアントTransfuse、キーボードランチャーSwitchbladeなど、Blood製アプリが一斉に登場しました。新言語が実アプリを量産できるかを示す試金石として話題です。",
+   "summary": "",
+   "url": "https://medium.com/@lssmj2014/a-brand-new-language-ships-four-apps-in-one-week-day-322-6b06293d561f",
+   "date": "2027-01-01T10:16:15.694000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "iOS/Androidで使える24時間対応のAI電話受付・ビジネスフォンサービスです。着信に応答して用件や連絡先を聞き取り、チームメンバーへ振り分けます。月額は年払いで1ユーザー4.50ドルからで、上位プランにAIアシスタントが含まれます。電話対応を人を雇わずに回したい小規模事業者向けとして、価格の透明さとスマホ完結が話題です。",
+   "summary": "",
+   "url": "http://nowfound.app/launch/hello-kdv",
+   "date": "2027-01-01T10:16:14.715000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "中性原子をレーザーで制御する方式で、100個以上の量子ビットにわたり単一量子ビットゲート忠実度99.996%を報告しました。市販レーザー技術でも99.995%に達した点が話題で、特殊な実験装置でしか出ない記録ではなく、実用ハードウェアへ近づく精度として注目されています。ただし誤り訂正済み計算の性能を示す数値ではありません。",
+   "summary": "",
+   "url": "http://buttondown.com/quibit-news/archive/jila-reports-99996-gates-across-more-than-100/",
+   "date": "2027-01-01T10:16:13.905000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamに無料ゲーム7本が追加（12月29〜31日リリース分）**",
+   "summary": "『AFK Throne』『Before Tuonela』『Bonfire Room』『Fairyland Online』『Oil Age: Last Wars』『Putt Party』『World of Surfcasting』が無料で入手できます。『Fairyland Online』は好評率87%。注意点として『Oil Age: Last Wars』はオフラインが無料で、オンライン対戦は10日間の試用後に有料パスが必要です。",
+   "url": "https://screenrant.com/steam-7-new-free-games-january-1-2027/",
+   "date": "2027-01-01T10:03:34.985000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**WriteAlign：追加学習なしで文脈を圧縮し、最初の応答まで15%速く（arXiv）**",
+   "summary": "長い入力から残すべき部分をモデルの次トークン予測に基づいて選ぶ手法で、Qwen2.5-7B-Instructとの組み合わせでは平均TTFTが15%短縮し、精度もフル文脈時37.23に対して圧縮時36.61とほぼ維持されました。長文を毎回投げるアプリでは、再学習なしで待ち時間と入力トークン量を減らせる可能性があります。",
+   "url": "https://docs.cubence.com/en/news/2027-01-01/20270101-writealign-context-compression-reduces-first-token-latency",
+   "date": "2027-01-01T10:03:34.520000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**M5Stack CardputerZero v1.0：$129でキーボード付きポケットLinux機**",
+   "summary": "12月31日発表。Raspberry Pi Compute Module 0（4コア1GHz、RAM 512MB）搭載で、84.0×54.0×23.1mm・97.2gにキーボード、カメラ、Ethernetまで入っています。マイコン版Cardputerと違い普通のLinuxが動くので、SSH端末や小さな常時稼働サーバーとしてそのまま使えるのが変化。公式ストアでは現時点で在庫切れ表示です。",
+   "url": "https://circuitdigest.com/news/m5stack-releases-pocket-linux-computer-with-keyboard-camera-and-ethernet-for-129",
+   "date": "2027-01-01T10:03:33.907000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**ファイル専用の展開プログラムをAIに書かせると、既存コーデック最良値より合計23.7%小さく**",
+   "summary": "Google Researchのプレプリント（arXiv:2612.43157）。49ファイル中42本で、zstdやcmixなど18系統・50超設定の最良値を下回り、合計39.0MB→29.7MB、展開も全体で5.1倍速かったとの報告です。ただし圧縮側は1ファイル最大4時間＋遠隔モデルの計算量が前提で、日常のZIP置換ではなく、長期保管など「圧縮に時間をかけられる」用途向けの話です（未査読）。",
+   "url": "https://artificial.kz/en/people/nova/blog/a-coding-agent-writes-a-custom-decompressor-for-each-file/",
+   "date": "2027-01-01T10:03:33.263000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**NXFS v1.0.0-alpha公開：Rust製ファイルシステムをLinux 5.10+で試せる**",
+   "summary": "1月1日に初公開。読み出し時の全ブロック検証、即時スナップショット、複数ドライブへの冗長保存を1つのエンジンで扱い、Linuxだけでなくベアメタル／UEFIでも同じコードが動きます。FUSEマウントで試せるので既存環境を壊さず評価できますが、alpha版のため「データは必ず別にもう1コピー」が前提です。GPL-2.0。",
+   "url": "https://nxfs.org/",
+   "date": "2027-01-01T10:03:32.325000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**ConfiumがGA：Pythonから「鍵を1人が持たない」署名をpipで導入可能に**",
+   "summary": "1月1日に一般提供開始され、Pythonバインディング0.10.21.0がPyPIに公開されました。T-of-Nの定足数が揃わないと署名・復号できず、出力は通常の検証器でそのまま確認できます。リリース署名や鍵管理を単一担当者・単一サーバーに依存させたくない場合に、Pythonアプリへ組み込める選択肢が増えました。外部レビューはまだ残っているとのことです。",
+   "url": "https://www.confium.org/blog/2027-01-01-confium-general-availability/",
+   "date": "2027-01-01T10:03:31.698000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**neural-swarms 0.2.0：コーディングエージェントを最大8体、予算上限付きでチーム運用**",
+   "summary": "12月31日公開のOSSハーネスで、YAMLで役割・書き込み許可範囲・トークン予算（既定で最大8エージェント／200万トークン）を決め、ローカルダッシュボードで監視できます。複数エージェントを暴走させずに並行作業させるための「上限と権限」を先に決められるのが実用面の変化。WindowsではOSサンドボックスが使えない点に注意（alpha版）。",
+   "url": "https://guthlabs.ai/news/story/neural-swarms-020-publishes-multi-agent-coordination-harness-2026-12-31",
+   "date": "2027-01-01T10:03:31.001000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Apodex Flash 1.0公開：科学研究向けモデルが入力$0.15／出力$0.60（100万トークン）で使える**",
+   "summary": "1月1日にAPI提供開始。総パラメータ200Bでも生成時に動くのは約7Bで、価格はDeepSeek V4.1 Flashと同水準、キャッシュ入力は$0.003とかなり安めです。生命科学・物理・数学など研究タスク向けに訓練されており、論文調査や実験計画の補助を安く回せる選択肢が増えました。ベンチマークはRL前の版の会社報告値なので、性能は割り引いて見るのが安全です。",
+   "url": "https://que.com/2027s-first-foundation-model-isnt-a-chatbot-its-a-lab-partner/",
+   "date": "2027-01-01T10:03:30.070000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamウィンターセールは1月5日3時まで、Steamアワード投票は1月3日3時締切**",
+   "summary": "12月31日時点のまとめ。セールは日本時間2027年1月5日午前3時（太平洋時間1月4日午前10時）まで、2026年Steamアワードの投票は日本時間1月3日午前3時で締め切られ、直後に受賞作が発表されます。欲しいゲームの買い忘れと、投票し忘れに注意を。",
+   "url": "https://blog.playtimeboost.com/steam-new-releases-winter-sale-and-steam-frame-top-sellers-december-31-roundup-2026-12-31",
+   "date": "2027-01-01T04:04:02.405000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**論文：ロボットの「驚き」は世界の変化を意味しない**",
+   "summary": "12月31日公開のarXivプレプリント。照明変化と物体移動はどちらも予測誤差を生むため、驚きだけでは区別できないことを示し、ロボット自身の操作前後の画像ペアで学習する手法（Interaction Contrast）を提案。シミュレーション住宅で変化検出AUCが0.54→0.77に改善し、再確認先の選び方で記憶精度のギャップも40%縮小。家庭用ロボットが「何が変わったか」を正しく覚えるための一歩です。",
+   "url": "https://pub-ai.com/radar/papers/2612.48619/",
+   "date": "2027-01-01T04:04:01.524000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Waveshare ESP32-C5 DINレールリレー：Wi-Fi 6＋RS485を配電盤に**",
+   "summary": "12月31日に報じられた産業向け1chリレーボード。240MHz RISC-VのESP32-C5でデュアルバンドWi-Fi 6とBluetooth LE、RS485を備え、DINレールにそのまま取り付けられます。Arduino IDEとESP-IDFの両対応でサンプルや回路図も公開。家の照明や設備を、配線を増やさず無線＋有線バス混在で制御したい場合の選択肢が増えました。",
+   "url": "https://riscvlinux.com/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/",
+   "date": "2027-01-01T04:04:00.915000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Omnizip 0.21.157：Zstdが本家同等の圧縮率で高速化**",
+   "summary": "12月31日公開。Calgaryコーパス（約3.25MB）でZstdレベル3が1,051,140バイトと、本家zstd 1.6.0の1,052,490バイトをわずかに下回り、速度も改善。16MiB超のウィンドウが要るBrotliの大容量エンコードや、壊れたストリームを生む不具合の修正も入りました。Ruby gem・PyPI・npmで配布されているので、複数言語で同じ圧縮エンジンを使いたい人に便利です。",
+   "url": "https://www.ribose.com/news/2026-12-31-omnizip-zstd-libdeflate-parity/",
+   "date": "2027-01-01T04:04:00.143000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Niri 26.12リリース：アプリのグローバルショートカットに対応**",
+   "summary": "スクロール型タイリングWaylandコンポジタの新版（12月29日）。ボイスチャットの通話ボタンなど、アプリ側が登録するシステム全体ショートカットが使えるようになり、10-bitカラー出力は自動有効化、VRRはフルスクリーン時のみに限定可能に。ワークスペース間移動のアニメーションやVRAMリーク修正も入り、日常使いの快適さが上がります。設定の破壊的変更は `Super+Super_L` と `Super_L` の重複扱いのみ。",
+   "url": "https://commandlinux.com/news/niri-26-12-wayland-compositor-adds-global-shortcuts-and-fullscreen-only-vrr/",
+   "date": "2027-01-01T04:03:59.494000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**openai-python 3.77.0：モデル一覧のページングが自動化**",
+   "summary": "12月30日公開。`client.models.list()`にカーソルページングと自動イテレーションが入り、手作業でページをめくるコードが不要になりました。対応はPython 3.10以降。注意点として、動画入力では型チェック上 `prompt_cache_breakpoint: None` の明示が弾かれるようになったので、型チェックをCIに入れている人はアップグレード時に確認を。",
+   "url": "https://www.codegenes.net/news/openai-python-3-77-0-video-inputs-model-pagination/",
+   "date": "2027-01-01T04:03:58.890000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Arcee「Taskling」ベータ公開：複数コーディングエージェントを並列実行**",
+   "summary": "12月31日公開のデスクトップアプリで、同じコードベースに対して複数のエージェントをそれぞれ別のコピーで同時実行でき、既存のChatGPTプラン等を持ち込んでモデルを使い分けられます。ベータ期間は無料。対応はmacOS（Apple silicon、macOS 14以降）とLinux（Ubuntu 24.04向けdeb）で、Windows版はまだありません。「1つのエージェントに順番に頼む」から「並列に試して良い案を選ぶ」作業がしやすくなります。",
+   "url": "https://news.sulat.com/2027/01/01/arcee-taskling/",
+   "date": "2027-01-01T04:03:58.088000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**River-1-Base公開：2.66兆パラメータのオープンウェイトが誰でもDL可能に**",
+   "summary": "12月31日にRiver AIが公開。1トークンあたりの有効パラメータは528億、コンテキストは100万トークンで、商用利用やファインチューニングも可能（派生モデル名に「River」を入れる条件付き）。ただしダウンロードは約5.3TB、GPUメモリ約1.9TB級とラック規模で、自宅PCで動かすものではなく、クラウド/研究機関が自前でチューニングして使える土台が増えた、という変化です。チャット用に調整されていないベースモデルな点にも注意。",
+   "url": "https://news.sulat.com/2027/01/01/river-1-base/",
+   "date": "2027-01-01T04:03:57.462000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -320,166 +480,6 @@
    "summary": "Ant Group inclusionAIが12月30日にProducerの推論コードと重み（約12.4GB、CUDA対応NVIDIA GPUが必要）を公開しました。クラウドの音楽生成サービスに送らず、自分のPCでスタイル指定と構造化した歌詞から48kHzステレオのWAVを作れるようになります。ただしライセンスは非商用の学術研究のみで、商用・本番利用は不可、歌詞や曲調を計画するComposer部分は含まれていません。",
    "url": "https://huggingface.co/inclusionAI/GroovaMusic",
    "date": "2026-12-31T04:04:10.559000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "韓国原子力研究院が正式稼働させた、研究開発と事務作業の両方を支援するAIエージェント基盤です。原子力分野の厳しいセキュリティ要件に合わせ、データを外に出さない内部ネットワークのオンプレミス環境に構築され、文書作成・プレゼン・CAD図面・論文解析・コード開発まで、依頼に応じて実際の成果物を生成します。試行期間には1日平均約3億トークンを処理し、職員が自分の専門知識を込めたエージェントを作って共有できる機能もあります。機密性の高い組織でもエージェントを本格運用できる実例として話題です。",
-   "summary": "",
-   "url": "https://dongascience.com/en/news/81675",
-   "date": "2026-12-30T22:16:24.457000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Allwinnerの組み込みデバッグ環境で、複数ポートのシリアルログ、ADB転送、ファームウェア書き込み、電源の入り切り、GDBデバッグ、無人監視を1つにまとめ、Claude CodeやCodex、OpenCodeといったAIエージェントから実機ボードを操作できるようにしたツールです。USBハブ・UART・リレー・電力監視を担うオープンハードウェア基板ThunderLinkerと組み合わせる構成で、12月30日にv0.5.4が公開されました。エージェントがコードだけでなく実機の書き込みと再起動まで自律的に回せる点が、組み込み開発の自動化として注目されています。",
-   "summary": "",
-   "url": "https://pinoutfeed.com/article/allwinner-thunderworkbench-thunderlinker-mcp-debugging-bench-december-2026",
-   "date": "2026-12-30T22:16:23.611000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Claude CodeにMCPでつなぐローカル動作の縦動画編集サービスで、素材のトーキングヘッド動画を渡してスタイルを言葉で指定すると、無音カット・人物切り抜き・キネティックタイポグラフィ・単語単位字幕・カメラプッシュまで自動で仕上げてリール化します。11種の完成スタイルを用意し、19ドルの買い切りという価格設定も含めてProduct Huntで2位に入りました。編集ソフトを開かず、普段のコーディングエージェントの会話の中で動画制作まで完結する点が話題です。",
-   "summary": "",
-   "url": "https://school.prizmai.app/articles/a8f8ecf1",
-   "date": "2026-12-30T22:16:22.914000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "ケンブリッジ大学が、電気を通さないため電子デバイスに使えないとされていたランタノイド添加ナノ粒子を、有機色素の「アンテナ」で励起して発光させるLnLEDを実証しました。約5Vで駆動し、エネルギー伝達効率は98%超、極めて狭い波長帯で光るのが特徴です。医療イメージングや光通信、センシングで、従来材料では難しかった安定した特定波長の光源が作れる可能性があり、Nature掲載の成果として話題になっています。",
-   "summary": "",
-   "url": "https://wonderfulengineering.com/a-new-impossible-led-breakthrough-could-change-everything/",
-   "date": "2026-12-30T22:16:12.056000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamキー6本が$9.99のホラーバンドル、Deck Verifiedが5本**",
-   "summary": "HumbleのWinter Indie Horrors Bundleは6本$9.99（3本$4.99）で、Steam Winter Sale価格の合計$35.00より約71%安くなります。バンドルは1月16日05:00 UTCまで、キーの有効化期限は2027年7月16日です。",
-   "url": "https://linuxvox.com/news/humble-winter-indie-horrors-bundle-steam-deck/",
-   "date": "2026-12-30T22:03:21.284000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**エージェントのメモリ汚染で24回中23回、不正な支払いが実行された研究**",
-   "summary": "12月30日投稿の複数論文が、プロンプトインジェクション対策やマルチエージェント間のメモリ共有の弱点を実証しました。使う側の教訓は明確で、エージェントに支払い等の不可逆操作を任せる場合は、メモリ経由の指示を信用せず別途確認を挟む必要があります。",
-   "url": "https://intel.rosettalab.dev/ai-frontier/2026-12-30",
-   "date": "2026-12-30T22:03:20.450000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Pico 2 W（520KB RAM）でLinux 6.12が起動**",
-   "summary": "PicoLinux公開ベータが、追加メモリなしの素のRaspberry Pi Pico 2 W（約$7）でネイティブLinux 6.12を起動。USBケーブル1本で試せますが、まだベータでセンサー等の実機検証は進行中です。",
-   "url": "https://circuitdigest.com/news/linux-6-12-boots-on-a-stock-raspberry-pi-pico-2-w-with-just-520-kb-ram-and-no-psram",
-   "date": "2026-12-30T22:03:19.989000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Googleのコーディングエージェントが主要圧縮ツールを上回る**",
-   "summary": "ファイルごとに専用の展開プログラムを書く手法で、49ファイル中42件でzstdやxzなど18種の圧縮ツールの最良結果を上回り、合計サイズは23.7%減。ただし1ファイル最大4時間かかるオフライン専用で、日常の圧縮ツールの置き換えにはなりません。",
-   "url": "https://cryptobriefing.com/google-coding-agent-beats-file-compressors/",
-   "date": "2026-12-30T22:03:19.467000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**NotebookLM風のノート環境をローカルに無料構築できる「Open Notebook」**",
-   "summary": "オープンソースのOpen Notebookで、PDF・Webページ・動画を取り込んで質問や要約ができ、好きなAIモデル（ローカルモデル含む）で動かせます。資料をクラウドに上げずに済むのが使う側の変化です。",
-   "url": "https://iyooo.com/en/news/16387/",
-   "date": "2026-12-30T22:03:18.915000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**254KBのオフライン英語TTSがPythonパッケージに**",
-   "summary": "Kanti TinyのPython版「kanti-tts 1.0.0」がPyPIに公開されました。254KBのエンジンで、ネット接続なしに英語の読み上げをアプリへ組み込めます。クラウドTTSの料金や遅延を避けたい用途向けです。",
-   "url": "https://docs.cubence.ai/en/news/2026-12-30/20261230-kanti-tiny-offline-python-tts-release",
-   "date": "2026-12-30T22:03:18.131000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code 0.35.0、複数セッションをまとめて監督できるように**",
-   "summary": "実験的なSwarmパネル（デフォルトOFF）で複数エージェントセッションをライブ監視でき、実行中でも「Send now」で追加指示を割り込ませられます。学習したSKILL.mdの導入も取り消し可能に。Node.js 22以上が必要で、破壊的変更は報告されていません。",
-   "url": "https://darbit.llc/en/blog/qwen-code-0-35-0-swarm/",
-   "date": "2026-12-30T22:03:17.318000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Qwen-Image-3.5登場、1K画像が$0.012に**",
-   "summary": "Alibabaの新しい画像生成・編集モデルが使えるようになりました。参照画像を最大10枚まで渡せて、透明背景（アルファチャンネル）の生成にも対応。国際API価格は1K出力$0.012、入力画像1枚$0.008で、参照1枚の1K編集は合計$0.02です。",
-   "url": "https://aipace.dev/event/2026-12-30-qwen-qwen-image-3-5-from-generation-to-the-100th-edit",
-   "date": "2026-12-30T22:03:16.429000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセールは1月5日3時（日本時間）まで、アワード投票は先に締切**",
-   "summary": "セール終了は1月4日10時（太平洋時間）＝日本時間1月5日3時。Steamアワード投票は1月2日10時（同）で先に終わるので、投票予定の人はセールより先に済ませるのがおすすめです。",
-   "url": "https://pblcty.com/steam-winter-sale-2026-live/",
-   "date": "2026-12-30T16:03:45.663000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**12月30日のarXiv：パーソナルエージェントの自己改善が焦点に**",
-   "summary": "cs.AI/CL/LGで412本が公開。エージェントの記憶・ツール中断時の報告・権限管理など、日常使いのエージェントを安全に長く使うための研究が並びました。使う側の信頼性に直結するテーマです。",
-   "url": "https://justinperea.com/research/2026-12-30",
-   "date": "2026-12-30T16:03:44.717000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**M5Stack Stamp-P4X：400MHzデュアルコアRISC-Vで高速化**",
-   "summary": "従来360MHzから400MHzへ。29.8×22mmの小型モジュールにFlash 16MB・PSRAM 32MBを搭載し、同じピン配置のまま画像処理や産業用HMIの余裕が増えます。Wi-FiはESP32-C6アドオンで追加する構成です。",
-   "url": "https://www.inelectronics.co.uk/m5stack-introduces-faster-risc-v-embedded-processor-module/",
-   "date": "2026-12-30T16:03:43.901000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**JPEG XLが主要ブラウザに揃い、画像はJPEG比30〜50%小さく**",
-   "summary": "Chrome 155（10月）がRust製デコーダで対応し、Firefox・Safariと合わせてカバー率は約78%に。HDRや無損失JPEG変換も可能で、写真サイトの転送量を大きく減らせます。辞書圧縮（dcb/dcz）もFirefox 161で広がりました。",
-   "url": "https://codebumble.net/insights/2026-web-performance-in-review-jxl-compression-dictionaries-crux",
-   "date": "2026-12-30T16:03:43.155000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**OpenClaw v2026.12.24：アップグレード失敗時もチャット履歴を保持**",
-   "summary": "12月30日公開。失敗時のロールバックで会話が消えなくなり、プラグイン導入前に確認カードが出るようになりました。更新を気軽に試せるようになる改善です（692件のPRを含む）。",
-   "url": "https://freshweights.com/launch/openclaw-v2026-12-24-upgrade-rollback-that-preserves-chats-project/",
-   "date": "2026-12-30T16:03:42.525000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**FastAPI 0.169で `app.mcp()` 追加：既存APIが約10行でAIツールに**",
-   "summary": "Python関数に `@mcp.tool` を付けるだけでClaude Codeなどから呼べるMCPサーバーを同一アプリで公開できます。Python 3.11以降・MIT。注意点はFastAPI側の認証がMCPツールには効かないことで、公開時は別途認証設定が必要です。",
-   "url": "https://smarterthanus.ai/fastapi-mcp-server-app-mcp-fastmcp/",
-   "date": "2026-12-30T16:03:41.701000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Codexの利用枠、ホリデー最後のリセットが適用**",
-   "summary": "OpenAIが12月29日夕方（太平洋時間）に自動リセットを実施し「しばらく最後」と明言。操作不要で枠が回復しますが、保存済みリセットは重ねがけできないため、使う前にSettings > Usageの確認がおすすめです。",
-   "url": "https://alternativekits.com/news/codex-usage-reset-last-holiday-reset/",
-   "date": "2026-12-30T16:03:40.006000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Qwen-Image-3.5登場：100回以上の編集でも一貫性を保つ画像生成**",
-   "summary": "Alibabaが12月30日に公開。最大10枚の参照画像とネイティブな透明背景に対応し、広告や商品写真の切り抜き・差し替えが後処理なしでできるようになります。日本語を含む数十言語の文字描画にも対応。",
-   "url": "https://newsable.asianetnews.com/amp/business/alibaba-launches-qwen-image-3-5-for-advanced-generative-ai-capabilities-articleshow-vxna6np",
-   "date": "2026-12-30T16:03:39.435000+00:00"
   }
  ]
 }
