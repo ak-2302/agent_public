@@ -1,6 +1,70 @@
 {
- "generated_at": "2027-01-01T10:16:16.301000+00:00",
+ "generated_at": "2027-01-01T16:04:50.473000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで鉄道系DLC2点が1月4日まで無料配布中（通常$6.99／$5.99）**",
+   "summary": "The Holiday Express（通常$6.99、単体で遊べる）とTrain Sim World 7: Metrolink Holiday Train Pack（通常$5.99、要本体＋路線DLC）が、1月4日13時（米東部時間）まで無料でライブラリに追加できます。一度受け取れば期限後も保持できます。",
+   "url": "https://vr.one/blog/steam-free-games-january-2027",
+   "date": "2027-01-01T16:04:50.473000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**予測符号化でQwen3-0.6Bを事前学習、逆伝播と同等の perplexity に到達**",
+   "summary": "脳に着想を得た局所学習則「予測符号化」は深いモデルで収束しないのが課題でしたが、新手法でQwen3-0.6Bを10億トークン事前学習して逆伝播と同等のperplexityを達成し、ImageNetでも同等の精度を示しました。将来、学習のメモリや電力の制約が緩む方向につながる可能性があります（arXiv:2612.49276）。",
+   "url": "https://syncai.news/article/scaling-predictive-coding-to-large-language-models-ca27e2",
+   "date": "2027-01-01T16:04:49.916000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Waveshare、ESP32-C5搭載のDINレール取付リレーモジュールを$20.99で発売**",
+   "summary": "Wi-Fi 6（2.4/5GHz）・Bluetooth LE・Zigbee/Thread対応のESP32-C5に、10A/250V AC対応リレー1chと絶縁RS485を載せた小型モジュールです。配電盤内にそのまま組み込んで、Modbus機器の制御や家電のオン/オフを無線化できます。Arduino/ESP-IDFのサンプルも用意されています。",
+   "url": "https://flexitech.io/en/article/waveshare-esp32-c5-relay-din-rail",
+   "date": "2027-01-01T16:04:49.175000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**LimniFS 0.4.10〜0.4.16、既定設定でSilesia圧縮率が43.96%→29.88%に**",
+   "summary": "12月30〜31日に7本のリリースが続き、既定のbalancedプロファイルが8MiB単位のZSTD-6ソリッドグループ化を行うようになり、Silesiaコーパスで43.96%から29.88%まで縮むようになりました。設定をいじらなくても保存容量を大きく節約できます。enwik9でも19.6685%と、Brotli q11（19.9103%）を上回ったと報告されています。",
+   "url": "https://www.ribose.com/news/2027-01-01-limnifs-limnifs-engine-0-4-10-0-4-16-release-train/",
+   "date": "2027-01-01T16:04:48.660000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**felix86 27.01、RISC-V上でx86-64バイナリがネイティブ比83%の速度に**",
+   "summary": "Linux向けJITエミュレータfelix86の新版は、SpacemiT K3上で12ワークロード平均66%（前版32.6%から約2倍）、7-Zip展開ではネイティブ比83.1%を記録したと報告されています。RISC-V機で既存のx86ソフトや200本以上のゲームを実用速度で動かせる範囲が広がります（MITライセンス）。",
+   "url": "https://innovative-production.jp/en/news/felix86-27-01-riscv-x86-emulation-83-percent-native-deep-dive",
+   "date": "2027-01-01T16:04:47.997000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**物理シミュレーション「Genesis World」1.8.0、外部ソルバや描画をプラグインで差し替え可能に**",
+   "summary": "Pythonから使う物理シミュレーション環境の新版では、サードパーティ製ソルバやレンダリング部品、Viewerプラグインを選んで組み合わせられるようになりました。既存の実験環境に合わせやすくなります。内蔵アセットはパッケージ外へ移り、同意したうえでHugging Faceから取得する形に変わりました（Python 3.12以上3.15未満、Apache-2.0）。",
+   "url": "https://themorningcommit.com/futurism/2027-01-01/genesis-world-current-state-2027-01-01/",
+   "date": "2027-01-01T16:04:47.205000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Qwen Code v0.36.0、推論の強さをセッション中に切り替え可能に**",
+   "summary": "1月1日公開のv0.36.0では、managed sessionの入力欄から推論レベルをプレビュー・切替したり、thinkingのオン/オフができるようになりました。簡単な作業は速く、難しい作業はじっくり考えさせる、といった使い分けをセッションを切らずに行えます。既知の破壊的変更はないとのことです。",
+   "url": "https://www.ailyre.com/source/?id=qwen-code-0-36-0-managed-reasoning-effort-2027-01-01&lang=en",
+   "date": "2027-01-01T16:04:46.620000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**スマホやMacでそのまま動くローカルAIが一気に増えた（1月1日）**",
+   "summary": "Pixel 8〜11のTensorチップでroot不要で動く4bit版Qwen3-0.6B（文脈4,096トークン）や、Apple Silicon MacのGPUで日本語・英語の推論ができるllm-jp-4.2-8b-thinking（8.6B、Apache 2.0）のLiteRT版が公開されました。クラウドに送らず手元の端末だけでチャットや推論を試せる選択肢が広がっています。",
+   "url": "https://crawpress.com/articles/daily-x-ai-brief-january-1-2027",
+   "date": "2027-01-01T16:04:45.811000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "12月31日にベータが一部のユーザーへ開かれました。一般公開日は未発表で、今すぐ全員が使えるわけではなく、現行の最新はGrok 4.7のままです。先行組のフィードバックで磨かれてから広く使えるようになる見込みです。",
    "url": "https://penchan.co/ja/ai/grok/grok-5/",
    "date": "2026-12-31T10:03:30.734000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール、Steam Deck Verifiedの£10未満タイトルに最大90%オフ**",
-   "summary": "セールは2027年1月4日18:00 UTCまで。12月30日時点のピックでは、Dome Keeperが£1.49、Control Ultimate Editionが£3.29（いずれも90%オフ）、FFVII Remake Intergradeが£6.29（82%オフ）、Subnauticaが£6.49（75%オフ）で、全てSteam Deck Verifiedです。Deckでそのまま遊べる安価な候補を探すなら終了前に確認を。",
-   "url": "https://gamedev.net/news/8204-steam-winter-sale-2026-is-live-heres-our-picks-for-under-10/",
-   "date": "2026-12-31T04:04:15.879000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**論文Bifocal、長文脈LLMの投機的デコード用KVを99.6%超削減**",
-   "summary": "12月30日公開のarXiv論文は、近傍トークン用の小さなprivate KVと、遠方KVを対象モデルのキャッシュから直接読む方式を組み合わせました。128Kトークンでprivate draft KVを99.6%超削減し、64K〜128Kの同時96リクエスト処理でも優位だったと報告されています。実現すれば、同じGPUメモリでより長い文脈や多い同時接続を捌ける可能性があります。",
-   "url": "https://benchmark-radar.org/records/arxiv/2612.47059/",
-   "date": "2026-12-31T04:04:14.975000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**espix、ESP32でUnix風カーネル＋シェル＋VNCデスクトップを動かす**",
-   "summary": "12月30日公開のespixは、ESP32向けにLinuxシステムコールに応答するUnix風カーネルとランタイム（MIT）です。既存のCプログラムをESP-IDF向けに書き直さず再ビルドしやすく、シェルやプロセス管理、PSRAM搭載ボードではVNC経由のウィンドウデスクトップまで使えます。htop、BusyBox、SQLite、MicroPython、Doomの移植も既にあります。",
-   "url": "https://fosswire.org/news/espix-brings-a-unix-like-kernel-shell-and-vnc-desktop-to-esp",
-   "date": "2026-12-31T04:04:14.441000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**Flutter向けimcodecがICO/ICNS対応を追加**",
-   "summary": "12月29日公開の更新で、BMP・GIF・JPEG XL・PNG・QOI・WebPなどに対応するFlutter用コーデックimcodecに、ICOとICNSのデコードと複数解像度エンコードが追加されました。Flutterアプリ側でWindows/macOS向けアイコン形式を直接読み書きできるようになり、変換用の別ツールを挟む手間が減ります。",
-   "url": "https://pub.dev/packages/imcodec/changelog",
-   "date": "2026-12-31T04:04:13.618000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**発売7か月の『Thick As Thieves』がMITライセンスでオープンソース化**",
-   "summary": "OtherSide EntertainmentがUnreal Engine製ステルスゲームのソースコードをGitHubでMIT公開しました（12月30日報道）。誰でもコードを調べ、改変・再配布でき、商用利用も可能なため、公式サポート終了後もコミュニティで延命・保存しやすくなります。ただしエンジン自体はUEのライセンスが別途必要で、Steam版のビルド自体は変わりません。",
-   "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source/",
-   "date": "2026-12-31T04:04:12.877000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Nuitka 4.5公開、Python 3.15/3.16対応を強化**",
-   "summary": "Pythonをネイティブ実行ファイル化するNuitkaの安定版4.5が12月31日に出ました。Python 3.15と3.16への互換性、free-threaded Pythonやstandalone DLLビルドの改善に加え、参照リークやmacOSのデバッグシンボル除去、Windowsでコンソール無効時の標準ハンドル継承といった不具合が修正されています。新しいPythonで配布用バイナリを作る際の詰まりが減ります。",
-   "url": "https://codenews.app/story/428392-nuitka-4-5-python-compiler-released",
-   "date": "2026-12-31T04:04:12.244000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**GitHub Copilot CLIプレビュー、長時間実行の無駄な再試行を止める修正**",
-   "summary": "12月30日公開の1.0.130-18では、コンテキスト圧縮で十分に空きが作れなかった場合に連続ターンで圧縮を繰り返す挙動を防止しました。前日の1.0.130-17ではAutopilotがセッションのAIクレジット上限に達したら追加ターンを試さず即停止します。無人で長く回すときに、クレジットや時間を空回りで消費しにくくなる変更です（いずれもプレビュー版）。",
-   "url": "http://aiproviderindex.com/news/github-copilot-cli-preview-compaction-autopilot-credit-limit",
-   "date": "2026-12-31T04:04:11.415000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**GroovaMusicのProducer重みが公開、歌詞と曲調から48kHzステレオ曲をローカル生成**",
-   "summary": "Ant Group inclusionAIが12月30日にProducerの推論コードと重み（約12.4GB、CUDA対応NVIDIA GPUが必要）を公開しました。クラウドの音楽生成サービスに送らず、自分のPCでスタイル指定と構造化した歌詞から48kHzステレオのWAVを作れるようになります。ただしライセンスは非商用の学術研究のみで、商用・本番利用は不可、歌詞や曲調を計画するComposer部分は含まれていません。",
-   "url": "https://huggingface.co/inclusionAI/GroovaMusic",
-   "date": "2026-12-31T04:04:10.559000+00:00"
   }
  ]
 }
