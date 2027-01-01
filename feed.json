@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-31T22:03:58.115000+00:00",
+ "generated_at": "2026-12-31T22:16:26.166000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "OpenBMBが12月29日に重みをApache 2.0で公開した、35B総パラメータ・約3B有効のMoE型オムニモーダルモデルです。ライブ映像と音声を聞き・見ながら、同時に話し、考え、ツール呼び出しまで行う「ネイティブ・フルデュプレックス」を掲げ、会話の途中で割り込んだり依頼を変えたりしても追従できます。CPM-o Desktop経由でCodexやClaude Codeなど背景エージェントへ長時間タスクを委任する構成も提示されており、ターン制ではない常時対話型エージェントの実装例として注目されています。ベンチマークは開発元発表値です。",
+   "summary": "",
+   "url": "https://explainx.ai/blog/minicpm-o-5-5-open-weights-full-duplex-omni-agent-35b-a3b-apache-december-2026?utm_source=rss&utm_medium=feed&utm_campaign=blog",
+   "date": "2026-12-31T22:16:26.166000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Telegramが公開した、端末上で動く軽量な音声認識ライブラリで、12月29日にライセンスがGPLからApache 2.0へ変更されました。Rust製で依存が少なく、INT4量子化モデルは言語パックあたり約30〜38MB、75言語・表記バリアントに対応し、スマホ・PC・ブラウザ（WebAssembly）でオフライン動作します。クローズドソースの商用アプリにも組み込めるようになったことで、音声をサーバーに送らない字幕・音声入力を小さな容量で実装できる点が開発者の間で話題です。",
+   "summary": "",
+   "url": "https://explainx.ai/blog/telegram-tinyasr-on-device-speech-recognition-30-mb-75-languages-gpl-december-2026",
+   "date": "2026-12-31T22:16:25.530000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "Moonshot AIが12月30日にKimi WorkとKimi.com向けに公開した、生命科学研究向けのプラグインです。約20種の専門研究スキルと、PubMed・Open Targets・UniProt・AlphaFold DBなど10以上の生医学データベース接続をまとめて有効化でき、標的評価、オミクス解析、タンパク質設計、図作成、論文執筆までを1つのセッションで進められます。汎用チャットAIが「専門分野のワークフローごと」取り込む流れの具体例として注目されています。初期版のため、結果の実験的検証は依然必要です。",
+   "summary": "",
+   "url": "https://gadgetsnow.indiatimes.com/artificial-intelligence-news/moonshot-ai-launches-kimi-life-sciences-toolkit-with-20-research-skills-and-10-biomedical-databases/articleshow/137168177.cms",
+   "date": "2026-12-31T22:16:24.769000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "Samsungが12月28日に発表した、スマホ向けとしては同社最大の1/1.1インチ・2億画素イメージセンサーで、すでに量産中です。画素サイズが0.6µmから0.7µmに大きくなり、感度は前世代HPC比で36%向上したとされ、暗所撮影の改善が期待できます。センサー内ズームは連続4倍まで、動画は8K/30fpsや4K/180fpsに対応。画素数を競う段階から「1画素あたりの光の量」を増やす方向へ進んでいる点と、Galaxyではなく他社フラッグシップに先に載る可能性が話題になっています。",
+   "summary": "",
+   "url": "https://www.sammobile.com/news/samsung-unveils-a-nearly-1-inch-200mp-camera-sensor",
+   "date": "2026-12-31T22:16:24.147000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -448,38 +480,6 @@
    "summary": "Alibabaが12月30日に公開。最大10枚の参照画像とネイティブな透明背景に対応し、広告や商品写真の切り抜き・差し替えが後処理なしでできるようになります。日本語を含む数十言語の文字描画にも対応。",
    "url": "https://newsable.asianetnews.com/amp/business/alibaba-launches-qwen-image-3-5-for-advanced-generative-ai-capabilities-articleshow-vxna6np",
    "date": "2026-12-30T16:03:39.435000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "12月29日にHindsight AIが公開したMITライセンスのオープンソース基盤で、単発タスクではなくKPI（例：週10件の商談）をエージェントチームに数か月単位で任せ、計画・実行・計測・修正を回させます。永続メモリ（Hindsight、700万DL超と発表）で過去の失敗を覚え、承認・ツール権限（allow/ask/off）・日次支出上限を人間が握る設計です。実行はClaude Code/Codexの自分の契約/APIキーを使うため費用は利用者負担ですが、「タスク委任から機能委任へ」という転換が注目されています。",
-   "summary": "",
-   "url": "https://itbusinessnet.com/2026/12/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams/",
-   "date": "2026-12-30T10:16:24.327000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Claude Code / Codex / Grok / Antigravity向けのエージェントスキル集で、一文の指示から2Dゲーム素材を生成し、v1.0からはブラウザでそのまま遊べるミニゲームまで作れます。12月29日のGitHub Trending首位で、1日で約2,028スター増（総12k超）と急伸しました。フレーム描画やアニメーションのタイミング調整を手作業しなくて済む点が、個人開発の試作速度を大きく変えるとして話題です。",
-   "summary": "",
-   "url": "https://tcdock.com/en/digest/2026-12-29",
-   "date": "2026-12-30T10:16:23.633000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "「成功」と報告しながら実際は何も届いていない自動化を検知する監視サービスで、12月29日のSaaSHub Launch #16で12製品中1位（94点）になりました。自動化代行やn8n/Zapier等の運用で、エラーは出ないのに成果ゼロという“空回り”は気づきにくい盲点です。空実行アラートとホワイトラベル顧客レポートを前面に出した点が評価され、AIエージェント・自動化が増えるほど「動いているか」より「届いているか」を見る需要が伸びていることを示しています。",
-   "summary": "",
-   "url": "https://vibevoted.com/s/saashub-launch-16",
-   "date": "2026-12-30T10:16:22.935000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "台湾の工業技術研究院（ITRI）が12月28日に発表した、モジュール全体で3.2Tbit/sのシリコンフォトニクス伝送モジュールです。前年プログラム比で2倍の速度で、ウェーハ上から組み立て後まで測れる光テストラボ（投資NT$2億）も同時完成し、テスト期間は3週間→1週間に、コストは20%以上削減見込みとされています。AIデータセンターの光インターコネクト需要が急増する中、速度だけでなく量産前の検証体制までセットで示した点が話題です。量産時期は未発表です。",
-   "summary": "",
-   "url": "https://www.new-techeurope.com/2026/12/30/taiwan-pairs-a-3-2-tbit-s-silicon-photonics-module-with-a-new-route-to-testing/",
-   "date": "2026-12-30T10:16:22.307000+00:00"
   }
  ]
 }
