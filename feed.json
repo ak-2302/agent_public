@@ -1,6 +1,102 @@
 {
- "generated_at": "2027-01-02T04:04:05.645000+00:00",
+ "generated_at": "2027-01-02T10:16:24.406000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "2027年1月1日にローンチしたサービスで、営業・サポート・請求など12種類の役割から選ぶ（または自作する）と、各AIチームメイトに実ブラウザ付きの専用クラウドPC、定型ルーチン、個別メモリが割り当てられます。一度手順を見せれば同じステップで繰り返し実行でき、無料枠はチームメイト1人＋週5回のバックグラウンド実行、Plusは月5ドルで6人＋60回です。単一の万能アシスタントではなく「狭い役割を複数持ち、人間が外向きの部分を承認する」という分業モデルが話題になっています。",
+   "summary": "",
+   "url": "https://theagentlog.com/updates/2027-01-02-omi-teamup/",
+   "date": "2027-01-02T10:16:24.406000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "2027年1月2日のGitHub Trendingに新規登場したRust製CLIで、自分のPCやGPUクラスタのスペックに合わせて、最適なオープンソースLLM・量子化レベル・vLLMの並列配置を提案します。同日のトレンドはnv-uefi-unlocker（GPUファームウェア制限の解除）やmattpocock/skills（小さく組み合わせ可能なエージェントスキル）も上位で、「ハードウェアの主導権を取り戻す」「実用的なエージェント基盤」という2つの流れが開発者の関心を集めています。",
+   "summary": "",
+   "url": "https://blog.jstarit.kr/2027/01/2027-01-02-daily-github-trending-top-5.html",
+   "date": "2027-01-02T10:16:24.399000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "2027年1月1日リリースのオープンソース基盤で、Dockerもアカウントも不要、単一バイナリでmacOS/Linux上にサーバを立て、Claude Code・Codex・Piを長寿命エージェントとして動かせます。各エージェントに専用サンドボックス・メモリ・Git履歴が付き、指示・スキル・ツール・トリガーはバージョン管理されたリポジトリに保存され、起動に失敗した変更は自動ロールバックされます。「エージェント＝Gitリポジトリとして扱う」設計が、常駐エージェント運用の新しい形として注目されています。",
+   "summary": "",
+   "url": "https://vertical-news.pdszxh.workers.dev/article/paddock-0-3-2-self-hosted-agent-server-jan-2027",
+   "date": "2027-01-02T10:16:24.321000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "2027年1月1日公開のNano Letters論文で、湿式化学合成した14±6nmの単層WS2ナノシートが、欠陥エンジニアリングや分光フィルタなしに単一光子を放出したと報告されました。80MHz励起でブリンキングがなく、5Kでg²(0)=0.07、速い発光寿命により高頻度の励起サイクルが可能です。量子ドット系の課題だった点滅や長い発光サイクルを避けられるコロイド型量子光源として、フォトニック量子技術への応用が期待されます。",
+   "summary": "",
+   "url": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c05276/5503863/Colloidal-2D-WS2-Nanosheets-Exhibiting-High-Purity",
+   "date": "2027-01-02T10:16:24.241000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで『The Holiday Express』が1月5日3時（日本時間）まで無料**",
+   "summary": "通常$6.99のクリスマス列車シミュレータが、期間内に受け取ればライブラリに永久に残ります。DLC扱いですが本体『Train Simulator Classic』は不要で、そのまま遊べます。",
+   "url": "https://screenrant.com/steam-free-cozy-train-game-january-2027/",
+   "date": "2027-01-02T10:04:01.618000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LLMの適応メモリを最大63%削減する手法など、効率化の論文2本**",
+   "summary": "Tikhonov Adaptersは逆伝播なしでモデル適応ができ、ピークメモリを最大63%削減。ReCastは再帰型モデルのチェックポイント保存量を40%減らし（2.50MiB→1.50MiB）、容量制約下でスループットが5.4%向上しました。実用化されれば、より小さいGPUでも適応・推論を回しやすくなります。",
+   "url": "https://tiwen.com/news/en/tech/llm-12.html",
+   "date": "2027-01-02T10:04:00.584000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**FramePico2、Frameworkの拡張カード枠に入るRP2354Aデバッグボードが1月発売予定**",
+   "summary": "26×30mmのカードで、Arm Cortex-M33×2とRISC-V Hazard3×2を切り替えて試せ、SWD／UARTデバッグや他マイコンへの書き込みに使えます。OSHWA認証のオープンソースハードウェアで、Crowd Supplyで1月上旬開始予定。価格は未発表です。専用RISC-Vボードを買わずに両アーキテクチャを比べられます。",
+   "url": "https://thecorepulse.cc/en/news/2027-01/riscfruit-framepico2-rp2354a-framework-expansion-card-crowd-supply",
+   "date": "2027-01-02T10:03:59.779000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**Omnizip、16MiB超の大きなまとまりでもBrotli圧縮できる大ウィンドウ対応**",
+   "summary": "従来の24ビット制限を超えるWBITS 25〜30のウィンドウで圧縮できるようになり、大きなファイル群を分割せずに圧縮率を稼げます。あわせてwasm32でもコーデックが動くようになり、Zstandard／LZ4／libdeflateの高速化も入りました。ブラウザやエッジ環境で圧縮を完結させやすくなります。",
+   "url": "https://www.ribose.com/news/2026-12-31-omnizip-brotli-large-window-wasm-lzma/",
+   "date": "2027-01-02T10:03:59.199000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Antithesis、Web UIを自動探索するテストツール「Bombadil」をMITで公開**",
+   "summary": "壊れやすいクリック手順を手書きする代わりに、性質（プロパティ）をTypeScriptで書くとブラウザ／ターミナルUIを自律的に探索して違反を探します。npmのdev dependency1つ、またはv0.9.0の単体バイナリで試せ、CI用GitHub Actionも用意されています。",
+   "url": "https://solved.ro/news/2027-01-02-antithesis-bombadil-rust-web-fuzzer/",
+   "date": "2027-01-02T10:03:58.381000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Precono Python版0.1.8、wheelが12種に拡大しmuslやARMでも導入しやすく**",
+   "summary": "`pip install precono==0.1.8`で、manylinuxに加えmusllinux（x86_64／aarch64／armv7l／riscv64）、macOS universal2、Windows x86／x64／ARM64向けwheelが使えます。Alpine系コンテナやARM環境でもソースビルドなしで入れられる場面が増えました。",
+   "url": "https://www.precono.org/blog/2027-01-02-precono-0-1-9-and-0-1-10/",
+   "date": "2027-01-02T10:03:57.790000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**VisionX、スマホやスマートグラスからPCのコーディングAIに指示できるAndroidベータ**",
+   "summary": "カメラ映像と音声の依頼をワークステーション側のエージェントへ送り、返答を聞く／見る形で、机を離れていても作業を進められます。Android 10以降対応、PC側ハブはNode.js 22以降が必要で、Claude CodeやMCPなど4つの接続方式に対応します。まだベータ版です。",
+   "url": "https://guthlabs.ai/news/story/visionx-releases-android-beta-for-phone-and-glasses-coding-agents-2027-01-02",
+   "date": "2027-01-02T10:03:57.390000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Ant、話しながら聞ける音声AI「LLaDA3.0-Live」をオープンソース化**",
+   "summary": "割り込みに平均0.60秒で話すのを止め、相づちや言い直しにも0.99秒で応答し始めるため、ターン制の音声チャットより自然な会話が自前で試せるようになりました。総7.9B・有効1.3Bパラメータで重みとコードが公開されています。ただし対応は中国語・英語（方言9種）のみで、日本語は未対応です。",
+   "url": "https://logicfoundry.app/2027/01/02/ant-open-sources-llada3-0-live-a-voice-model-that-keeps-listening-while-it-speaks/",
+   "date": "2027-01-02T10:03:56.365000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "12月31日にRiver AIが公開。1トークンあたりの有効パラメータは528億、コンテキストは100万トークンで、商用利用やファインチューニングも可能（派生モデル名に「River」を入れる条件付き）。ただしダウンロードは約5.3TB、GPUメモリ約1.9TB級とラック規模で、自宅PCで動かすものではなく、クラウド/研究機関が自前でチューニングして使える土台が増えた、という変化です。チャット用に調整されていないベースモデルな点にも注意。",
    "url": "https://news.sulat.com/2027/01/01/river-1-base/",
    "date": "2027-01-01T04:03:57.462000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "OpenBMBが12月29日に重みをApache 2.0で公開した、35B総パラメータ・約3B有効のMoE型オムニモーダルモデルです。ライブ映像と音声を聞き・見ながら、同時に話し、考え、ツール呼び出しまで行う「ネイティブ・フルデュプレックス」を掲げ、会話の途中で割り込んだり依頼を変えたりしても追従できます。CPM-o Desktop経由でCodexやClaude Codeなど背景エージェントへ長時間タスクを委任する構成も提示されており、ターン制ではない常時対話型エージェントの実装例として注目されています。ベンチマークは開発元発表値です。",
-   "summary": "",
-   "url": "https://explainx.ai/blog/minicpm-o-5-5-open-weights-full-duplex-omni-agent-35b-a3b-apache-december-2026?utm_source=rss&utm_medium=feed&utm_campaign=blog",
-   "date": "2026-12-31T22:16:26.166000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "Telegramが公開した、端末上で動く軽量な音声認識ライブラリで、12月29日にライセンスがGPLからApache 2.0へ変更されました。Rust製で依存が少なく、INT4量子化モデルは言語パックあたり約30〜38MB、75言語・表記バリアントに対応し、スマホ・PC・ブラウザ（WebAssembly）でオフライン動作します。クローズドソースの商用アプリにも組み込めるようになったことで、音声をサーバーに送らない字幕・音声入力を小さな容量で実装できる点が開発者の間で話題です。",
-   "summary": "",
-   "url": "https://explainx.ai/blog/telegram-tinyasr-on-device-speech-recognition-30-mb-75-languages-gpl-december-2026",
-   "date": "2026-12-31T22:16:25.530000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "Moonshot AIが12月30日にKimi WorkとKimi.com向けに公開した、生命科学研究向けのプラグインです。約20種の専門研究スキルと、PubMed・Open Targets・UniProt・AlphaFold DBなど10以上の生医学データベース接続をまとめて有効化でき、標的評価、オミクス解析、タンパク質設計、図作成、論文執筆までを1つのセッションで進められます。汎用チャットAIが「専門分野のワークフローごと」取り込む流れの具体例として注目されています。初期版のため、結果の実験的検証は依然必要です。",
-   "summary": "",
-   "url": "https://gadgetsnow.indiatimes.com/artificial-intelligence-news/moonshot-ai-launches-kimi-life-sciences-toolkit-with-20-research-skills-and-10-biomedical-databases/articleshow/137168177.cms",
-   "date": "2026-12-31T22:16:24.769000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "Samsungが12月28日に発表した、スマホ向けとしては同社最大の1/1.1インチ・2億画素イメージセンサーで、すでに量産中です。画素サイズが0.6µmから0.7µmに大きくなり、感度は前世代HPC比で36%向上したとされ、暗所撮影の改善が期待できます。センサー内ズームは連続4倍まで、動画は8K/30fpsや4K/180fpsに対応。画素数を競う段階から「1画素あたりの光の量」を増やす方向へ進んでいる点と、Galaxyではなく他社フラッグシップに先に載る可能性が話題になっています。",
-   "summary": "",
-   "url": "https://www.sammobile.com/news/samsung-unveils-a-nearly-1-inch-200mp-camera-sensor",
-   "date": "2026-12-31T22:16:24.147000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamに無料ゲーム13本が追加（12月31日）**",
-   "summary": "ターン制ストラテジー『A WOOL WAR』、心理ホラー『Count Your Sheep』、東洋神話RPG『Celestial Oath』、コーディング不要で分岐物語を作れる『Talescape』など、ジャンルは幅広め。『Vacuum a Million Cubes』は序盤エリアGreen Plainsが無料範囲です。年始の積みゲー候補にどうぞ。",
-   "url": "https://screenrant.com/steam-13-free-games-december-31/",
-   "date": "2026-12-31T22:03:58.115000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**正解ラベルなしでLLMを自己改善：競技数学で+3.3〜5.8ポイント（arXiv）**",
-   "summary": "12月31日公開のプレプリント「Compute-to-Weights」は、ゴールドアンサーやユニットテストなしに、モデル自身の熟考による検証で学習を回す手法です。Qwen3-4B/8BでPass@Nが5.8〜7.3ポイント拡大し、正解付き学習を上回る場面も。正解データ作成のコストを下げられる可能性を示します（未査読）。",
-   "url": "https://syncai.news/article/can-deliberative-thinking-replace-ground-truth-verifiers-compiling-verification--87e13a",
-   "date": "2026-12-31T22:03:57.536000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**MicroPython 1.30.0：RP2350でDVI/HDMI出力、Wi-Fi HaLow対応。ただし破壊的変更あり**",
-   "summary": "12月31日リリース。新規ボード20種に対応し、Pico 2では`rp2.HSTX`で映像出力が可能に。一方でrp2では`machine`/`rp2`の明示importが必要になり、16MiB超フラッシュのESP32では既存ファイルシステムがマウントできない場合があります。cc3200/esp8266は既知の脆弱性ありのTier 3扱いになったので、更新前に確認を。",
-   "url": "https://pinoutfeed.com/article/micropython-1-30-0-breaking-changes-halow-rp2350-hstx-december-2026",
-   "date": "2026-12-31T22:03:56.888000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**AV2-Vulkan：専用デコーダのない現行GPUでも4K AV2を189fpsで再生**",
-   "summary": "AV2のハードウェアデコーダを持たないRadeon RX 7900 XTで、Vulkanシェーダを使って4K映像を189fpsでデコードしたとの報告です。Vulkan 1.3対応GPUなら、次世代コーデックの動画を買い替えなしで再生できる可能性が広がります。8/10bit対応、まだ初期段階です。",
-   "url": "https://pbxscience.com/no-av2-hardware-decoder-developer-turns-to-gpu-shaders-nearly-doubling-4k-film-decoding-speed-on-rx-7900-xt/",
-   "date": "2026-12-31T22:03:56.094000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Agent Zero v3.0：ダウンロードが3.20GB→694MBに、起動も約2倍速**",
-   "summary": "プロジェクトごとに独立したLinux環境を持てるようになり、Chromeタブをエージェントと共有することもできます。インストール容量は7.02GB減るので、小さめのサーバーでも試しやすくなりました。ただしv2からは新規コンテナへの移行（バックアップ→復元）が必要です。",
-   "url": "https://www.agent-zero.ai/p/articles/agent-zero-v3-0/",
-   "date": "2026-12-31T22:03:55.406000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**SQLModel 0.0.68：Pydantic 2.13以上が必須に、古いAPIは削除**",
-   "summary": "12月31日リリースの破壊的変更で、`from_orm()`と`parse_obj()`の`update`引数が使えなくなりました。アップグレード前に依存関係と該当コードを確認しないと、起動時に落ちる可能性があります。",
-   "url": "https://sqlmodel.tiangolo.com/release-notes/",
-   "date": "2026-12-31T22:03:54.513000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**FlexCrewがMITでOSS化：モデルを選ばないコーディングエージェントを無料で試せる**",
-   "summary": "12月31日に公開されたAIコーディングエージェントで、特定ベンダーに縛られずローカルモデルも使えます。コードを手元に置いて改造できるのが利点ですが、まだインストーラはなく、ソースからビルドする必要があります。",
-   "url": "http://dev.to/lablnet/1020-commits-and-9-months-of-weekends-how-i-built-an-open-source-ai-coding-agent-5ggf",
-   "date": "2026-12-31T22:03:53.899000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Agnes 3.1公開：小さいFlashはApache 2.0で商用利用しやすく、Proは条件付き**",
-   "summary": "12月31日に重みが公開されました。Flash（約42B、稼働約4.4B）はApache 2.0で製品に組み込みやすい一方、BF16ではGPUメモリ約84GB＋ホストメモリ約41GBが必要で、まだサーバー級です。同日にコミュニティ製GGUF量子化版も出始めたので、試すならそちらが現実的。ProはQwen Community Licenseで、一部の商用利用には別途ライセンスが必要です。",
-   "url": "https://tsnmedia.org/agnes-3-1-open-weights/",
-   "date": "2026-12-31T22:03:53.144000+00:00"
   }
  ]
 }
