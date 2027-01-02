@@ -1,6 +1,102 @@
 {
- "generated_at": "2027-01-01T16:04:50.473000+00:00",
+ "generated_at": "2027-01-01T22:16:25.892000+00:00",
  "items": [
+  {
+   "section": "興味",
+   "theme": "AIエージェント",
+   "title": "AIエージェントの実行中コストを下げるサービスで、簡単なリクエストを小型モデルへ振り分け、繰り返しの読み取りをキャッシュし、大きなツール結果を切り詰めます。予算上限、暴走ループ検知、機密操作の承認、ジョブごとのコスト可視化も備え、Watchtowerティアは無料です。なぜ話題かというと、ループしたエージェントが一晩でAPI予算を使い切る事故への対策を、モデルを変えずに後付けできるためです。",
+   "summary": "",
+   "url": "http://earlyhound.com/products/navige/launches/v1",
+   "date": "2027-01-01T22:16:25.892000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "開発者ツール",
+   "title": "Claude CodeやCodex向けのエージェントスキル集で、一文の指示から2Dゲーム用アートを生成し、v1.0からはブラウザでそのまま遊べるミニゲームまで作れます。2027年1月1日のGitHub Trendingで1位に入りました。なぜ話題かというと、コーディングエージェントの守備範囲がコードからアセット制作・ゲーム完成まで広がり、フレームごとの手描きやアニメーションのタイミング調整が不要になるためです。",
+   "summary": "",
+   "url": "https://tcdock.com/en/digest/2027-01-01",
+   "date": "2027-01-01T22:16:25.383000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新サービス",
+   "title": "ビジネス電話サービスCytracomが2027年1月1日に、電話応対するAI Front Desk、通話の文字起こし・要約、音声合成の3機能を正式提供開始しました。料金は月額0ドルからで、全機能が共通のAIユニットプールを消費する方式です（Front Deskは1分1ユニット、文字起こしは約0.07ユニット/分）。なぜ話題かというと、ユーザー単位課金ではなく消費量ベースで電話AIを試せるためで、中小企業が受付業務をそのままAIに寄せやすくなります。",
+   "summary": "",
+   "url": "https://operatorinsider.com/story/cytracom-ai-launches-january-1-front-desk-transcription",
+   "date": "2027-01-01T22:16:24.616000+00:00"
+  },
+  {
+   "section": "興味",
+   "theme": "新技術",
+   "title": "シンガポール国立大と浙江大のチームが、量子ドットを埋め込んだ140nm厚GaAs膜にナノホール配列を1回のエッチングで刻み、光子が放出される瞬間に波面を整形するデバイスを開発しました。渦ビームやホログラフィックな多点パターンを外部光学素子なしで生成でき、自然放出は10.1倍に増強、単一光子純度は98.2%です。なぜ話題かというと、光源と光学系を一体化できれば高次元量子通信・量子イメージングの部品点数を大きく減らせるためで、残る課題は光子同士の不可識別性の評価です。",
+   "summary": "",
+   "url": "https://www.einpresswire.com/article-print/966053001/a-metasurface-shapes-single-photons-at-the-source",
+   "date": "2027-01-01T22:16:23.819000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**宇宙MMO「Massive Frontier」がSteamで無料開始、Windows／Mac／Linuxで同じ銀河を共有**",
+   "summary": "1月1日に無料で始まり、Windows・Apple Silicon Mac・Linuxのプレイヤーが同じ永続銀河で遊べます。最低スペックは4コアCPU、GTX 960級GPU、メモリ8GB、容量25GBと比較的軽めです。ただしベータ版のため不具合や変更はあり得ます。1月8日までは特定の敵を倒すと経験値2倍の期間です。",
+   "url": "https://goplaynova.com/articles/massive-frontier-free-steam-january-1-2027-one-galaxy-eleven-factions/",
+   "date": "2027-01-01T22:03:41+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**LLMエージェントの物理計算、検証の仕組みで成功率が76%→94%に**",
+   "summary": "材料物理の計算をエージェントに任せる枠組み「SMART」では、仕様書と検証済みの数値ルーチンを使い、実行時に物理・数値チェックを強制することで、課題の成功率が76%から94%に、機械で検証できる記録の割合が28%から93%に上がりました。計算が終わっても中身が間違っている、という事故を減らす方向の研究です（2027年1月1日公開）。",
+   "url": "https://inveni.uk/p/2612.49673",
+   "date": "2027-01-01T22:03:40.526000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Milk-V Duo S向けDebian 13「CorBian v0.3.1」、LinuxとRTOSを同時に動かせるように**",
+   "summary": "1月1日公開のCorBian v0.3.1は、RISC-VボードMilk-V Duo SでDebian 13（Linux 7.3.10）を動かしつつ、もう一方のコアでRTOSを並行実行できます。コア間通信は実機で1,000回中エラー0回・平均約51.5µsと検証されており、小さなボードでもLinux側の使いやすさとリアルタイム処理を両立しやすくなります。",
+   "url": "https://community.milkv.io/t/release-corbian-v0-3-1-clean-debian-13-trixie-for-milk-v-duo-s-linux-7-3-10-c906l-mailbox-aic8800-wi-fi-bt-tpu-xtheadvector/4081",
+   "date": "2027-01-01T22:03:39.991000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**無料のMP3エンコーダVelvet、低ビットレートでも音質を保ちつつ約5倍速く変換**",
+   "summary": "1月1日に公開されたVelvetはパブリックドメインで、Homebrew（Mac／Linux）やWindows版などで使えます。M2 MacBookでは5分の音声変換がLAMEの5.1秒に対して1.1秒と報告され、64〜96kbpsでも音質を保ちやすいため、同じ聞き心地でファイル容量や通信量を抑えやすくなります。",
+   "url": "https://www.webradio.media/en/blog/2094-velvet-a-free-mp3-encoder-that-promises-better-low-bitrate-audio",
+   "date": "2027-01-01T22:03:39.351000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**オープンソースのダウンローダーGopeed 2.1.0、フォルダを少しずつ読み込む表示に**",
+   "summary": "1月1日公開の2.1.0では、対応する拡張機能でフォルダ内のファイルを段階的に読み込んで選べるようになり、大量のファイルがある場所でも一度に全部表示せずに済みます。Windows／macOS／Linux向けのコマンドライン版も加わり、GUIなしの環境でも使える範囲が広がりました。",
+   "url": "https://gadgetlistings.com/blog/gopeed-2-1-0-download-manager-paginated-file-browser-desktop-scaling-january-1-2027",
+   "date": "2027-01-01T22:03:38.246000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**OpenAI Python SDK 3.77、モデル一覧をカーソルで最後までたどれるように**",
+   "summary": "Python SDK 3.77.0では、同期・非同期どちらのクライアントでもモデル一覧をカーソル・上限・順序で制御したり、自動で次ページをたどったりできるようになりました。利用可能なモデルが多いアカウントでも、取りこぼしなく一覧を取得しやすくなります。12月30日（UTC）に公開されています。",
+   "url": "http://aiproviderindex.com/news/openai-python-377-cursor-pagination-model-list",
+   "date": "2027-01-01T22:03:37.694000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**Perplexity CLI、テスト結果を見ながら自動で直し続けるコーディングループを追加**",
+   "summary": "1月1日発表の `perplexity computer loop` は、エージェントの各ターン後に開発者が指定したテスト／ビルドコマンドを実行し、その結果を次の修正に使います。失敗が続くとモデルの切り替えも行うため、「直したつもりでテストが落ちている」状態を自分で貼り直す手間が減ります。対象はPro／Max／Enterpriseの該当アカウントです。",
+   "url": "https://www.ayu-sh-kr.com/news/perplexity-cli-verified-coding-loops/",
+   "date": "2027-01-01T22:03:36.995000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Grok 5ベータ開始、APIは期間中半額だが使える人はまだ限定**",
+   "summary": "1月1日（日本時間）発表のGrok 5は、closed beta参加者と月額200ドルのUltra加入者が対象で、誰でも使える正式版ではありません。API定価は100万トークンあたり入力2ドル／出力6ドルで、ベータ中は半額の入力1ドル／出力3ドルです。25.6万トークン以上の入力では単価が2倍になる点にも注意が必要です。",
+   "url": "https://ai-garage.jp/news/grok-5-launch/",
+   "date": "2027-01-01T22:03:36.059000+00:00"
+  },
   {
    "section": "ニュース",
    "theme": "Steam",
@@ -384,102 +480,6 @@
    "summary": "APIでしか試せなかった全二重（聞きながら話し、途中で割り込める）モデルがApache 2.0で公開され、GGUF等の量子化版も配布開始。メーカー公称ではメモリ使用量を42.4GiB→7.58GiB（82%減）に抑え、M4 iPadでリアルタイム動作するとのこと。クラウドに映像を送らず手元で試せる選択肢が増えました（数値はメーカー報告）。",
    "url": "https://www.spectrumweb.co/news/openbmb-minicpm-o-5-5-open-weights-full-duplex-omni-agent",
    "date": "2026-12-31T16:04:02.329000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "AIエージェント",
-   "title": "Linux系OSのdeepinが12月30日に安定版27.0.0を公開し、内蔵ブラウザのWebページ操作・会話をまたぐメモリ・スキルの再利用をAIアシスタントに追加しました。注目は単体機能より「Agent OS」構想で、エージェントの識別・権限・監査・確認手順をOS側で標準化し、誤操作しても権限と保存前確認で止め、ログで追跡できる基盤を目指す点です。エージェントをアプリではなくOSの管理対象にする流れとして話題です。",
-   "summary": "",
-   "url": "https://xenospectrum.com/en/deepin-27-ai-assistant-agent-os/",
-   "date": "2026-12-31T10:16:23.593000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "開発者ツール",
-   "title": "12月29日のGitHubで約4,313スターを集め急上昇した、約35MBの量子化モデルで75言語に対応するオンデバイス音声認識です。サーバーなしでスマホやブラウザ上で文字起こしできるのが売りで、プライバシーとオフライン動作を両立したい開発者に刺さっています。音声入力をアプリに組み込むハードルが「API課金」から「35MBの同梱」に下がる点が話題です。",
-   "summary": "",
-   "url": "https://www.ghtrends.dev/daily/2026-12-30/",
-   "date": "2026-12-31T10:16:22.820000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新サービス",
-   "title": "12月30日のProduct Huntで1位になった無料Macウィジェットで、「今鳴った通知音はどのアプリ／サイトか」を特定してリンクで戻れるようにする小さなツールです。通知音だけ聞こえて出所が分からない、という日常のモヤモヤを一点突破で解く分かりやすさが受けて、194ポイントを集めました。大きなAIサービスより「地味に毎日困ること」を潰すアプリが伸びる流れの好例です。",
-   "summary": "",
-   "url": "https://ustack.app/blogs/producthunt-daily-2026-12-30",
-   "date": "2026-12-31T10:16:21.392000+00:00"
-  },
-  {
-   "section": "興味",
-   "theme": "新技術",
-   "title": "NTT・慶應大・九州大が12月29日のプレプリントで、光通信部品で組んだ計算機でGPT-2（1.24億パラメータ）等の主要な行列積を実際に光で計算したと報告しました。波長×チャネルの組み合わせごとに乗算が並列に走る仕組みで、同じ光路を「データ伝送」と「計算」で切り替え可能（電子側の切替は中央値3.9マイクロ秒）。品質はデジタル比でperplexity約2倍とまだ粗いですが、AIデータセンターで通信と計算を同じ光配線に寄せる方向性が見えるのが話題です。",
-   "summary": "",
-   "url": "https://allatra.media/ai-tech/ai-tech-photonic-networking-chiplets",
-   "date": "2026-12-31T10:16:20.450000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**無料の『CyberArena』、有料化前に確保できる期間が延長**",
-   "summary": "12月29日に有料化予定だったローグライクシューターが、1月5〜8日ごろまで無料のままに。今ライブラリに入れておけば有料化後も無料で保持でき、更新も受け取れます。予定価格は1.99ドル前後とされています。",
-   "url": "https://screenrant.com/steam-free-game-deadline-extended-january-2027/",
-   "date": "2026-12-31T10:03:35.760000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**AIエージェント同士で実験の「コツ」を引き継ぐ研究**",
-   "summary": "量子光学受信機の実験で、前の課題の記憶を引き継いだエージェントは新しい課題を半分未満の時間で同水準まで学習し、誤り率は従来最良比29%低下。実験ノウハウを人が毎回教え直さなくて済む未来に近づく結果です（プレプリント）。",
-   "url": "https://bleen.au/articles/research-espirit-lets-ai-agents-pass-on-practical-laboratory-53f17",
-   "date": "2026-12-31T10:03:35.144000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**Waveshare ESP32-C5 DINレールリレー、Wi-Fi 6とRS485搭載**",
-   "summary": "産業向け1chリレーに、デュアルバンドWi-Fi 6＋BLE、RS485、8MB PSRAM／32MBフラッシュ、5〜36V電源、RTC、USB-Cを搭載。配電盤にそのまま付けて、無線と有線の両方から機器を制御しやすくなります。",
-   "url": "https://www.cnx-software.com/2026/12/31/",
-   "date": "2026-12-31T10:03:34.471000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**SVT-AV2 v0.1公開、AV1より約3割小さい動画が視野に**",
-   "summary": "AV2エンコーダの初の正式版が出ました。研究用ソフトウェアの測定では同画質で必要データがVMAF基準33.79%減。将来、同じ回線でも高画質な配信や小さいファイルが期待できますが、対応スマホ・TVはまだ確認できていません。",
-   "url": "https://4k8ktv.jp/en/2026/12/31/svt-av2-v0-1-av2-vs-av1-efficiency-2026/",
-   "date": "2026-12-31T10:03:33.715000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**PocketNT 0.5.2、Androidアプリ内でWindowsプログラムを実行**",
-   "summary": "仮想マシンもrootもなしに、通常のAndroidアプリの中でNTカーネルを動かしてWindowsプログラムをそのまま読み込むOSS（GPL-3.0）です。Windows自体は含まれず別途ライセンスが必要ですが、スマホでWindowsソフトを試す敷居が下がります。",
-   "url": "https://en.technotesarabic.com/2026/12/technotes-daily-2026-12-31.html",
-   "date": "2026-12-31T10:03:33.104000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**Python 3.16.0 alpha 3、None合体演算子 `??` を導入**",
-   "summary": "`x ?? fallback` と書くだけで、xがNoneのときだけ代替値を返せるようになります。あわせて `uuid4()` が約15倍高速化するなど、日常コードが短く速くなる変更が入りました。まだ開発版なので本番利用は3.15系が無難です。",
-   "url": "https://tec-craft.dev/en/articles/python-3-16-0-alpha-3-pep-824-changes",
-   "date": "2026-12-31T10:03:32.292000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**Qwen Code 0.35.1、ワークフローの事前確認と失敗レポートを追加**",
-   "summary": "保存したワークフローが何を実行するか事前にプレビューでき、エージェントの失敗も進捗・トークン使用量・承認待ちと並べて確認できます。実行中ジョブや履歴の再取得も再送信なしでできるようになり、長い作業の見通しが立てやすくなりました。",
-   "url": "https://coinstelegram.com/news/ai-news-2026-12-31-qwen-code-workflow-preview/",
-   "date": "2026-12-31T10:03:31.431000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**Grok 5ベータ、一部ユーザーに先行公開**",
-   "summary": "12月31日にベータが一部のユーザーへ開かれました。一般公開日は未発表で、今すぐ全員が使えるわけではなく、現行の最新はGrok 4.7のままです。先行組のフィードバックで磨かれてから広く使えるようになる見込みです。",
-   "url": "https://penchan.co/ja/ai/grok/grok-5/",
-   "date": "2026-12-31T10:03:30.734000+00:00"
   }
  ]
 }
