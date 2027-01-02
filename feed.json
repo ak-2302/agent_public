@@ -1,6 +1,70 @@
 {
- "generated_at": "2027-01-01T22:16:25.892000+00:00",
+ "generated_at": "2027-01-02T04:04:05.645000+00:00",
  "items": [
+  {
+   "section": "ニュース",
+   "theme": "Steam",
+   "title": "**Steamで『I Missed the Apocalypse』が1月12日まで無料配布**",
+   "summary": "インディーの拠点防衛ゲームを期間内に受け取れば、以後もライブラリに残ります。配布終了後は$4.99になる予定なので、気になる人は先に確保しておくのがお得です。",
+   "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
+   "date": "2027-01-02T04:04:05.645000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "研究・論文",
+   "title": "**StopHarm、推論AIの生成トークンを25〜38%削減**",
+   "summary": "「今止めると間違えるか」を予測して推論を早めに打ち切る手法で、3モデル・5ベンチマークで応答が1.71〜1.77倍速くなりました。精度低下は0.27〜0.73ポイント。実用化されれば、同じAPI予算でより多くの質問を処理でき、待ち時間も短くなります。",
+   "url": "https://docs.cubence.ai/en/news/2027-01-02/20270102-stopharm-predicts-early-stopping-risk",
+   "date": "2027-01-02T04:04:04.950000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "組込",
+   "title": "**Espix、ESP32でシェル・SSH・VNCデスクトップが動くUnix風OS**",
+   "summary": "ESP32-S3（240MHz×2）とESP32-S31（320MHz RISC-V×2）で、プロセスやSSH、VNC経由のウィンドウデスクトップまで使えます。ブラウザから書き込めるインストーラもあり、小さな常時稼働タスクならRaspberry Piの代わりになる場面が増えそうです。ただしファイアウォール未実装で、直接インターネット公開は非推奨です。",
+   "url": "https://deniz.in/espix-puts-a-unix-like-os-with-shell-processes-and-vnc-desktop-on-the-esp32",
+   "date": "2027-01-02T04:04:04.376000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "データ圧縮",
+   "title": "**ERPCのgRPCにzstd圧縮、通信量が約40〜60%減**",
+   "summary": "Solana向けストリーミングで、同じデータを送りながら転送量を大幅に減らせるようになりました。TypeScriptはSolana Stream SDK 4.5.0、Rustは対応クライアントで設定を有効化すると自動で展開されます。帯域や転送コストがボトルネックだった利用者ほど効果が大きい変更です。",
+   "url": "https://medium.com/@KishiTheMechanic/erpc-adds-zstd-compression-to-geyser-grpc-and-shreds-grpc-the-same-data-about-40-60-less-traffic-14154db34b98",
+   "date": "2027-01-02T04:04:03.592000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "OSS",
+   "title": "**Arch Linux 2027.01.01 ISO公開、カーネル7.3.11搭載**",
+   "summary": "新規インストール用ISO（約1.2GB）が更新され、Linux 7.3.11に加えRust 1.101、Go 1.27.5、Node.js 26.15.1、Docker 29.10.2など新しい開発ツールで始められます。既存ユーザーはISOを取り直す必要はなく、pacman更新で同じ状態にできます。",
+   "url": "https://worldattention.com/wire/4503599627459007",
+   "date": "2027-01-02T04:04:03.111000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "Python",
+   "title": "**Heroku、1月6日にPython 3.10のビルドを終了**",
+   "summary": "Python 3.10のままのアプリは、次回デプロイからビルドできなくなります。まず3.11へ上げれば2028年1月5日まで使え、古い依存パッケージも比較的そのまま動きます。3.12以降へ一気に上げる場合は、distutilsなど削除された標準モジュールや古いwheelの有無を確認が必要です。",
+   "url": "https://withruntime.com/how-to/fix-heroku-python-3-10-removed",
+   "date": "2027-01-02T04:04:02.488000+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "AIコーディング",
+   "title": "**StarVessel、AIコーディングの各リクエスト中身を見える化**",
+   "summary": "無料・MITライセンスのデスクトップ型コーディングエージェントで、自分のPCとAPIキーで動作します。各モデルリクエストに何が入ったかをパネルで確認できるため、「テスト済み」と言われるだけより検証しやすくなります。macOS 14以降（Apple silicon）とWindows 11 x64対応、ただしOSサンドボックスはない点に注意です。",
+   "url": "https://gptonline.ai/starvessel-coding-agent-model-requests/",
+   "date": "2027-01-02T04:04:02+00:00"
+  },
+  {
+   "section": "ニュース",
+   "theme": "生成AI",
+   "title": "**Gemini FlashのAPI料金が2倍に、1月12日からキャッシュ書き込みも課金**",
+   "summary": "Gemini 3.8/3.6 Flashは導入価格終了で、100万トークンあたり入力$0.75→$1.50、出力$3.75→$7.50になりました。同じ処理でも請求が倍になるため、安さ目的で使っていた人は移行先の再検討が必要です。Gemini 4系は1月12日からキャッシュ書き込みが入力単価の1.25倍になります。",
+   "url": "https://www.13985.com/news/january-2027-gemini-price-reset-cache-writes-budget/",
+   "date": "2027-01-02T04:04:01.292000+00:00"
+  },
   {
    "section": "興味",
    "theme": "AIエージェント",
@@ -416,70 +480,6 @@
    "summary": "12月31日に重みが公開されました。Flash（約42B、稼働約4.4B）はApache 2.0で製品に組み込みやすい一方、BF16ではGPUメモリ約84GB＋ホストメモリ約41GBが必要で、まだサーバー級です。同日にコミュニティ製GGUF量子化版も出始めたので、試すならそちらが現実的。ProはQwen Community Licenseで、一部の商用利用には別途ライセンスが必要です。",
    "url": "https://tsnmedia.org/agnes-3-1-open-weights/",
    "date": "2026-12-31T22:03:53.144000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Steam",
-   "title": "**Steamウィンターセール、1月5日午前3時まで（日本時間）**",
-   "summary": "残り数日となりました。12月31日確認の例では『ダンガンロンパ』213円（90%OFF）、『STEINS;GATE』745円（75%OFF）、『Palworld』2,380円（30%OFF）など。ウィッシュリストの積み残しは終了前に最終価格を確認しておくのがおすすめです。",
-   "url": "https://game.apestone.net/articles/steam-sale-guide/",
-   "date": "2026-12-31T16:04:07.956000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "研究・論文",
-   "title": "**LLMが「古い情報」を答える問題、再学習なしで大幅改善する手法**",
-   "summary": "事実が何度も更新されると最新値を答えられなくなる問題に対し、注意機構を調整するRIIを提案。24回更新された条件でQwen2.5-7Bの正答率が0.017→0.733に跳ね上がりました。モデルを再学習しなくても、更新の多い文書を正確に読ませられる可能性を示す結果です（arXivプレプリント）。",
-   "url": "https://aiqbench.com/en/news/items/remembering-can-cause-forgetting-and-should-retrieval-induced-inhibition-against-proactive-interference-in-llms-8tc620",
-   "date": "2026-12-31T16:04:07.317000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "組込",
-   "title": "**2026年の組込総括：メモリ高騰で安いLinuxボードが厳しく、MCUが台頭**",
-   "summary": "RAM価格の高騰でPine64がLinuxデバイス販売を一時停止する一方、メモリをあまり必要としない高性能マイコン（ESP32-P4／S31など）のボードが増えた年でした。2027年は「安いLinuxボード」より「賢いマイコンボード」を選ぶ場面が増えそうです。",
-   "url": "https://www.cnx-software.com/2026/12/31/year-2026-in-review-cnx-software-stats-and-what-to-expect-in-2027/",
-   "date": "2026-12-31T16:04:06.625000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "データ圧縮",
-   "title": "**SVT-AV1 4.3.1、同画質のままエンコードのCPU負荷が最大27%減**",
-   "summary": "AV1エンコーダの新版は圧縮効率を保ちながら、シングルスレッドで11〜20%、4スレッドで18〜27%少ないサイクルで処理できると報告されています。動画変換の待ち時間や電気代が下がり、同じマシンでより多くの本数をさばけるようになります。",
-   "url": "https://bytewiseuniverse.com/blog/svt-av2-encoder-public",
-   "date": "2026-12-31T16:04:05.734000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "OSS",
-   "title": "**Cube Sandbox 1.0予告、AIエージェントの作業環境を保持したまま大規模運用へ**",
-   "summary": "Apache 2.0のOSSサンドボックス基盤で、エージェントごとに隔離された実行環境と永続ワークスペースを持てます。本番で約100億回の呼び出しを処理してきた実績が公表され、GitHubスターは約13,800。自分のサーバーでエージェントを安全に量産したい人向けの選択肢が、正式版に向けて整ってきました。",
-   "url": "https://www.bastillepost.com/global/article/6496798-tencent-cloud-previews-cube-sandbox-1-0-an-open-source-sandbox-platform-for-ai-agents-at-scale",
-   "date": "2026-12-31T16:04:05.105000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "Python",
-   "title": "**注意：PyPIのadalflow 1.1.5〜1.1.13は認証情報窃取マルウェア入り**",
-   "summary": "12月24日にアップロードされた9バージョンは、importしただけで認証情報を盗むコードを実行します。最後の正常版は1.1.4で、PyPIは当該プロジェクトを隔離済み。12月24日以降にインストール・importした環境は、キャッシュやミラーも含めて確認し、認証情報のローテーションを検討してください。",
-   "url": "https://www.cirt.gov.jm/advisory/backdoored-adalflow-releases-115-1113-pypi-run-credential-stealer-when-imported",
-   "date": "2026-12-31T16:04:04.497000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "AIコーディング",
-   "title": "**TestMu Embody、コーディングAIに実機スマホを触らせてテスト可能に**",
-   "summary": "Claude CodeやCodex、CursorなどからMCP経由で、実機iPhone／Android、シミュレータ、macOS・Linuxの計6種類の環境を借りて画面操作やアプリ導入まで実行できます。エミュレータでは分からない実機特有の不具合を、AIに直接確認させやすくなります。",
-   "url": "https://techbytes.app/posts/testmu-ai-introduces-embody-giving-ai-agents-access-to-real/",
-   "date": "2026-12-31T16:04:03.629000+00:00"
-  },
-  {
-   "section": "ニュース",
-   "theme": "生成AI",
-   "title": "**MiniCPM-o 5.5、重み公開で自分の端末で音声・映像AIを動かせるように**",
-   "summary": "APIでしか試せなかった全二重（聞きながら話し、途中で割り込める）モデルがApache 2.0で公開され、GGUF等の量子化版も配布開始。メーカー公称ではメモリ使用量を42.4GiB→7.58GiB（82%減）に抑え、M4 iPadでリアルタイム動作するとのこと。クラウドに映像を送らず手元で試せる選択肢が増えました（数値はメーカー報告）。",
-   "url": "https://www.spectrumweb.co/news/openbmb-minicpm-o-5-5-open-weights-full-duplex-omni-agent",
-   "date": "2026-12-31T16:04:02.329000+00:00"
   }
  ]
 }
